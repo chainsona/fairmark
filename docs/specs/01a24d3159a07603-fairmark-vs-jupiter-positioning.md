@@ -83,8 +83,8 @@ Audited against [publishing/config.yaml](../../publishing/config.yaml), `aapt2 d
 - **Ready & Verified:**
   - Production RSA-2048 release-signed `42.7 MB` `arm64-v8a` APK (`com.fairmark.seeker`, `versionCode=1`, `versionName=1.0.0`, `minSdk=24`, `targetSdk=36`).
   - Exact opaque `512×512` icon ([icon-512.png](../../publishing/assets/icon-512.png)), `1200×600` store banner ([banner-1200x600.png](../../publishing/assets/banner-1200x600.png)), `1200×1200` feature graphic ([feature-1200x1200.png](../../publishing/assets/feature-1200x1200.png)), and 5 clean `1200×2670` store screenshots ([publishing/README.md](../../publishing/README.md)).
-  - Live `HTTP 200` `/`, `/privacy`, `/terms` (including `copyright_url` in [publishing/config.yaml](../../publishing/config.yaml)), zero API keys in APK, 0% store cut, KYB/KYC supported for MaikersHQ.
-- **Human-only steps:** Publisher Portal KYC/KYB at `https://publish.solanamobile.com/`, dedicated MaikersHQ mainnet publisher wallet (`~0.2 SOL` for Publisher/App/Release NFT minting), confirm `support@maikers.com` inbox, and fresh uninstall+reinstall smoke test of the production-signed APK on physical Seeker.
+  - Live `HTTP 200` `/`, `/privacy`, `/terms` (including `copyright_url` in [publishing/config.yaml](../../publishing/config.yaml)), zero API keys in APK, 0% store cut, KYB/KYC supported for Soona.
+- **Human-only steps:** Publisher Portal KYC/KYB at `https://publish.solanamobile.com/`, dedicated Soona mainnet publisher wallet (`~0.2 SOL` for Publisher/App/Release NFT minting), confirm `code@chainsona.dev` inbox, and fresh uninstall+reinstall smoke test of the production-signed APK on physical Seeker.
 
 ## References
 

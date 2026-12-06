@@ -5,7 +5,7 @@ Calibrated against live Dec 2026 X data (`@solana` $85M+ off-hours volume, $1.8B
 **Posting rules across all 10 days:**
 - Best X windows: **14:30–16:30 UTC** (US pre-market / EU afternoon) OR **Sat/Sun 17:00 UTC** (peak Weekend Gap shock!).
 - Always attribute `@coingecko_api` whenever showing live data, and clarify rankings/labels are computed by FairMark.
-- Never include personal/real-name handles or domains—only `fairmark.maikers.com` and `[HUMAN: @X_HANDLE]`.
+- Never include personal/real-name handles or domains—only `fairmark.chainsona.dev` and `[HUMAN: @X_HANDLE]`.
 
 ---
 
@@ -271,7 +271,7 @@ Try FairMark on your Seeker today:
 
 • Standalone APK: [HUMAN: APK_RELEASE_URL]
 • Source Code (Source-Available): [HUMAN: GITHUB_REPO_URL]
-• Live Proxy Health: https://fairmark.maikers.com/health
+• Live Proxy Health: https://fairmark.chainsona.dev/health
 • Superteam Submission: [HUMAN: SUPERTEAM_SUBMISSION_URL]
 
 Consensus marks, rankings & risk labels computed by FairMark · Data by @coingecko_api.

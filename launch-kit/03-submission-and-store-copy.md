@@ -33,7 +33,7 @@ FairMark is a native Solana Seeker pre-trade execution terminal ("See the real p
    - **`.skr` Domain & SGT Hardware Pass + Wallet PnL:** Resolves `.skr` identity, verifies Token-2022 Seeker Genesis Token (SGT) ownership via batched RPC, and displays Solana holdings + unrealized PnL + token logos with Privacy Mode masking.
 
 ## How CoinGecko API Is Used
-All CoinGecko API requests run exclusively through our isolated Hono proxy (`https://fairmark.maikers.com`, non-root Node 22 container behind Cloudflare Edge TLS) with TTL + stale-while-revalidate caching. **Zero API keys ship inside the Android APK or repository.**
+All CoinGecko API requests run exclusively through our isolated Hono proxy (`https://fairmark.chainsona.dev`, non-root Node 22 container behind Cloudflare Edge TLS) with TTL + stale-while-revalidate caching. **Zero API keys ship inside the Android APK or repository.**
 - `GET /rwas/markets` & `GET /rwas/list` — Live catalog & Share Sheet resolution
 - `GET /rwas/{id}?tokens=true&tokenized_market_data=true&perps_market_data=true` — Multi-issuer Solana SPL census & colliding-symbol detection
 - `GET /derivatives?rwa_ids={id}&contract_type=perpetual&order=open_interest_desc` — Multi-venue consensus mark & fake-OI trap exclusion
@@ -51,7 +51,7 @@ Unlike the static browser `rwa-analytics` recipe, FairMark is a native Seeker ex
 - GitHub Repository: [HUMAN: GITHUB_REPO_URL]
 - Installable Seeker APK: [HUMAN: APK_RELEASE_URL]
 - Physical Seeker Walkthrough Video (<=3 min): [HUMAN: DEMO_VIDEO_URL]
-- Live Proxy Health Check: https://fairmark.maikers.com/health
+- Live Proxy Health Check: https://fairmark.chainsona.dev/health
 ```
 
 ---
@@ -63,9 +63,9 @@ Unlike the static browser `rwa-analytics` recipe, FairMark is a native Seeker ex
 - **Category:** `DeFi` / `Finance`
 - **Keywords:** `solana, tokenized stocks, rwa, nvda, tsla, jupiter, coingecko, seeker, spread, execution`
 - **Support Email:** `[HUMAN: SUPPORT_EMAIL]`
-- **Website:** `https://fairmark.maikers.com`
-- **Privacy Policy:** `https://fairmark.maikers.com/privacy`
-- **Terms of Use:** `https://fairmark.maikers.com/terms`
+- **Website:** `https://fairmark.chainsona.dev`
+- **Privacy Policy:** `https://fairmark.chainsona.dev/privacy`
+- **Terms of Use:** `https://fairmark.chainsona.dev/terms`
 - **Long Description:**
   ```text
   See the real price before you swap tokenized stocks on Solana.
@@ -94,7 +94,7 @@ Unlike the static browser `rwa-analytics` recipe, FairMark is a native Seeker ex
 **See the real price.** Pre-trade execution intelligence for tokenized stocks on Solana Seeker.
 
 ### Highlights
-- **Global Consensus Engine (`https://fairmark.maikers.com`):** OI-weighted trimmed median across 69–100 live venues per RWA, recomputed `(mark - index) / index` basis, fake-OI trap exclusion, and 1g/1oz unit-scale mismatch protection.
+- **Global Consensus Engine (`https://fairmark.chainsona.dev`):** OI-weighted trimmed median across 69–100 live venues per RWA, recomputed `(mark - index) / index` basis, fake-OI trap exclusion, and 1g/1oz unit-scale mismatch protection.
 - **Solana Mint Ranking & Safety:** Slippage-adjusted ranking, colliding-ticker alerts, CoinGecko onchain `GT Score`, `Mint/Freeze Authority` flags, Top-10 concentration badges, and hyper-clear relative liquidity depth bars.
 - **1-Tap Seeker Execution:** Live Jupiter V0 quotes (`You Pay -> Est. Receive`), Overpay Guardrail (`>100 bps`), Seed Vault signing via `@solana-mobile/seeker-connect-react-native`, and Mainnet/Devnet Solana Memo Consensus Proofs.
 - **Native Android OS Integrations:** Home-Screen Widget (`FairMarkWidgetProvider`), Android Share Sheet (`ACTION_SEND`) & Text Selection (`ACTION_PROCESS_TEXT`) resolving both `$TICKER` and raw SPL mints, plus `.skr` & SGT Hardware Pass with Privacy Mode.
@@ -102,7 +102,7 @@ Unlike the static browser `rwa-analytics` recipe, FairMark is a native Seeker ex
 ### Install on Solana Seeker
 1. Download `fairmark-v1.0.0-seeker.apk` below.
 2. Install via Seeker file manager or `adb install -r fairmark-v1.0.0-seeker.apk`.
-3. Zero configuration required—defaults to our live Analyst Pro proxy at `https://fairmark.maikers.com` (override anytime under **Seeker -> Network & Advanced**).
+3. Zero configuration required—defaults to our live Analyst Pro proxy at `https://fairmark.chainsona.dev` (override anytime under **Seeker -> Network & Advanced**).
 
 *Data by Coingecko API · Consensus marks, rankings, and risk labels are computed by FairMark.*
 ```

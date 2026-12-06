@@ -10,12 +10,12 @@ Search `launch-kit/` for `[HUMAN:` to locate every field to fill in once:
 
 | Placeholder | What To Put There | Where Used |
 |---|---|---|
-| `[HUMAN: @X_HANDLE]` | Your public X handle (e.g. `@MaikersHQ` or `@fairmark_app` — keep zero real-name refs) | All calendars, Superteam form, dApp Store |
-| `[HUMAN: GITHUB_REPO_URL]` | `https://github.com/MaikersHQ/fairmark` (once flipped public) | Superteam form, GitHub Release, X Launch Thread |
+| `[HUMAN: @X_HANDLE]` | Your public X handle (e.g. `@Soona` or `@fairmark_app` — keep zero real-name refs) | All calendars, Superteam form, dApp Store |
+| `[HUMAN: GITHUB_REPO_URL]` | `https://github.com/chainsona/fairmark` (once flipped public) | Superteam form, GitHub Release, X Launch Thread |
 | `[HUMAN: APK_RELEASE_URL]` | Direct GitHub Release `.apk` download URL after running Step 2 below | Superteam form, Launch Day Thread, Discord/TG |
 | `[HUMAN: DEMO_VIDEO_URL]` | Unlisted YouTube / Loom / X Video link to your <=3 min physical Seeker walkthrough | Superteam form, README, Launch Day Thread |
 | `[HUMAN: SUPERTEAM_SUBMISSION_URL]` | Live Superteam Earn submission link after submitting Step 5 | Day 10 X post & Discord check-in |
-| `[HUMAN: SUPPORT_EMAIL]` | Public support inbox (e.g. `support@maikers.com`) | Solana dApp Store Publisher Portal |
+| `[HUMAN: SUPPORT_EMAIL]` | Public support inbox (e.g. `code@chainsona.dev`) | Solana dApp Store Publisher Portal |
 | `[HUMAN: DAPP_STORE_URL]` | Solana dApp Store listing link once approved post-hackathon | Phase 2 posts (`02-post-hackathon-growth-engine.md`) |
 
 ---
@@ -23,7 +23,7 @@ Search `launch-kit/` for `[HUMAN:` to locate every field to fill in once:
 ## 2. Pre-Launch Checklist (Do Once — ~25 Minutes Total)
 
 ### Step A — Flip Repo Public & Set GitHub Social Preview (2 min)
-1. Open `https://github.com/MaikersHQ/fairmark/settings`.
+1. Open `https://github.com/chainsona/fairmark/settings`.
 2. Scroll to **Danger Zone -> Change repository visibility -> Make public** (zero secrets or personal-name refs exist in code or git history—already audited).
 3. Under **Settings -> General -> Social preview -> Edit -> Upload an image**, upload:
    - `design/brand/og-github-1280x640.png`
@@ -33,7 +33,7 @@ Run from repo root (copy body from `launch-kit/03-submission-and-store-copy.md`)
 ```bash
 gh release create v1.0.0 \
   fairmark-v1.0.0-seeker.apk \
-  --repo MaikersHQ/fairmark \
+  --repo chainsona/fairmark \
   --title "FairMark v1.0.0 — Solana Seeker Release" \
   --notes-file launch-kit/release-notes-v1.0.0.md
 ```
@@ -56,11 +56,11 @@ adb -s SM02E4060322950 pull /sdcard/fairmark-demo.mp4 ~/Desktop/fairmark-demo.mp
 - Upload to X Video (for launch thread) + YouTube/Loom (for Superteam submission link) -> paste into `[HUMAN: DEMO_VIDEO_URL]`.
 
 ### Step D — Optional Profile & X Account Setup (5 min)
-If creating a dedicated `@fairmark_app` X account (or refreshing `@MaikersHQ` header for launch week):
+If creating a dedicated `@fairmark_app` X account (or refreshing `@Soona` header for launch week):
 - **Avatar:** `apps/mobile/assets/images/icon.png` (1024×1024 Carbon Monolith F-Mark)
 - **Header Banner (1500×500):** `design/brand/02-og-launch-banner.png` (crops cleanly center-aligned)
 - **Bio:** `See the real price. Pre-trade execution for tokenized stocks on Solana Seeker. 70+ venues, fake-OI filtering, 1-tap Seed Vault swaps. Data by @coingecko_api.`
-- **Link:** `https://github.com/MaikersHQ/fairmark` (later `https://fairmark.maikers.com` or Solana dApp Store link)
+- **Link:** `https://github.com/chainsona/fairmark` (later `https://fairmark.chainsona.dev` or Solana dApp Store link)
 
 ### Step E — Submit on Superteam Earn Before Dec 15, 23:59 UTC (5 min)
 1. Go to `https://superteam.fun/earn/hackathon/long-tail` -> select **Seeker Mobile Apps with Coingecko Data** track.
@@ -69,14 +69,14 @@ If creating a dedicated `@fairmark_app` X account (or refreshing `@MaikersHQ` he
    - `[HUMAN: GITHUB_REPO_URL]`
    - `[HUMAN: APK_RELEASE_URL]`
    - `[HUMAN: DEMO_VIDEO_URL]`
-   - Live API health proof: `https://fairmark.maikers.com/health`
+   - Live API health proof: `https://fairmark.chainsona.dev/health`
    - Screenshots: `docs/screenshots/seeker-home.png`, `docs/screenshots/seeker-markets.png`, `docs/screenshots/seeker-nvda-consensus.png`, `docs/screenshots/seeker-nvda-traps.png`, `docs/screenshots/seeker-nvda-execution.png`, `docs/screenshots/seeker-pass.png`, `docs/screenshots/seeker-share-resolver.png`, plus `design/brand/01-brandkit-master.png`.
 
 ---
 
 ## 3. Daily Operating Loop (Hackathon Dec 6–15 & Post-Hackathon)
 
-1. **Before posting any live data tweet**, run our automated generator to pull real-time numbers from `https://fairmark.maikers.com`:
+1. **Before posting any live data tweet**, run our automated generator to pull real-time numbers from `https://fairmark.chainsona.dev`:
    ```bash
    node scripts/generate-spread-post.mjs
    ```
