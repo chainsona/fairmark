@@ -21,10 +21,10 @@ Wall Street is closed. Tokenized stocks on Solana aren't.
 Right now on Solana, 4 separate issuers print an "NVDA" token.
 Same company. Wildly different execution:
 
-• #1 Liquid mint: -11.8 bps vs 69-venue global consensus
-• Thin mint: +2,740 bps (+27.4% overpay)
+• #1 Liquid mint: +36.9 bps vs 69-venue global consensus
+• Thin mint: +2,755 bps (+27.5% overpay)
 
-On a $100 swap, picking the wrong mint costs $27.52 before slippage.
+On a $100 swap, picking the wrong mint costs $27.19 before slippage.
 
 Building FairMark for @solanamobile Seeker so you see the real price before you tap swap.
 
@@ -33,7 +33,7 @@ Consensus & rankings computed by FairMark · Data by @coingecko_api
 
 ---
 
-## Day 2 — Mon Dec 7 (Brand Reveal — Swiss Quant Instrument)
+## Day 2 — Mon Dec 7 (Brand Reveal — Carbon Monolith)
 - **Channel:** X (Visual Drop) + Solana Mobile Discord `#showcase`
 - **Attach:** `design/brand/01-brandkit-master.png`
 
@@ -43,10 +43,10 @@ Most crypto trading apps look like slot machines.
 
 If you're comparing 70+ global venues to avoid overpaying on tokenized stocks, the interface should feel like a precision instrument.
 
-Introducing the FairMark visual system:
-• Obsidian (#05070A) + Signal Emerald (#00E599) + Swiss Alabaster (#F4F3EF)
-• Calibrated F-Mark — negative space marks equilibrium
-• Zero noise. Tabular numbers. One clear verdict.
+Introducing FairMark Carbon Monolith:
+• OLED Void (#000000) + Carbon (#141417) + Stark White (#FFFFFF) + Acid Volt (#D4FF00)
+• Calibrated F. Mark — circular Acid Volt dot anchors equilibrium
+• Zero pill soup. Space Grotesk + JetBrains Mono. One clear verdict.
 
 See the real price. Built for @solanamobile Seeker.
 ```
@@ -55,7 +55,7 @@ See the real price. Built for @solanamobile Seeker.
 
 ## Day 3 — Tue Dec 8 (Fake Open-Interest Trap Teardown)
 - **Channel:** X (Short 3-Post Thread)
-- **Attach:** Post 1 -> `docs/screenshots/seeker-nvda-consensus.png` | Post 2 -> `[HUMAN: capture Traps Excluded screenshot from Seeker or reuse v2-7-nvda-traps.png]`
+- **Attach:** Post 1 -> `docs/screenshots/seeker-nvda-consensus.png` | Post 2 -> `docs/screenshots/seeker-nvda-traps.png`
 
 **Post 1/3:**
 ```text
@@ -123,7 +123,7 @@ FairMark is built natively for @solanamobile Seeker:
 • Android Share Sheet + Text Selection: share any $NVDA tweet or raw SPL mint -> instant mint ranking
 • .skr domain + SGT hardware pass with Privacy Mode
 
-No API keys in the APK. 468ms cold start on real Seeker hardware.
+No API keys in the APK. Sub-second cold start on real Seeker hardware.
 ```
 
 ---
@@ -151,7 +151,7 @@ Shipping against real live markets beats mock JSON every time. Data by @coingeck
 ## Day 7 — Sat Dec 12 (Live Weekend Spread Report #1 — Franchise Launch!)
 - **Channel:** X (Live Data Drop — **Sat 17:00 UTC**)
 - **Action:** Run `node scripts/generate-spread-post.mjs` and paste the fresh live table directly!
-- **Attach:** Fresh screenshot of FairMark Dislocation Carousel or `design/brand/03-social-spread-proof.png`
+- **Attach:** `docs/screenshots/seeker-home.png` or `design/brand/03-social-spread-proof.png`
 
 **Template (auto-filled by `scripts/generate-spread-post.mjs`):**
 ```text
@@ -215,7 +215,7 @@ Drop a reply if you have a Seeker and want the APK first thing tomorrow.
 - **Attach:**
   - Tweet 1: `[HUMAN: DEMO_VIDEO_URL — upload native <=2m45s Seeker walkthrough video directly to X!]`
   - Tweet 2: `design/brand/03-social-spread-proof.png`
-  - Tweet 3: `docs/screenshots/seeker-nvda-execution.png`
+  - Tweet 3: `docs/screenshots/seeker-nvda-execution.png` (or `docs/screenshots/seeker-home.png`)
   - Tweet 4: `design/brand/04-social-seeker-stack.png`
   - Tweet 5: `design/brand/02-og-launch-banner.png`
 

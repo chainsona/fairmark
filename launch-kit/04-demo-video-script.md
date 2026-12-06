@@ -15,15 +15,15 @@ Designed for **both** the Superteam Earn judge review AND your Launch Day X Vide
 
 ## Shot-by-Shot Script
 
-### `0:00 – 0:25` · Hook & Native Home Widget
-- **Screen Action:** Start on Seeker Home Screen showing the **FairMark** icon and **FairMark Home Widget** (live `NVDA`, `TSLA`, `XAU` consensus vs best mint bps). Tap the FairMark icon (468ms cold launch straight into Markets).
+### `0:00 – 0:25` · Hook, Native Home Widget & Dynamic Home Cockpit
+- **Screen Action:** Start on Seeker Home Screen showing the Carbon Monolith **FairMark `F.`** icon and **FairMark Home Widget** (live `NVDA`, `TSLA`, `XAU` consensus vs best mint bps). Tap the FairMark icon (sub-second cold launch straight into the live **Home Cockpit**: scrolling spread tape, live Solana portfolio, Spotlight Card with smooth 7D Acid Volt curve and `Reconcile & Swap →`, and `Widest Gaps | Top Movers | Watchlist`).
 - **Voiceover:**
   > "Tokenized stocks on Solana just crossed $1.8 billion in weekly volume—and $85 million on holidays when Wall Street is closed. The problem? 'NVDA on Solana' isn't one token—it's four competing SPL mints that can diverge by over 27 percent. This is FairMark, built natively for Solana Seeker so you see the real price before you tap swap."
 
-### `0:25 – 0:55` · Markets, Sort & Live NVDA Consensus
-- **Screen Action:** Briefly scroll the hairline Markets list, tap `Vol ▾` sort pill, show the Live Spread Dislocations carousel (`NVDA` 69 venues, `XAU` 100 venues w/ `XAUT0`), then tap **`NVDA`**.
+### `0:25 – 0:55` · Live Spotlight, Markets & NVDA Consensus
+- **Screen Action:** Tap `NVDA` on the Home Spotlight ticker strip (or switch to **Markets** underline tabs `All | Stocks | ETFs | Commodities` + `Vol ▾` sort), then tap **`Reconcile & Swap →`** into **`NVDA · FairMark`**.
 - **Voiceover:**
-  > "On Markets, FairMark tracks 80 tokenized stocks, ETFs, and commodities powered by CoinGecko API through our server-side proxy—zero API keys inside the APK. Tap NVDA: our engine reconciles 69 healthy global derivative venues into an OI-weighted Global Consensus Mark, shows the 4-metric KPI strip, and plots every Solana mint on our Spread Ruler."
+  > "On Home and Markets, FairMark tracks 80 tokenized stocks, ETFs, and commodities powered by CoinGecko API through our server-side proxy—zero API keys inside the APK. Tap NVDA: our engine reconciles 69 healthy global derivative venues into an OI-weighted Global Consensus Mark, shows the 4-metric KPI strip, and plots every Solana mint on our Spread Ruler."
 
 ### `0:55 – 1:30` · Ranked Mints, Safety Badges & Fake-OI Traps
 - **Screen Action:** Tap `SYMBOL COLLISION` banner to expand all 4 issuers using `"nvda"`. Show `#1 NVDA` (`Saves $27.52 per $100`, `GT 57`, relative pool depth bar) and `#2 NVDAX` (`GT 79`, `Freeze Auth`, `Mint Auth`, `235K holders`). Scroll down to **`Traps Excluded (6)`**.
@@ -31,7 +31,7 @@ Designed for **both** the Superteam Earn judge review AND your Launch Day X Vide
   > "Four separate issuers print the ticker NVDA. FairMark ranks every Solana mint by slippage-adjusted edge, surfaces CoinGecko onchain GT scores, mint and freeze authorities, and Top-10 holder concentration. Scroll down: FairMark automatically excludes fake-OI wash venues reporting $43 million in volume on $2,800 of open interest."
 
 ### `1:30 – 2:00` · Overpay Guardrail & Live Jupiter TradeSheet
-- **Screen Action:** Tap **`#3 NVDA` (Securitize `+348 bps`)** -> notice sticky dock turns amber **`Review Risk`** -> tap **`Review Risk`** -> show red **`OVERPRICED / THIN MINT GUARDRAIL`** (`100.00%` price impact!) -> tap emerald **`Switch to #1 NVDA`** -> show live **You Pay `$50` -> Est. Receive `≈ 0.373 NVDA`**, Jupiter route, `0.11%` impact, `GT 57`, and `+$13.76` savings.
+- **Screen Action:** Tap **`#4 NVDAON` (Ondo `+2,755 bps`)** -> notice sticky dock turns amber **`Review Risk`** -> tap **`Review Risk`** -> show red **`OVERPRICED / THIN MINT GUARDRAIL`** -> tap Acid Volt **`Switch to #1 NVDAX`** -> show live **You Pay `$50` -> Est. Receive `≈ 0.373 NVDAX`**, Jupiter route, `0.01%` impact, `GT 79`, `+$13.75` savings, and stark pure-white **`Confirm $50 → NVDAX`** CTA.
 - **Voiceover:**
   > "Watch what happens if a trader taps an illiquid mint: FairMark triggers the Overpay Guardrail, shows 100% price impact, and gives a one-tap switch back to the #1 liquid mint. Now you see your live Jupiter route, exact estimated share output, token safety, and $13.76 saved on a $50 trade."
 

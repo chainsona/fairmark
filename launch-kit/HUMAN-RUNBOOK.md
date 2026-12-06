@@ -32,7 +32,7 @@ Search `launch-kit/` for `[HUMAN:` to locate every field to fill in once:
 Run from repo root (copy body from `launch-kit/03-submission-and-store-copy.md`):
 ```bash
 gh release create v1.0.0 \
-  apps/mobile/android/app/build/outputs/apk/release/fairmark-v1.0.0-seeker.apk \
+  fairmark-v1.0.0-seeker.apk \
   --repo MaikersHQ/fairmark \
   --title "FairMark v1.0.0 — Solana Seeker Release" \
   --notes-file launch-kit/release-notes-v1.0.0.md
@@ -52,7 +52,7 @@ adb -s SM02E4060322950 pull /sdcard/fairmark-demo.mp4 ~/Desktop/fairmark-demo.mp
 
 ### Step D — Optional Profile & X Account Setup (5 min)
 If creating a dedicated `@fairmark_app` X account (or refreshing `@MaikersHQ` header for launch week):
-- **Avatar:** `apps/mobile/assets/images/icon.png` (1024×1024 Obsidian Calibrated F-Mark)
+- **Avatar:** `apps/mobile/assets/images/icon.png` (1024×1024 Carbon Monolith F-Mark)
 - **Header Banner (1500×500):** `design/brand/02-og-launch-banner.png` (crops cleanly center-aligned)
 - **Bio:** `See the real price. Pre-trade execution for tokenized stocks on Solana Seeker. 70+ venues, fake-OI filtering, 1-tap Seed Vault swaps. Data by @coingecko_api.`
 - **Link:** `https://github.com/MaikersHQ/fairmark` (later `https://fairmark.maikers.com` or Solana dApp Store link)
@@ -65,7 +65,7 @@ If creating a dedicated `@fairmark_app` X account (or refreshing `@MaikersHQ` he
    - `[HUMAN: APK_RELEASE_URL]`
    - `[HUMAN: DEMO_VIDEO_URL]`
    - Live API health proof: `https://fairmark.maikers.com/health`
-   - Screenshots: `docs/screenshots/seeker-markets.png`, `docs/screenshots/seeker-nvda-consensus.png`, `docs/screenshots/seeker-nvda-execution.png`, `docs/screenshots/seeker-pass.png`, plus `design/brand/01-brandkit-master.png`.
+   - Screenshots: `docs/screenshots/seeker-home.png`, `docs/screenshots/seeker-markets.png`, `docs/screenshots/seeker-nvda-consensus.png`, `docs/screenshots/seeker-nvda-traps.png`, `docs/screenshots/seeker-nvda-execution.png`, `docs/screenshots/seeker-pass.png`, `docs/screenshots/seeker-share-resolver.png`, plus `design/brand/01-brandkit-master.png`.
 
 ---
 
