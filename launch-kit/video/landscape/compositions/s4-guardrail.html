@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face {
+          font-family: "SpaceGrotesk";
+          src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        @font-face {
+          font-family: "PlusJakartaSans";
+          src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype");
+          font-weight: 600;
+        }
+        @font-face {
+          font-family: "PlusJakartaSans";
+          src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype");
+          font-weight: 500;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+
+        #root {
+          position: absolute;
+          inset: 0;
+          background: #000000;
+          overflow: hidden;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-family: "PlusJakartaSans", sans-serif;
+        }
+
+        #s4-sheet {
+          position: relative;
+          width: 1180px;
+          height: 860px;
+          background: #141417;
+          border: 1px solid #2b2b33;
+          border-radius: 36px;
+          padding: 48px 56px;
+          overflow: hidden;
+        }
+
+        .s4-state {
+          position: absolute;
+          inset: 48px 56px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+        }
+
+        .s4-head {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+        .s4-title {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 48px;
+          letter-spacing: -0.025em;
+          color: #ffffff;
+        }
+        .s4-addr {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 500;
+          font-size: 28px;
+          color: #8e929b;
+          margin-top: 6px;
+        }
+        .s4-cluster {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 28px;
+          color: #d4d7de;
+          background: #1f1f24;
+          border: 1px solid #303038;
+          padding: 12px 24px;
+          border-radius: 999px;
+        }
+
+        /* State 1: Overpay Guardrail Warning */
+        .s4-guard-box {
+          background: #230909;
+          border: 2px solid #ff3b30;
+          border-radius: 24px;
+          padding: 36px 40px;
+          display: flex;
+          flex-direction: column;
+          gap: 18px;
+        }
+        .s4-guard-kicker {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 30px;
+          letter-spacing: 0.06em;
+          color: #ff453a;
+        }
+        .s4-guard-body {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 46px;
+          line-height: 1.15;
+          color: #ffffff;
+        }
+        .s4-guard-metrics {
+          display: flex;
+          gap: 32px;
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 31px;
+          color: #ff9f0a;
+        }
+
+        #s4-switch-btn {
+          background: #d4ff00;
+          color: #0a0d00;
+          border-radius: 999px;
+          padding: 30px 44px;
+          text-align: center;
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 40px;
+          letter-spacing: -0.02em;
+        }
+
+        .s4-disabled-cta {
+          background: #222228;
+          color: #7c808b;
+          border-radius: 999px;
+          padding: 24px 36px;
+          text-align: center;
+          font-family: "PlusJakartaSans", sans-serif;
+          font-weight: 700;
+          font-size: 30px;
+        }
+
+        /* State 2: Verified #1 NVDAX Jupiter Quote */
+        .s4-pay-box {
+          background: #000000;
+          border: 1px solid #242429;
+          border-radius: 24px;
+          padding: 28px 36px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+        .s4-pay-label {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 28px;
+          color: #8e929b;
+        }
+        .s4-pay-val {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 56px;
+          color: #ffffff;
+          margin-top: 6px;
+        }
+        .s4-recv-val {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 56px;
+          color: #d4ff00;
+          margin-top: 6px;
+          text-align: right;
+        }
+        .s4-arrow {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 46px;
+          color: #6b6f78;
+        }
+
+        .s4-route-box {
+          background: #000000;
+          border: 1px solid #242429;
+          border-radius: 24px;
+          padding: 26px 36px;
+          display: flex;
+          flex-direction: column;
+          gap: 16px;
+        }
+        .s4-route-row {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          font-size: 30px;
+        }
+        .s4-rk {
+          color: #8e929b;
+          font-weight: 600;
+        }
+        .s4-rv {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          color: #ffffff;
+        }
+        .s4-rv-volt {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          color: #d4ff00;
+        }
+        .s4-route-div {
+          border-top: 1px solid #242429;
+          padding-top: 16px;
+          margin-top: 4px;
+        }
+
+        #s4-confirm-btn {
+          background: #ffffff;
+          color: #000000;
+          border-radius: 999px;
+          padding: 30px 44px;
+          text-align: center;
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 40px;
+          letter-spacing: -0.02em;
+        }
+
+        /* High-contrast 56px vector pointer cursor (5% frame height) */
+        #s4-cursor {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 58px;
+          height: 68px;
+          pointer-events: none;
+          z-index: 30;
+        }
+
+        /* Zoom-through-button pure white flood handing into S5 */
+        #s4-white-flood {
+          position: absolute;
+          inset: 0;
+          background: #ffffff;
+          z-index: 40;
+          pointer-events: none;
+        }
+      </style>
+
+      <div id="root" data-composition-id="s4-guardrail" data-width="1920" data-height="1080">
+        <div id="s4-sheet" data-beat="overpay-guardrail">
+          <!-- STATE 1: Thin Mint Guardrail -->
+          <div id="s4-state-warn" class="s4-state">
+            <div class="s4-head">
+              <div>
+                <div class="s4-title">NVDAON · Ondo Finance</div>
+                <div class="s4-addr">gEGtLTPN...n2ondo</div>
+              </div>
+              <div class="s4-cluster">Mainnet</div>
+            </div>
+
+            <div class="s4-guard-box">
+              <div class="s4-guard-kicker">OVERPRICED / THIN MINT GUARDRAIL</div>
+              <div class="s4-guard-body">Trades +2,755.5 bps above global consensus</div>
+              <div class="s4-guard-metrics">
+                <span>Pool $1.6K</span>
+                <span>Top10 83%</span>
+                <span>High Price Impact</span>
+              </div>
+            </div>
+
+            <div id="s4-switch-btn">Switch to #1 NVDAX (+5.6 bps)</div>
+            <div class="s4-disabled-cta">Overpay blocked before Seed Vault signs</div>
+          </div>
+
+          <!-- STATE 2: Verified #1 NVDAX Jupiter Quote -->
+          <div id="s4-state-good" class="s4-state" data-beat="jupiter-tradesheet">
+            <div class="s4-head">
+              <div>
+                <div class="s4-title">NVDAX · xStocks</div>
+                <div class="s4-addr">Xsc9qvGR...mx9qEh</div>
+              </div>
+              <div class="s4-cluster">Mainnet</div>
+            </div>
+
+            <div class="s4-pay-box">
+              <div>
+                <div class="s4-pay-label">YOU PAY</div>
+                <div class="s4-pay-val">$50</div>
+              </div>
+              <div class="s4-arrow">→</div>
+              <div>
+                <div class="s4-pay-label" style="text-align: right">EST. RECEIVE</div>
+                <div class="s4-recv-val">≈ 0.3730 NVDAX</div>
+              </div>
+            </div>
+
+            <div class="s4-route-box">
+              <div class="s4-route-row">
+                <span class="s4-rk">Jupiter Route</span>
+                <span class="s4-rv">GoonFi V2</span>
+              </div>
+              <div class="s4-route-row">
+                <span class="s4-rk">Consensus Delta · Impact</span>
+                <span class="s4-rv-volt">+5.6 bps · 0.01%</span>
+              </div>
+              <div class="s4-route-row">
+                <span class="s4-rk">Token Safety</span>
+                <span class="s4-rv">GT 79 · 235,862 holders</span>
+              </div>
+              <div id="s4-savings-row" class="s4-route-row s4-route-div">
+                <span class="s4-rv-volt">Est. Savings vs Worst Mint</span>
+                <span class="s4-rv-volt">+$13.75</span>
+              </div>
+            </div>
+
+            <div id="s4-confirm-btn">Confirm $50 → NVDAX</div>
+          </div>
+        </div>
+
+        <!-- Crisp 58px Vector Cursor -->
+        <svg id="s4-cursor" viewBox="0 0 48 56" width="58" height="68">
+          <path
+            d="M4 3 L4 44 L14.5 34.5 L22.5 51 L29.5 47.5 L21.5 31 L36 31 Z"
+            fill="#FFFFFF"
+            stroke="#000000"
+            stroke-width="3.2"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <div id="s4-white-flood"></div>
+      </div>
+
+      <script>
+        // Immediate deterministic initial states outside timeline
+        gsap.set("#s4-state-good", { opacity: 0, y: 24 });
+        gsap.set("#s4-white-flood", { opacity: 0, scale: 0.15, borderRadius: 999 });
+        gsap.set("#s4-cursor", { x: 1620, y: 980, opacity: 0 });
+
+        const tl = gsap.timeline({ paused: true });
+
+        // TradeSheet rises smoothly onto screen (visible immediately at frame 0)
+        tl.fromTo(
+          "#s4-sheet",
+          { y: 120 },
+          { y: 0, duration: 0.42, ease: "expo.out" },
+          0,
+        );
+
+        // Guardrail box pulse-pop on warning hit
+        tl.fromTo(
+          ".s4-guard-box",
+          { scale: 1, borderColor: "#661818" },
+          { scale: 1.02, borderColor: "#ff3b30", duration: 0.25, ease: "back.out(1.6)" },
+          0.55,
+        );
+        tl.to(".s4-guard-box", { scale: 1, duration: 0.2, ease: "power2.out" }, 0.8);
+
+        // Cursor enters smoothly and targets the Acid Volt Switch button (center ~ 960, 685)
+        tl.to("#s4-cursor", { opacity: 1, duration: 0.12, ease: "none" }, 1.65);
+        tl.to(
+          "#s4-cursor",
+          { x: 1020, y: 690, duration: 0.85, ease: "power3.out" },
+          1.68,
+        );
+
+        // Tactile click rebound at local 2.75s (global 18.95s -> sfx-s4-switch-click!)
+        tl.to(["#s4-switch-btn", "#s4-cursor"], { scale: 0.94, duration: 0.1, ease: "power2.in" }, 2.65);
+        tl.to(["#s4-switch-btn", "#s4-cursor"], { scale: 1, duration: 0.18, ease: "back.out(1.6)" }, 2.75);
+
+        // Instant morph from Overpay Trap -> Verified #1 NVDAX Jupiter Quote
+        tl.to("#s4-state-warn", { opacity: 0, y: -24, duration: 0.2, ease: "power3.in" }, 2.86);
+        tl.fromTo(
+          "#s4-state-good",
+          { opacity: 0, y: 24 },
+          { opacity: 1, y: 0, duration: 0.34, ease: "expo.out" },
+          2.96,
+        );
+
+        // Highlight savings row at local 3.9s (global 20.1s -> sfx-s4-savings)
+        tl.fromTo(
+          "#s4-savings-row",
+          { scale: 0.96 },
+          { scale: 1, duration: 0.28, ease: "back.out(1.6)" },
+          3.9,
+        );
+
+        // Cursor glides down to pure-white Confirm button (center ~ 960, 860)
+        tl.to(
+          "#s4-cursor",
+          { x: 1010, y: 855, duration: 0.72, ease: "power2.inOut" },
+          4.55,
+        );
+
+        // Click Confirm at local 5.45s (global 21.65s -> sfx-s4-confirm)
+        tl.to(["#s4-confirm-btn", "#s4-cursor"], { scale: 0.94, duration: 0.1, ease: "power2.in" }, 5.35);
+        tl.to(["#s4-confirm-btn", "#s4-cursor"], { scale: 1, duration: 0.18, ease: "back.out(1.6)" }, 5.45);
+
+        // Zoom-through-button pure white flood handing into S5
+        tl.to("#s4-cursor", { opacity: 0, duration: 0.15 }, 5.95);
+        tl.fromTo(
+          "#s4-white-flood",
+          { opacity: 0, scale: 0.25, borderRadius: 240 },
+          { opacity: 1, scale: 1.15, borderRadius: 0, duration: 0.55, ease: "power3.in" },
+          6.15,
+        );
+
+        window.__timelines["s4-guardrail"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

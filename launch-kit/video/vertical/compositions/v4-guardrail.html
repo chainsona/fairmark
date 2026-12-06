@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face {
+          font-family: "SpaceGrotesk";
+          src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        @font-face {
+          font-family: "PlusJakartaSans";
+          src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype");
+          font-weight: 600;
+        }
+        @font-face {
+          font-family: "PlusJakartaSans";
+          src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype");
+          font-weight: 500;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+
+        #root {
+          position: absolute;
+          inset: 0;
+          background: #000000;
+          overflow: hidden;
+          padding: 288px 156px 640px 92px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-family: "PlusJakartaSans", sans-serif;
+        }
+        #v4-sheet {
+          position: relative;
+          width: 100%;
+          height: 100%;
+          background: #141417;
+          border: 1px solid #2b2b33;
+          border-radius: 30px;
+          padding: 30px;
+          overflow: hidden;
+        }
+        .v4-state {
+          position: absolute;
+          inset: 30px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+        }
+        .v4-head {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          gap: 16px;
+        }
+        .v4-title {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 46px;
+          color: #ffffff;
+        }
+        .v4-addr {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 500;
+          font-size: 29px;
+          color: #8e929b;
+          margin-top: 6px;
+        }
+        .v4-net {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 29px;
+          color: #d4d7de;
+          background: #1f1f24;
+          border: 1px solid #303038;
+          padding: 10px 20px;
+          border-radius: 999px;
+        }
+
+        .v4-warn-box {
+          background: #230909;
+          border: 2px solid #ff3b30;
+          border-radius: 24px;
+          padding: 36px;
+          display: flex;
+          flex-direction: column;
+          gap: 18px;
+        }
+        .v4-warn-k {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 30px;
+          color: #ff453a;
+        }
+        .v4-warn-b {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 44px;
+          line-height: 1.12;
+          color: #ffffff;
+        }
+        .v4-warn-m {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 30px;
+          color: #ff9f0a;
+        }
+        #v4-switch-btn {
+          background: #d4ff00;
+          color: #0a0d00;
+          border-radius: 999px;
+          padding: 30px 28px;
+          text-align: center;
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 38px;
+        }
+        .v4-block-cta {
+          background: #222228;
+          color: #8e929b;
+          border-radius: 999px;
+          padding: 24px;
+          text-align: center;
+          font-weight: 700;
+          font-size: 30px;
+        }
+
+        .v4-pay {
+          background: #000000;
+          border: 1px solid #242429;
+          border-radius: 22px;
+          padding: 28px 30px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+        .v4-plab {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 29px;
+          color: #8e929b;
+        }
+        .v4-pval {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 50px;
+          color: #ffffff;
+          margin-top: 4px;
+        }
+        .v4-rval {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 46px;
+          color: #d4ff00;
+          margin-top: 4px;
+          text-align: right;
+        }
+
+        .v4-route {
+          background: #000000;
+          border: 1px solid #242429;
+          border-radius: 22px;
+          padding: 28px 30px;
+          display: flex;
+          flex-direction: column;
+          gap: 18px;
+        }
+        .v4-rrow {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          font-size: 30px;
+        }
+        .v4-rk {
+          color: #8e929b;
+          font-weight: 600;
+        }
+        .v4-rv {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          color: #ffffff;
+        }
+        .v4-rvv {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          color: #d4ff00;
+        }
+        .v4-div {
+          border-top: 1px solid #242429;
+          padding-top: 18px;
+        }
+        #v4-confirm-btn {
+          background: #ffffff;
+          color: #000000;
+          border-radius: 999px;
+          padding: 30px;
+          text-align: center;
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 38px;
+        }
+
+        #v4-cursor {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 64px;
+          height: 76px;
+          z-index: 30;
+          pointer-events: none;
+        }
+        #v4-flood {
+          position: absolute;
+          inset: 0;
+          background: #ffffff;
+          z-index: 40;
+          pointer-events: none;
+        }
+      </style>
+
+      <div id="root" data-composition-id="v4-guardrail" data-width="1080" data-height="1920">
+        <div id="v4-sheet">
+          <div id="v4-warn" class="v4-state">
+            <div class="v4-head">
+              <div>
+                <div class="v4-title">NVDAON · Ondo</div>
+                <div class="v4-addr">gEGtLTPN...n2ondo</div>
+              </div>
+              <div class="v4-net">Mainnet</div>
+            </div>
+            <div class="v4-warn-box">
+              <div class="v4-warn-k">OVERPAY GUARDRAIL</div>
+              <div class="v4-warn-b">+2,755.5 bps over global consensus</div>
+              <div class="v4-warn-m">Pool $1.6K · Top10 83%</div>
+            </div>
+            <div id="v4-switch-btn">Switch to #1 NVDAX</div>
+            <div class="v4-block-cta">Blocked before Seed Vault</div>
+          </div>
+
+          <div id="v4-good" class="v4-state">
+            <div class="v4-head">
+              <div>
+                <div class="v4-title">NVDAX · xStocks</div>
+                <div class="v4-addr">Xsc9qvGR...mx9qEh</div>
+              </div>
+              <div class="v4-net">Mainnet</div>
+            </div>
+            <div class="v4-pay">
+              <div>
+                <div class="v4-plab">YOU PAY</div>
+                <div class="v4-pval">$50</div>
+              </div>
+              <div>
+                <div class="v4-plab" style="text-align: right">RECEIVE</div>
+                <div class="v4-rval">0.3730 NVDAX</div>
+              </div>
+            </div>
+            <div class="v4-route">
+              <div class="v4-rrow">
+                <span class="v4-rk">Jupiter Route</span>
+                <span class="v4-rv">GoonFi V2</span>
+              </div>
+              <div class="v4-rrow">
+                <span class="v4-rk">Delta · Impact</span>
+                <span class="v4-rvv">+5.6 bps · 0.01%</span>
+              </div>
+              <div class="v4-rrow">
+                <span class="v4-rk">Token Safety</span>
+                <span class="v4-rv">GT 79 · 235K</span>
+              </div>
+              <div id="v4-save-row" class="v4-rrow v4-div">
+                <span class="v4-rvv">Est. Savings</span>
+                <span class="v4-rvv">+$13.75</span>
+              </div>
+            </div>
+            <div id="v4-confirm-btn">Confirm $50 → NVDAX</div>
+          </div>
+        </div>
+
+        <svg id="v4-cursor" viewBox="0 0 48 56" width="64" height="76">
+          <path
+            d="M4 3 L4 44 L14.5 34.5 L22.5 51 L29.5 47.5 L21.5 31 L36 31 Z"
+            fill="#FFFFFF"
+            stroke="#000000"
+            stroke-width="3.2"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <div id="v4-flood"></div>
+      </div>
+
+      <script>
+        gsap.set("#v4-good", { opacity: 0, y: 24 });
+        gsap.set("#v4-flood", { opacity: 0, scale: 0.2, borderRadius: 240 });
+        gsap.set("#v4-cursor", { x: 960, y: 1280, opacity: 0 });
+
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#v4-sheet", { y: 110 }, { y: 0, duration: 0.4, ease: "expo.out" }, 0);
+        tl.fromTo(
+          ".v4-warn-box",
+          { scale: 1, borderColor: "#661818" },
+          { scale: 1.02, borderColor: "#ff3b30", duration: 0.24, ease: "back.out(1.6)" },
+          0.45,
+        );
+        tl.to(".v4-warn-box", { scale: 1, duration: 0.18 }, 0.7);
+
+        // Cursor clicks Switch to #1 NVDAX at local 2.55s (global 17.75s)
+        tl.to("#v4-cursor", { opacity: 1, duration: 0.12 }, 1.5);
+        tl.to("#v4-cursor", { x: 540, y: 1020, duration: 0.8, ease: "power3.out" }, 1.54);
+        tl.to(["#v4-switch-btn", "#v4-cursor"], { scale: 0.94, duration: 0.09, ease: "power2.in" }, 2.46);
+        tl.to(["#v4-switch-btn", "#v4-cursor"], { scale: 1, duration: 0.18, ease: "back.out(1.6)" }, 2.55);
+
+        // Morph to #1 NVDAX Jupiter quote
+        tl.to("#v4-warn", { opacity: 0, y: -24, duration: 0.18, ease: "power3.in" }, 2.66);
+        tl.fromTo("#v4-good", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.32, ease: "expo.out" }, 2.75);
+        tl.fromTo("#v4-save-row", { scale: 0.96 }, { scale: 1, duration: 0.26, ease: "back.out(1.6)" }, 3.65);
+
+        // Cursor clicks pure-white Confirm button at local 5.10s (global 20.30s)
+        tl.to("#v4-cursor", { x: 540, y: 1210, duration: 0.65, ease: "power2.inOut" }, 4.25);
+        tl.to(["#v4-confirm-btn", "#v4-cursor"], { scale: 0.94, duration: 0.09, ease: "power2.in" }, 5.01);
+        tl.to(["#v4-confirm-btn", "#v4-cursor"], { scale: 1, duration: 0.18, ease: "back.out(1.6)" }, 5.1);
+
+        tl.to("#v4-cursor", { opacity: 0, duration: 0.14 }, 5.55);
+        tl.fromTo(
+          "#v4-flood",
+          { opacity: 0, scale: 0.22, borderRadius: 240 },
+          { opacity: 1, scale: 1.2, borderRadius: 0, duration: 0.52, ease: "power3.in" },
+          5.76,
+        );
+
+        window.__timelines["v4-guardrail"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

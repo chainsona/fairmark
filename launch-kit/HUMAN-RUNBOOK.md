@@ -39,8 +39,13 @@ gh release create v1.0.0 \
 ```
 Copy the resulting APK asset URL into `[HUMAN: APK_RELEASE_URL]`.
 
-### Step C — Record <=3 Minute Physical Seeker Walkthrough Video (10 min)
-Follow `launch-kit/04-demo-video-script.md` shot-by-shot. Record crisp 1080p directly over USB ADB while narrating:
+### Step C — Ready-to-Post Promo Videos + Optional <=3 Min Physical Seeker Walkthrough
+- **Promo Videos (ALREADY RENDERED & READY FOR X / REELS / SHORTS / SUPERTEAM):**
+  - Widescreen `1920×1080` (`32s`, 30fps, H.264 + AAC `-16 LUFS`): `launch-kit/video/fairmark-promo-1080p.mp4`
+  - Vertical `1080×1920` (`30s`, 30fps, TikTok/Reels/Shorts safe-banded): `launch-kit/video/fairmark-promo-vertical-9x16.mp4`
+  - Editable HyperFrames sources: `launch-kit/video/landscape/` and `launch-kit/video/vertical/` (drop any custom `.mp3` track into `assets/` to layer background music over the built-in SFX).
+- **Optional Full <=3 Min Physical Seeker Walkthrough (10 min):**
+  Follow `launch-kit/04-demo-video-script.md` shot-by-shot. Record crisp 1080p directly over USB ADB while narrating:
 ```bash
 # Start recording (max 180s; Ctrl+C to stop cleanly)
 adb -s SM02E4060322950 shell screenrecord --bit-rate 12000000 --time-limit 175 /sdcard/fairmark-demo.mp4

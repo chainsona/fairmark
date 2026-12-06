@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face {
+          font-family: "SpaceGrotesk";
+          src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        @font-face {
+          font-family: "PlusJakartaSans";
+          src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype");
+          font-weight: 600;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype");
+          font-weight: 500;
+        }
+
+        #root {
+          position: absolute;
+          inset: 0;
+          background: #000000;
+          overflow: hidden;
+          padding: 288px 156px 640px 92px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 32px;
+          font-family: "PlusJakartaSans", sans-serif;
+        }
+        .v6-svg {
+          width: 210px;
+          height: 210px;
+          overflow: visible;
+        }
+        #v6-word-wrap {
+          overflow: hidden;
+        }
+        #v6-word {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 118px;
+          line-height: 0.94;
+          letter-spacing: 0.04em;
+          color: #ffffff;
+        }
+        #v6-tag {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 50px;
+          letter-spacing: -0.025em;
+          color: #d4d7de;
+        }
+        #v6-cta {
+          margin-top: 10px;
+          background: #ffffff;
+          color: #000000;
+          border-radius: 999px;
+          padding: 26px 52px;
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 38px;
+        }
+        #v6-foot {
+          margin-top: 24px;
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 500;
+          font-size: 29px;
+          color: #8e929b;
+          text-align: center;
+        }
+        .v6-dot {
+          width: 10px;
+          height: 10px;
+          border-radius: 50%;
+          background: #d4ff00;
+          flex-shrink: 0;
+        }
+      </style>
+
+      <div id="root" data-composition-id="v6-endcard" data-width="1080" data-height="1920" data-hold="true">
+        <svg class="v6-svg" viewBox="0 0 256 256" width="210" height="210">
+          <path id="v6-stem" fill="#FFFFFF" d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z" />
+          <circle id="v6-dot" cx="178" cy="196" r="26" fill="#D4FF00" />
+        </svg>
+
+        <div id="v6-word-wrap">
+          <div id="v6-word" data-var-text="brandName">FAIRMARK</div>
+        </div>
+
+        <div id="v6-tag" data-var-text="tagline">See the real price.</div>
+        <div id="v6-cta" data-var-text="ctaUrl">fairmark.maikers.com</div>
+
+        <div id="v6-foot">
+          <div class="v6-dot"></div>
+          <span>Solana Seeker · Data by Coingecko API</span>
+        </div>
+      </div>
+
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#v6-stem", { y: -64, opacity: 0 }, { y: 0, opacity: 1, duration: 0.48, ease: "expo.out" }, 0.08);
+        tl.fromTo(
+          "#v6-dot",
+          { scale: 0, opacity: 0, transformOrigin: "178px 196px" },
+          { scale: 1, opacity: 1, duration: 0.34, ease: "back.out(1.7)" },
+          0.62,
+        );
+        tl.fromTo("#v6-word", { y: 90, opacity: 0 }, { y: 0, opacity: 1, duration: 0.48, ease: "power4.out" }, 0.82);
+        tl.fromTo(
+          "#v6-tag",
+          { opacity: 0, filter: "blur(8px)" },
+          { opacity: 1, filter: "blur(0px)", duration: 0.38, ease: "expo.out" },
+          1.12,
+        );
+        tl.fromTo("#v6-cta", { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, ease: "expo.out" }, 1.24);
+        tl.fromTo("#v6-foot", { opacity: 0 }, { opacity: 1, duration: 0.28, ease: "power2.out" }, 1.1);
+
+        window.__timelines["v6-endcard"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

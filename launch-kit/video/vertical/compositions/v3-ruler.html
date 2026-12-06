@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face {
+          font-family: "SpaceGrotesk";
+          src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        @font-face {
+          font-family: "PlusJakartaSans";
+          src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype");
+          font-weight: 600;
+        }
+        @font-face {
+          font-family: "PlusJakartaSans";
+          src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype");
+          font-weight: 500;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+
+        #root {
+          position: absolute;
+          inset: 0;
+          background: #000000;
+          overflow: hidden;
+          font-family: "PlusJakartaSans", sans-serif;
+        }
+        #v3-stage {
+          position: absolute;
+          inset: 0;
+          padding: 288px 156px 640px 92px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          gap: 22px;
+        }
+        .v3-card {
+          background: #141417;
+          border: 1px solid #2a2a30;
+          border-radius: 26px;
+          padding: 28px;
+          display: flex;
+          flex-direction: column;
+          gap: 18px;
+        }
+        .v3-kicker {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 30px;
+          color: #8e929b;
+        }
+        .v3-price-row {
+          display: flex;
+          align-items: baseline;
+          justify-content: space-between;
+        }
+        .v3-price {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 98px;
+          line-height: 0.94;
+          letter-spacing: -0.04em;
+          color: #ffffff;
+        }
+        .v3-delta {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 32px;
+          color: #d4ff00;
+        }
+        .v3-curve-wrap {
+          width: 100%;
+          height: 116px;
+        }
+        .v3-track-wrap {
+          position: relative;
+          height: 44px;
+          display: flex;
+          align-items: center;
+          margin-top: 8px;
+        }
+        .v3-track {
+          width: 100%;
+          height: 8px;
+          background: #242429;
+          border-radius: 4px;
+          transform-origin: left center;
+        }
+        #v3-mark {
+          position: absolute;
+          left: 14%;
+          width: 4px;
+          height: 44px;
+          background: #ffffff;
+        }
+        #v3-best {
+          position: absolute;
+          left: 17%;
+          width: 28px;
+          height: 28px;
+          border-radius: 50%;
+          background: #d4ff00;
+          border: 4px solid #000000;
+        }
+        #v3-worst {
+          position: absolute;
+          left: 93%;
+          width: 26px;
+          height: 26px;
+          border-radius: 50%;
+          background: #ff3b30;
+          border: 4px solid #000000;
+        }
+        .v3-leg {
+          display: flex;
+          justify-content: space-between;
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 30px;
+        }
+        .v3-leg-b {
+          color: #d4ff00;
+        }
+        .v3-leg-w {
+          color: #ff3b30;
+        }
+
+        #v3-mint {
+          background: #141417;
+          border: 2px solid #d4ff00;
+          border-radius: 26px;
+          padding: 28px;
+          display: flex;
+          flex-direction: column;
+          gap: 14px;
+        }
+        .v3-mtop {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+        .v3-mtitle {
+          display: flex;
+          align-items: center;
+          gap: 16px;
+        }
+        .v3-msym {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 52px;
+          color: #ffffff;
+        }
+        .v3-pill {
+          background: #d4ff00;
+          color: #0a0d00;
+          font-weight: 700;
+          font-size: 28px;
+          padding: 8px 20px;
+          border-radius: 999px;
+        }
+        .v3-musd {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 48px;
+          color: #ffffff;
+        }
+        .v3-save {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 38px;
+          color: #d4ff00;
+        }
+        .v3-meta {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 30px;
+          color: #b6bac3;
+        }
+        .v3-bar-bg {
+          height: 8px;
+          background: #242429;
+          border-radius: 4px;
+          overflow: hidden;
+        }
+        #v3-bar {
+          width: 100%;
+          height: 100%;
+          background: #d4ff00;
+          transform-origin: left center;
+        }
+      </style>
+
+      <div id="root" data-composition-id="v3-ruler" data-width="1080" data-height="1920">
+        <div id="v3-stage">
+          <div id="v3-hero" class="v3-card">
+            <div class="v3-kicker">NVDA · 69 VENUES</div>
+            <div class="v3-price-row">
+              <div class="v3-price">$133.98</div>
+              <div class="v3-delta">+1.17%</div>
+            </div>
+            <div class="v3-curve-wrap">
+              <svg viewBox="0 0 840 116" width="100%" height="116">
+                <defs>
+                  <linearGradient id="v3Grad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#D4FF00" stop-opacity="0.30" />
+                    <stop offset="100%" stop-color="#D4FF00" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path
+                  id="v3-area"
+                  d="M 8 88 C 120 76, 190 50, 310 56 C 420 62, 520 34, 630 42 C 720 48, 770 22, 822 26 L 822 116 L 8 116 Z"
+                  fill="url(#v3Grad)"
+                />
+                <path
+                  id="v3-curve"
+                  d="M 8 88 C 120 76, 190 50, 310 56 C 420 62, 520 34, 630 42 C 720 48, 770 22, 822 26"
+                  fill="none"
+                  stroke="#D4FF00"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                />
+                <circle id="v3-node" cx="822" cy="26" r="10" fill="#D4FF00" />
+              </svg>
+            </div>
+            <div class="v3-track-wrap">
+              <div id="v3-track" class="v3-track"></div>
+              <div id="v3-mark"></div>
+              <div id="v3-best"></div>
+              <div id="v3-worst"></div>
+            </div>
+            <div class="v3-leg">
+              <span class="v3-leg-b">NVDAX +5.6 bps</span>
+              <span class="v3-leg-w">NVDAON +2,755 bps</span>
+            </div>
+          </div>
+
+          <div id="v3-mint">
+            <div class="v3-mtop">
+              <div class="v3-mtitle">
+                <span class="v3-msym">#1 NVDAX</span>
+                <span class="v3-pill">BEST MINT</span>
+              </div>
+              <div class="v3-musd">$134.06</div>
+            </div>
+            <div class="v3-save">Save $27.50 per $100</div>
+            <div class="v3-meta">GT 79 · 235K holders · Pool $3.66M</div>
+            <div class="v3-bar-bg">
+              <div id="v3-bar"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        const curve = document.getElementById("v3-curve");
+        const len = curve.getTotalLength();
+        gsap.set(curve, { strokeDasharray: len, strokeDashoffset: len });
+        gsap.set("#v3-area", { opacity: 0 });
+        gsap.set("#v3-node", { scale: 0, transformOrigin: "center center" });
+
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#v3-hero", { scale: 0.95 }, { scale: 1, duration: 0.4, ease: "expo.out" }, 0);
+        tl.to(curve, { strokeDashoffset: 0, duration: 0.95, ease: "power2.inOut" }, 0.3);
+        tl.to("#v3-area", { opacity: 1, duration: 0.45, ease: "power2.out" }, 0.75);
+        tl.to("#v3-node", { scale: 1, duration: 0.28, ease: "back.out(1.8)" }, 1.2);
+        tl.fromTo("#v3-track", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power4.out" }, 1.0);
+        tl.fromTo("#v3-mark", { scaleY: 0 }, { scaleY: 1, duration: 0.26, ease: "expo.out" }, 1.35);
+        tl.fromTo("#v3-best", { scale: 0 }, { scale: 1, duration: 0.32, ease: "back.out(1.8)" }, 1.6);
+        tl.fromTo("#v3-worst", { x: -640, opacity: 0 }, { x: 0, opacity: 1, duration: 0.48, ease: "expo.out" }, 1.85);
+        tl.fromTo("#v3-mint", { y: 80, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 2.7);
+        tl.fromTo("#v3-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.65, ease: "power4.out" }, 3.0);
+        tl.to("#v3-stage", { y: -120, opacity: 0, duration: 0.34, ease: "power3.in" }, 5.26);
+
+        window.__timelines["v3-ruler"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

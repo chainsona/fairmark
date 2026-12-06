@@ -10,8 +10,8 @@ Calibrated against live Dec 2026 X data (`@solana` $85M+ off-hours volume, $1.8B
 ---
 
 ## Day 1 — Sun Dec 6 (Weekend Gap Shock Hook)
-- **Channel:** X (Single Punchy Post + Graphic)
-- **Attach:** `design/brand/03-social-spread-proof.png`
+- **Channel:** X (Single Punchy Post + Promo Video) + Reels/TikTok/Shorts
+- **Attach:** `launch-kit/video/fairmark-promo-1080p.mp4` (X widescreen) or `launch-kit/video/fairmark-promo-vertical-9x16.mp4` (Reels/Shorts/TikTok) — fallback static card: `design/brand/03-social-spread-proof.png`
 - **Action:** Run `node scripts/generate-spread-post.mjs` to refresh live numbers if desired.
 
 **Copy:**
@@ -213,7 +213,7 @@ Drop a reply if you have a Seeker and want the APK first thing tomorrow.
 ## Day 10 — Tue Dec 15 (OFFICIAL LAUNCH DAY MEGA-THREAD — Submit Before 23:59 UTC!)
 - **Channel:** X (5-Post Pinned Launch Thread) + Superteam Earn + Discord + Telegram
 - **Attach:**
-  - Tweet 1: `[HUMAN: DEMO_VIDEO_URL — upload native <=2m45s Seeker walkthrough video directly to X!]`
+  - Tweet 1: `launch-kit/video/fairmark-promo-1080p.mp4` (32s studio Carbon Monolith launch film — or your `[HUMAN: DEMO_VIDEO_URL]` <=2m45s Seeker walkthrough!)
   - Tweet 2: `design/brand/03-social-spread-proof.png`
   - Tweet 3: `docs/screenshots/seeker-nvda-execution.png` (or `docs/screenshots/seeker-home.png`)
   - Tweet 4: `design/brand/04-social-seeker-stack.png`

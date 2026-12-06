@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face {
+          font-family: "SpaceGrotesk";
+          src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        @font-face {
+          font-family: "PlusJakartaSans";
+          src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype");
+          font-weight: 600;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype");
+          font-weight: 500;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+
+        #root {
+          position: absolute;
+          inset: 0;
+          background: #000000;
+          overflow: hidden;
+          font-family: "PlusJakartaSans", sans-serif;
+        }
+        #v2-wrap {
+          position: absolute;
+          inset: 0;
+          padding: 288px 156px 640px 92px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          gap: 24px;
+        }
+        .v2-kicker {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 30px;
+          letter-spacing: 0.08em;
+          color: #ff3b30;
+        }
+        .v2-title {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 88px;
+          line-height: 0.96;
+          letter-spacing: -0.035em;
+          color: #ffffff;
+          margin-top: 10px;
+        }
+        .v2-stage {
+          position: relative;
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+        }
+        .v2-tab-bar {
+          display: flex;
+          justify-content: space-between;
+          padding-bottom: 18px;
+          border-bottom: 2px solid #ff3b30;
+          margin-bottom: 8px;
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 34px;
+          color: #ff3b30;
+        }
+        .v2-row {
+          position: relative;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 28px 0;
+          border-bottom: 1px solid #242429;
+        }
+        .v2-name {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 38px;
+          color: #ffffff;
+        }
+        .v2-why {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 500;
+          font-size: 30px;
+          color: #ff3b30;
+          margin-top: 6px;
+        }
+        .v2-px {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 36px;
+          color: #ffffff;
+        }
+        .v2-strike {
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: 50%;
+          height: 4px;
+          background: #ff3b30;
+          transform-origin: left center;
+        }
+
+        #v2-lock {
+          position: absolute;
+          inset: 0;
+          background: #141417;
+          border: 1px solid #35353d;
+          border-radius: 28px;
+          padding: 48px 40px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          gap: 24px;
+          opacity: 0;
+        }
+        .v2-lock-k {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 30px;
+          color: #d4ff00;
+          letter-spacing: 0.06em;
+        }
+        .v2-lock-p {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 126px;
+          line-height: 0.94;
+          letter-spacing: -0.04em;
+          color: #ffffff;
+        }
+        .v2-rule {
+          height: 4px;
+          background: #d4ff00;
+          transform-origin: left center;
+        }
+        .v2-lock-m {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 500;
+          font-size: 30px;
+          color: #8e929b;
+        }
+      </style>
+
+      <div id="root" data-composition-id="v2-traps" data-width="1080" data-height="1920">
+        <div id="v2-wrap">
+          <div>
+            <div class="v2-kicker">FAKE OPEN-INTEREST FILTER</div>
+            <div class="v2-title">RAW AVERAGES LIE</div>
+          </div>
+
+          <div class="v2-stage">
+            <div id="v2-list">
+              <div class="v2-tab-bar">
+                <span>Traps Excluded (6)</span>
+                <span>STRIPPED</span>
+              </div>
+              <div id="v2-r1" class="v2-row">
+                <div>
+                  <div class="v2-name">Hotcoin Futures</div>
+                  <div class="v2-why">$2,821 OI vs $34.81M vol</div>
+                </div>
+                <div class="v2-px">$133.99</div>
+                <div id="v2-s1" class="v2-strike"></div>
+              </div>
+              <div id="v2-r2" class="v2-row">
+                <div>
+                  <div class="v2-name">Bitrue Futures</div>
+                  <div class="v2-why">$2,104 OI vs $33.98M vol</div>
+                </div>
+                <div class="v2-px">$134.01</div>
+                <div id="v2-s2" class="v2-strike"></div>
+              </div>
+              <div id="v2-r3" class="v2-row">
+                <div>
+                  <div class="v2-name">Storm Trade</div>
+                  <div class="v2-why">Tiny OI ($557.10)</div>
+                </div>
+                <div class="v2-px">$133.74</div>
+                <div id="v2-s3" class="v2-strike"></div>
+              </div>
+            </div>
+
+            <div id="v2-lock">
+              <div class="v2-lock-k">GLOBAL CONSENSUS MARK</div>
+              <div class="v2-lock-p">$133.98</div>
+              <div id="v2-rule" class="v2-rule"></div>
+              <div class="v2-lock-m">69 healthy venues · 0.81% spread</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        gsap.set(["#v2-s1", "#v2-s2", "#v2-s3"], { scaleX: 0 });
+        gsap.set("#v2-lock", { opacity: 0, scale: 0.92, y: 36 });
+
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#v2-wrap", { x: 200 }, { x: 0, duration: 0.4, ease: "expo.out" }, 0);
+        tl.fromTo(
+          ["#v2-r1", "#v2-r2", "#v2-r3"],
+          { x: 80, opacity: 0 },
+          { x: 0, opacity: 1, duration: 0.38, stagger: 0.08, ease: "expo.out" },
+          0.25,
+        );
+        tl.to(["#v2-s1", "#v2-s2", "#v2-s3"], { scaleX: 1, duration: 0.25, stagger: 0.14, ease: "power4.out" }, 1.45);
+        tl.to("#v2-list", { x: 960, opacity: 0, duration: 0.38, ease: "power3.in" }, 2.35);
+        tl.fromTo(
+          "#v2-lock",
+          { opacity: 0, scale: 0.92, y: 36 },
+          { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "expo.out" },
+          2.8,
+        );
+        tl.fromTo("#v2-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power4.out" }, 3.0);
+        tl.to("#v2-wrap", { scale: 1.05, opacity: 0, duration: 0.32, ease: "power3.in" }, 4.48);
+
+        window.__timelines["v2-traps"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

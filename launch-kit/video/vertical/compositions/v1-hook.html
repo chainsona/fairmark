@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face {
+          font-family: "SpaceGrotesk";
+          src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        @font-face {
+          font-family: "PlusJakartaSans";
+          src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype");
+          font-weight: 600;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+
+        #root {
+          position: absolute;
+          inset: 0;
+          background: #000000;
+          overflow: hidden;
+          font-family: "PlusJakartaSans", sans-serif;
+        }
+
+        /* Platform safe band: top 180px clear, bottom 590px clear, right 96px clear */
+        #v1-white-stage {
+          position: absolute;
+          inset: 0;
+          background: #ffffff;
+          padding: 300px 156px 640px 92px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          gap: 28px;
+        }
+        .v1-status {
+          display: flex;
+          align-items: center;
+          gap: 16px;
+        }
+        .v1-dot {
+          width: 18px;
+          height: 18px;
+          border-radius: 50%;
+          background: #ff9f0a;
+        }
+        .v1-status-txt {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 32px;
+          letter-spacing: 0.08em;
+          color: #141417;
+        }
+        .v1-hero {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 118px;
+          line-height: 0.94;
+          letter-spacing: -0.04em;
+          color: #000000;
+        }
+        .v1-sub {
+          font-family: "PlusJakartaSans", sans-serif;
+          font-weight: 600;
+          font-size: 44px;
+          color: #4b4f58;
+        }
+
+        #v1-black-stage {
+          position: absolute;
+          inset: 0;
+          background: #000000;
+          padding: 288px 156px 640px 92px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          gap: 22px;
+        }
+        .v1-kicker {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 29px;
+          letter-spacing: 0.08em;
+          color: #ff9f0a;
+        }
+        #v1-headline {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 74px;
+          line-height: 0.98;
+          letter-spacing: -0.035em;
+          color: #ffffff;
+        }
+        .v1-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 16px;
+        }
+        .v1-tile {
+          background: #141417;
+          border: 1px solid #242429;
+          border-radius: 20px;
+          padding: 22px 20px;
+          display: flex;
+          flex-direction: column;
+          gap: 6px;
+        }
+        .v1-sym {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 44px;
+          color: #ffffff;
+        }
+        .v1-iss {
+          font-size: 30px;
+          font-weight: 600;
+          color: #8e929b;
+        }
+        .v1-usd {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 36px;
+          color: #ffffff;
+          margin-top: 8px;
+        }
+        .v1-bps {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 30px;
+          color: #8e929b;
+        }
+        #v1-t4-bps {
+          color: #ff3b30;
+        }
+
+        #v1-shock {
+          background: #230909;
+          border: 2px solid #ff3b30;
+          border-radius: 24px;
+          padding: 28px 32px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 20px;
+        }
+        .v1-shock-k {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 30px;
+          color: #ff6b63;
+        }
+        .v1-shock-d {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 36px;
+          color: #ffffff;
+          margin-top: 4px;
+        }
+        #v1-loss {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 68px;
+          color: #ff3b30;
+          font-variant-numeric: tabular-nums;
+        }
+      </style>
+
+      <div id="root" data-composition-id="v1-hook" data-width="1080" data-height="1920">
+        <div id="v1-white-stage">
+          <div class="v1-status">
+            <div class="v1-dot"></div>
+            <div class="v1-status-txt">WEEKEND GAP</div>
+          </div>
+          <div class="v1-hero">WALL ST CLOSED.</div>
+          <div class="v1-sub">Solana trades 24/7.</div>
+        </div>
+
+        <div id="v1-black-stage">
+          <div>
+            <div class="v1-kicker">WEEKEND GAP · NVIDIA</div>
+            <div id="v1-headline">4 SOLANA MINTS. 1 STOCK.</div>
+          </div>
+
+          <div class="v1-grid">
+            <div id="v1-t1" class="v1-tile">
+              <div class="v1-sym">NVDAX</div>
+              <div class="v1-iss">xStocks</div>
+              <div class="v1-usd">$134.06</div>
+              <div class="v1-bps">+5.6 bps</div>
+            </div>
+            <div id="v1-t2" class="v1-tile">
+              <div class="v1-sym">NVDA</div>
+              <div class="v1-iss">Backpack</div>
+              <div class="v1-usd">$134.47</div>
+              <div class="v1-bps">+36.9 bps</div>
+            </div>
+            <div id="v1-t3" class="v1-tile">
+              <div class="v1-sym">NVDA</div>
+              <div class="v1-iss">Securitize</div>
+              <div class="v1-usd">$138.64</div>
+              <div class="v1-bps">+348 bps</div>
+            </div>
+            <div id="v1-t4" class="v1-tile">
+              <div class="v1-sym">NVDAON</div>
+              <div class="v1-iss">Ondo Thin</div>
+              <div class="v1-usd">$170.90</div>
+              <div id="v1-t4-bps" class="v1-bps">+2,755 bps</div>
+            </div>
+          </div>
+
+          <div id="v1-shock">
+            <div>
+              <div class="v1-shock-k">$100 SWAP TRAP</div>
+              <div class="v1-shock-d">Instant overpay</div>
+            </div>
+            <div id="v1-loss">-$0.00</div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        gsap.set("#v1-black-stage", { y: 1920 });
+        const tl = gsap.timeline({ paused: true });
+        const lossEl = document.getElementById("v1-loss");
+        const lossObj = { val: 0 };
+
+        tl.to("#v1-black-stage", { y: 0, duration: 0.45, ease: "power2.inOut" }, 0.95);
+        tl.set("#v1-white-stage", { opacity: 0 }, 1.42);
+
+        tl.fromTo(
+          "#v1-headline",
+          { opacity: 0, filter: "blur(8px)" },
+          { opacity: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out" },
+          1.32,
+        );
+        tl.fromTo(
+          ["#v1-t1", "#v1-t2", "#v1-t3", "#v1-t4"],
+          { x: 120, opacity: 0 },
+          { x: 0, opacity: 1, duration: 0.4, stagger: 0.07, ease: "expo.out" },
+          1.5,
+        );
+        tl.to(["#v1-t1", "#v1-t2", "#v1-t3"], { opacity: 0.36, duration: 0.25 }, 2.25);
+        tl.fromTo(
+          "#v1-t4",
+          { scale: 1, borderColor: "#242429", backgroundColor: "#141417" },
+          { scale: 1.04, borderColor: "#ff3b30", backgroundColor: "#260909", duration: 0.3, ease: "back.out(1.5)" },
+          2.25,
+        );
+        tl.fromTo("#v1-shock", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, ease: "expo.out" }, 2.35);
+        tl.to(
+          lossObj,
+          {
+            val: 27.5,
+            duration: 0.8,
+            ease: "power3.out",
+            onUpdate: () => {
+              lossEl.textContent = `-$${lossObj.val.toFixed(2)}`;
+            },
+          },
+          2.45,
+        );
+        tl.to("#v1-black-stage", { x: -1080, duration: 0.35, ease: "power3.in" }, 4.45);
+
+        window.__timelines["v1-hook"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

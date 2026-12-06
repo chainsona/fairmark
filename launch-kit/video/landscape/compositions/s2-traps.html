@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face {
+          font-family: "SpaceGrotesk";
+          src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        @font-face {
+          font-family: "PlusJakartaSans";
+          src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype");
+          font-weight: 600;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype");
+          font-weight: 500;
+        }
+        @font-face {
+          font-family: "JetBrainsMono";
+          src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+
+        #root {
+          position: absolute;
+          inset: 0;
+          background: #000000;
+          overflow: hidden;
+          font-family: "PlusJakartaSans", sans-serif;
+        }
+        #s2-wrap {
+          position: absolute;
+          inset: 0;
+          padding: 96px 128px;
+          display: flex;
+          gap: 72px;
+          align-items: center;
+        }
+        .s2-left {
+          width: 680px;
+          display: flex;
+          flex-direction: column;
+          gap: 28px;
+        }
+        .s2-kicker {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 28px;
+          letter-spacing: 0.09em;
+          color: #ff3b30;
+        }
+        #s2-title {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 92px;
+          line-height: 0.98;
+          letter-spacing: -0.035em;
+          color: #ffffff;
+        }
+        .s2-body {
+          font-family: "PlusJakartaSans", sans-serif;
+          font-weight: 600;
+          font-size: 34px;
+          line-height: 1.38;
+          color: #8e929b;
+        }
+
+        .s2-right {
+          flex: 1;
+          position: relative;
+          min-height: 680px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+        }
+        #s2-trap-list {
+          display: flex;
+          flex-direction: column;
+        }
+        .s2-trap-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding-bottom: 20px;
+          border-bottom: 2px solid #ff3b30;
+          margin-bottom: 10px;
+        }
+        .s2-trap-tab {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 34px;
+          color: #ff3b30;
+        }
+        .s2-trap-badge {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 28px;
+          color: #8e929b;
+        }
+        .s2-row {
+          position: relative;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 28px 0;
+          border-bottom: 1px solid #242429;
+        }
+        .s2-row-name {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 36px;
+          color: #ffffff;
+        }
+        .s2-row-reason {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 500;
+          font-size: 28px;
+          color: #ff3b30;
+          margin-top: 6px;
+        }
+        .s2-row-price {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 36px;
+          color: #ffffff;
+        }
+        .s2-strike {
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: 50%;
+          height: 4px;
+          background: #ff3b30;
+          transform-origin: left center;
+        }
+
+        /* Consensus Lock Overlay replacing ejected traps */
+        #s2-consensus-lock {
+          position: absolute;
+          inset: 0;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          background: #141417;
+          border: 1px solid #35353d;
+          border-radius: 28px;
+          padding: 56px;
+          gap: 24px;
+          opacity: 0;
+        }
+        .s2-lock-kicker {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 28px;
+          letter-spacing: 0.08em;
+          color: #d4ff00;
+        }
+        #s2-lock-price {
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 128px;
+          line-height: 0.96;
+          letter-spacing: -0.04em;
+          color: #ffffff;
+          font-variant-numeric: tabular-nums;
+        }
+        .s2-lock-meta {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 500;
+          font-size: 30px;
+          color: #8e929b;
+        }
+        .s2-lock-rule {
+          height: 3px;
+          background: #d4ff00;
+          transform-origin: left center;
+        }
+      </style>
+
+      <div id="root" data-composition-id="s2-traps" data-width="1920" data-height="1080">
+        <div id="s2-wrap" data-beat="fake-oi-traps">
+          <div class="s2-left">
+            <div class="s2-kicker">FAKE OPEN-INTEREST FILTER</div>
+            <div id="s2-title">RAW AVERAGES LIE</div>
+            <div class="s2-body">
+              Exchanges print $34M in volume atop $2,800 of real open interest. FairMark strips wash venues automatically.
+            </div>
+          </div>
+
+          <div class="s2-right">
+            <div id="s2-trap-list">
+              <div class="s2-trap-header">
+                <div class="s2-trap-tab">Traps Excluded (6)</div>
+                <div class="s2-trap-badge">AUTO-STRIPPED</div>
+              </div>
+
+              <div id="s2-r1" class="s2-row">
+                <div>
+                  <div class="s2-row-name">Hotcoin (Futures)</div>
+                  <div class="s2-row-reason">$2,821 OI vs $34.81M vol</div>
+                </div>
+                <div class="s2-row-price">$133.99</div>
+                <div id="s2-st1" class="s2-strike"></div>
+              </div>
+
+              <div id="s2-r2" class="s2-row">
+                <div>
+                  <div class="s2-row-name">Bitrue (Futures)</div>
+                  <div class="s2-row-reason">$2,104 OI vs $33.98M vol</div>
+                </div>
+                <div class="s2-row-price">$134.01</div>
+                <div id="s2-st2" class="s2-strike"></div>
+              </div>
+
+              <div id="s2-r3" class="s2-row">
+                <div>
+                  <div class="s2-row-name">Storm Trade</div>
+                  <div class="s2-row-reason">Tiny OI ($557.10)</div>
+                </div>
+                <div class="s2-row-price">$133.74</div>
+                <div id="s2-st3" class="s2-strike"></div>
+              </div>
+
+              <div id="s2-r4" class="s2-row">
+                <div>
+                  <div class="s2-row-name">GMX Perps V2 (Solana)</div>
+                  <div class="s2-row-reason">Tiny OI ($501.96)</div>
+                </div>
+                <div class="s2-row-price">$138.85</div>
+                <div id="s2-st4" class="s2-strike"></div>
+              </div>
+            </div>
+
+            <div id="s2-consensus-lock" data-beat="consensus-lock">
+              <div class="s2-lock-kicker">OI-WEIGHTED GLOBAL CONSENSUS</div>
+              <div id="s2-lock-price">$133.98</div>
+              <div id="s2-lock-rule" class="s2-lock-rule"></div>
+              <div class="s2-lock-meta">69 healthy venues · 0.81% spread · NVDA</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        gsap.set(["#s2-st1", "#s2-st2", "#s2-st3", "#s2-st4"], { scaleX: 0 });
+        gsap.set("#s2-consensus-lock", { opacity: 0, scale: 0.92, y: 40 });
+
+        const tl = gsap.timeline({ paused: true });
+
+        // Enter already visible & moving from right (seamless whip continuation of S1)
+        tl.fromTo(
+          "#s2-wrap",
+          { x: 260 },
+          { x: 0, duration: 0.42, ease: "expo.out" },
+          0,
+        );
+
+        // Stagger rows crisp entrance
+        tl.fromTo(
+          ["#s2-r1", "#s2-r2", "#s2-r3", "#s2-r4"],
+          { x: 90, opacity: 0 },
+          { x: 0, opacity: 1, duration: 0.42, stagger: 0.08, ease: "expo.out" },
+          0.3,
+        );
+
+        // Strike through wash venues rapidly
+        tl.to(
+          ["#s2-st1", "#s2-st2", "#s2-st3", "#s2-st4"],
+          { scaleX: 1, duration: 0.28, stagger: 0.14, ease: "power4.out" },
+          1.65,
+        );
+
+        // Eject trap rows physically off right
+        tl.to(
+          "#s2-trap-list",
+          { x: 980, opacity: 0, duration: 0.42, ease: "power3.in" },
+          2.65,
+        );
+
+        // Lock in real $133.98 Global Consensus card
+        tl.fromTo(
+          "#s2-consensus-lock",
+          { opacity: 0, scale: 0.92, y: 40 },
+          { opacity: 1, scale: 1, y: 0, duration: 0.48, ease: "expo.out" },
+          3.15,
+        );
+        tl.fromTo(
+          "#s2-lock-rule",
+          { scaleX: 0 },
+          { scaleX: 1, duration: 0.55, ease: "power4.out" },
+          3.35,
+        );
+
+        // Subtle zoom into consensus card handing off to S3
+        tl.to(
+          "#s2-wrap",
+          { scale: 1.06, opacity: 0, duration: 0.35, ease: "power3.in" },
+          4.85,
+        );
+
+        window.__timelines["s2-traps"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

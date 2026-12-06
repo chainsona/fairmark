@@ -1,0 +1,183 @@
+<!doctype html>
+<html
+  lang="en"
+  data-resolution="portrait"
+  data-composition-variables='[
+    {"id":"brandName","type":"string","label":"Brand Name","default":"FAIRMARK"},
+    {"id":"tagline","type":"string","label":"Tagline","default":"See the real price."},
+    {"id":"ctaUrl","type":"string","label":"CTA URL","default":"fairmark.maikers.com"},
+    {"id":"accent","type":"color","label":"Acid Volt Accent","default":"#D4FF00"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "SpaceGrotesk";
+        src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: "PlusJakartaSans";
+        src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype");
+        font-weight: 600;
+      }
+      @font-face {
+        font-family: "PlusJakartaSans";
+        src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: "JetBrainsMono";
+        src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype");
+        font-weight: 500;
+      }
+      @font-face {
+        font-family: "JetBrainsMono";
+        src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype");
+        font-weight: 700;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #000000;
+        color: #ffffff;
+        font-family: "PlusJakartaSans", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #000000;
+      }
+      .scene-slot {
+        position: absolute;
+        inset: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="fairmark-promo-vertical"
+      data-width="1080"
+      data-height="1920"
+      data-duration="30"
+      data-motion-blur="on"
+    >
+      <div
+        id="slot-v1-hook"
+        class="clip scene-slot"
+        data-composition-id="v1-hook"
+        data-composition-src="compositions/v1-hook.html"
+        data-start="0"
+        data-duration="4.8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="slot-v2-traps"
+        class="clip scene-slot"
+        data-composition-id="v2-traps"
+        data-composition-src="compositions/v2-traps.html"
+        data-start="4.8"
+        data-duration="4.8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="slot-v3-ruler"
+        class="clip scene-slot"
+        data-composition-id="v3-ruler"
+        data-composition-src="compositions/v3-ruler.html"
+        data-start="9.6"
+        data-duration="5.6"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="slot-v4-guardrail"
+        class="clip scene-slot"
+        data-composition-id="v4-guardrail"
+        data-composition-src="compositions/v4-guardrail.html"
+        data-start="15.2"
+        data-duration="6.4"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="slot-v5-seeker"
+        class="clip scene-slot"
+        data-composition-id="v5-seeker"
+        data-composition-src="compositions/v5-seeker.html"
+        data-start="21.6"
+        data-duration="4.2"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="slot-v6-endcard"
+        class="clip scene-slot"
+        data-composition-id="v6-endcard"
+        data-composition-src="compositions/v6-endcard.html"
+        data-start="25.8"
+        data-duration="4.2"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        data-hold="true"
+      ></div>
+
+      <!-- Peak-Aligned Studio SFX (Track 1) -->
+      <audio id="vsfx-v1-curtain" class="clip" src="assets/sfx/swoosh.mp3" data-start="0.82" data-duration="0.57" data-track-index="1" data-volume="0.65"></audio>
+      <audio id="vsfx-v1-trap" class="clip" src="assets/sfx/thud_warn.mp3" data-start="2.01" data-duration="0.8" data-track-index="1" data-volume="0.85"></audio>
+      <audio id="vsfx-v1-exit" class="clip" src="assets/sfx/swoosh.mp3" data-start="4.52" data-duration="0.57" data-track-index="1" data-volume="0.6"></audio>
+      <audio id="vsfx-v2-strike1" class="clip" src="assets/sfx/click.mp3" data-start="6.26" data-duration="0.36" data-track-index="1" data-volume="0.75"></audio>
+      <audio id="vsfx-v2-strike2" class="clip" src="assets/sfx/click.mp3" data-start="6.76" data-duration="0.36" data-track-index="1" data-volume="0.75"></audio>
+      <audio id="vsfx-v2-lock" class="clip" src="assets/sfx/drop_hit.mp3" data-start="7.61" data-duration="1.1" data-track-index="1" data-volume="0.78"></audio>
+      <audio id="vsfx-v3-dot" class="clip" src="assets/sfx/pop.mp3" data-start="11.21" data-duration="0.7" data-track-index="1" data-volume="0.75"></audio>
+      <audio id="vsfx-v3-card" class="clip" src="assets/sfx/pop.mp3" data-start="12.31" data-duration="0.7" data-track-index="1" data-volume="0.82"></audio>
+      <audio id="vsfx-v4-warn" class="clip" src="assets/sfx/thud_warn.mp3" data-start="15.51" data-duration="0.8" data-track-index="1" data-volume="0.85"></audio>
+      <audio id="vsfx-v4-switch" class="clip" src="assets/sfx/click.mp3" data-start="17.71" data-duration="0.36" data-track-index="1" data-volume="0.9"></audio>
+      <audio id="vsfx-v4-savings" class="clip" src="assets/sfx/pop.mp3" data-start="18.81" data-duration="0.7" data-track-index="1" data-volume="0.8"></audio>
+      <audio id="vsfx-v4-confirm" class="clip" src="assets/sfx/click.mp3" data-start="20.26" data-duration="0.36" data-track-index="1" data-volume="0.9"></audio>
+      <audio id="vsfx-v4-zoom" class="clip" src="assets/sfx/swoosh.mp3" data-start="20.92" data-duration="0.57" data-track-index="1" data-volume="0.72"></audio>
+      <audio id="vsfx-v5-pop" class="clip" src="assets/sfx/pop.mp3" data-start="22.41" data-duration="0.7" data-track-index="1" data-volume="0.7"></audio>
+      <audio id="vsfx-v6-riser" class="clip" src="assets/sfx/riser_impact.mp3" data-start="24.75" data-duration="2.59" data-track-index="1" data-volume="0.85"></audio>
+    </div>
+
+    <script>
+      const master = gsap.timeline({ paused: true });
+      master.to({}, { duration: 30 }, 0);
+      window.__timelines["fairmark-promo-vertical"] = master;
+    </script>
+  </body>
+</html>
