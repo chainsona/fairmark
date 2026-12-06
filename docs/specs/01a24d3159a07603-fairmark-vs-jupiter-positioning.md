@@ -80,13 +80,11 @@ Live Superteam Earn audit captured 2026-12-06 (`https://superteam.fun/earn/hacka
 
 Audited against [publishing/config.yaml](../../publishing/config.yaml), `aapt2 dump badging`, `sips`, and live HTTP checks on 2026-12-06:
 
-- **Passing:** Production RSA-2048 release-signed `42.7 MB` `arm64-v8a` APK (`com.fairmark.seeker`, `versionCode=1`, `versionName=1.0.0`, `minSdk=24`, `targetSdk=36`), 5× `1200×2670` screenshots, live `HTTP 200` `/`, `/privacy`, `/terms`, zero API keys in APK, 0% store cut, KYB/KYC supported for MaikersHQ.
-- **Technical fixes required before `dapp-store validate`:**
-  1. Generate exact `512×512` opaque PNG icon (current [icon.png](../../apps/mobile/assets/images/icon.png) is `1024×1024`).
-  2. Generate exact `1200×600` store banner (current [02-og-launch-banner.png](../../design/brand/02-og-launch-banner.png) is `1376×768`).
-  3. Update `copyright_url` in [publishing/config.yaml](../../publishing/config.yaml) from private GitHub `LICENSE` (`HTTP 404` while private) to a public `HTTP 200` URL (or flip repository public).
-  4. Run `npx @solana-mobile/dapp-store-cli validate` against `aapt2` and confirm `support@maikers.com` inbox delivery.
-- **Human-only steps:** Publisher Portal KYC/KYB at `https://publish.solanamobile.com/`, `~0.2 SOL` mainnet publisher wallet for Publisher/App/Release NFT minting, and fresh uninstall+reinstall smoke test of the production-signed APK on physical Seeker.
+- **Ready & Verified:**
+  - Production RSA-2048 release-signed `42.7 MB` `arm64-v8a` APK (`com.fairmark.seeker`, `versionCode=1`, `versionName=1.0.0`, `minSdk=24`, `targetSdk=36`).
+  - Exact opaque `512×512` icon ([icon-512.png](../../publishing/assets/icon-512.png)), `1200×600` store banner ([banner-1200x600.png](../../publishing/assets/banner-1200x600.png)), `1200×1200` feature graphic ([feature-1200x1200.png](../../publishing/assets/feature-1200x1200.png)), and 5 clean `1200×2670` store screenshots ([publishing/README.md](../../publishing/README.md)).
+  - Live `HTTP 200` `/`, `/privacy`, `/terms` (including `copyright_url` in [publishing/config.yaml](../../publishing/config.yaml)), zero API keys in APK, 0% store cut, KYB/KYC supported for MaikersHQ.
+- **Human-only steps:** Publisher Portal KYC/KYB at `https://publish.solanamobile.com/`, dedicated MaikersHQ mainnet publisher wallet (`~0.2 SOL` for Publisher/App/Release NFT minting), confirm `support@maikers.com` inbox, and fresh uninstall+reinstall smoke test of the production-signed APK on physical Seeker.
 
 ## References
 
