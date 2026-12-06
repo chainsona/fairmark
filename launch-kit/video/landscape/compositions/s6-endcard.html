@@ -17,11 +17,6 @@
           font-weight: 600;
         }
         @font-face {
-          font-family: "PlusJakartaSans";
-          src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype");
-          font-weight: 700;
-        }
-        @font-face {
           font-family: "JetBrainsMono";
           src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype");
           font-weight: 500;
@@ -32,150 +27,117 @@
           inset: 0;
           background: #000000;
           overflow: hidden;
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          justify-content: center;
-          gap: 36px;
-          padding: 80px 128px;
           font-family: "PlusJakartaSans", sans-serif;
+          color: #ffffff;
         }
 
-        .s6-lockup {
+        #s6-lockup {
+          position: absolute;
+          left: 0;
+          top: 286px;
+          width: 1920px;
           display: flex;
           align-items: center;
           justify-content: center;
-          gap: 44px;
+          gap: 28px;
         }
-        .s6-mark-svg {
-          width: 176px;
-          height: 176px;
+        #s6-mark {
+          width: 158px;
+          height: 158px;
+          flex: none;
           overflow: visible;
         }
-        #s6-wordmark-wrap {
-          overflow: hidden;
+        #s6-word-clip {
+          flex: none;
         }
         #s6-wordmark {
           font-family: "SpaceGrotesk", sans-serif;
           font-weight: 700;
-          font-size: 132px;
-          line-height: 0.95;
-          letter-spacing: 0.04em;
-          color: #ffffff;
+          font-size: 140px;
+          line-height: 1;
+          letter-spacing: 0.01em;
+          white-space: nowrap;
         }
-
         #s6-tagline {
+          position: absolute;
+          left: 0;
+          top: 508px;
+          width: 1920px;
+          text-align: center;
           font-family: "SpaceGrotesk", sans-serif;
           font-weight: 700;
-          font-size: 52px;
-          letter-spacing: -0.025em;
-          color: #d4d7de;
+          font-size: 86px;
+          letter-spacing: -0.02em;
+          white-space: nowrap;
         }
-
+        #s6-cta-row {
+          position: absolute;
+          left: 0;
+          top: 672px;
+          width: 1920px;
+          display: flex;
+          justify-content: center;
+        }
         #s6-cta-pill {
-          margin-top: 8px;
           background: #ffffff;
           color: #000000;
           border-radius: 999px;
-          padding: 24px 52px;
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 36px;
-          letter-spacing: -0.015em;
+          padding: 24px 60px;
+          font-weight: 600;
+          font-size: 54px;
+          white-space: nowrap;
         }
-
-        #s6-footer {
+        #s6-attr {
           position: absolute;
-          bottom: 68px;
-          display: flex;
-          align-items: center;
-          gap: 14px;
+          left: 0;
+          top: 942px;
+          width: 1920px;
+          text-align: center;
           font-family: "JetBrainsMono", monospace;
           font-weight: 500;
-          font-size: 28px;
+          font-size: 30px;
           color: #8e929b;
-        }
-        .s6-dot-mini {
-          width: 10px;
-          height: 10px;
-          border-radius: 50%;
-          background: #d4ff00;
+          white-space: nowrap;
         }
       </style>
 
-      <div id="root" data-composition-id="s6-endcard" data-width="1920" data-height="1080" data-hold="true">
-        <div class="s6-lockup" data-beat="endcard-lockup">
-          <svg class="s6-mark-svg" viewBox="0 0 256 256" width="176" height="176">
-            <path
-              id="s6-f-stem"
-              fill="#FFFFFF"
-              d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z"
-            />
-            <circle id="s6-f-dot" cx="178" cy="196" r="26" fill="#D4FF00" />
+      <div id="root" data-composition-id="s6-endcard" data-width="1920" data-height="1080">
+        <div id="s6-lockup" data-beat="mark-lock">
+          <svg id="s6-mark" viewBox="0 0 256 256">
+            <path id="s6-f" fill="#FFFFFF" d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z" />
+            <circle id="s6-dot" cx="178" cy="196" r="26" fill="#D4FF00" />
           </svg>
-          <div id="s6-wordmark-wrap">
+          <div id="s6-word-clip">
             <div id="s6-wordmark" data-var-text="brandName">FAIRMARK</div>
           </div>
         </div>
-
         <div id="s6-tagline" data-var-text="tagline">See the real price.</div>
-
-        <div id="s6-cta-pill" data-var-text="ctaUrl">fairmark.maikers.com</div>
-
-        <div id="s6-footer">
-          <div class="s6-dot-mini"></div>
-          <span>Solana Seeker · Data by Coingecko API · Labels by FairMark</span>
+        <div id="s6-cta-row">
+          <div id="s6-cta-pill" data-var-text="ctaUrl">fairmark.maikers.com</div>
         </div>
+        <div id="s6-attr">Solana Seeker · Data by Coingecko API · Scores &amp; labels by FairMark</div>
       </div>
 
       <script>
+        gsap.set("#s6-f", { y: -90, opacity: 0 });
+        gsap.set("#s6-dot", { scale: 0, svgOrigin: "178 196" });
+        gsap.set("#s6-word-clip", { clipPath: "inset(0% 100% 0% 0%)" });
+        gsap.set("#s6-tagline", { opacity: 0, filter: "blur(10px)" });
+        gsap.set("#s6-cta-pill", { opacity: 0, scale: 0.9, transformOrigin: "50% 50%" });
+        gsap.set("#s6-attr", { opacity: 0 });
+
         const tl = gsap.timeline({ paused: true });
 
-        // 1. White geometric F drops cleanly into frame
-        tl.fromTo(
-          "#s6-f-stem",
-          { y: -64, opacity: 0 },
-          { y: 0, opacity: 1, duration: 0.52, ease: "expo.out" },
-          0.08,
-        );
+        // The F drops in, the Acid Volt dot snaps on the final hit (local 0.4 = 29.0 s)
+        tl.to("#s6-f", { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.04);
+        tl.to("#s6-dot", { scale: 1, duration: 0.2, ease: "back.out(2.2)" }, 0.4);
 
-        // 2. Acid Volt equilibrium dot snaps sharply on riser impact peak (local 0.85s = global 28.65s)
-        tl.fromTo(
-          "#s6-f-dot",
-          { scale: 0, opacity: 0, transformOrigin: "178px 196px" },
-          { scale: 1, opacity: 1, duration: 0.34, ease: "back.out(1.7)" },
-          0.62,
-        );
+        // Wordmark wipes on beside it
+        tl.to("#s6-word-clip", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.4, ease: "power3.out" }, 0.48);
 
-        // 3. Wordmark wipes cleanly out from behind left mask
-        tl.fromTo(
-          "#s6-wordmark",
-          { x: -160, opacity: 0 },
-          { x: 0, opacity: 1, duration: 0.5, ease: "power4.out" },
-          0.86,
-        );
-
-        // 4. Tagline sharpens dead-still
-        tl.fromTo(
-          "#s6-tagline",
-          { opacity: 0, filter: "blur(8px)" },
-          { opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out" },
-          1.25,
-        );
-
-        // 5. Stark pure-white CTA pill + CoinGecko attribution settle by 1.55s -> crisp 2.65s+ hold
-        tl.fromTo(
-          "#s6-cta-pill",
-          { y: 28, opacity: 0 },
-          { y: 0, opacity: 1, duration: 0.35, ease: "expo.out" },
-          1.25,
-        );
-        tl.fromTo(
-          "#s6-footer",
-          { opacity: 0 },
-          { opacity: 1, duration: 0.28, ease: "power2.out" },
-          1.15,
-        );
+        tl.to("#s6-tagline", { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 0.92);
+        tl.to("#s6-cta-pill", { opacity: 1, scale: 1, duration: 0.22, ease: "expo.out" }, 1.2);
+        tl.to("#s6-attr", { opacity: 1, duration: 0.2, ease: "power2.out" }, 0.7);
 
         window.__timelines["s6-endcard"] = tl;
       </script>

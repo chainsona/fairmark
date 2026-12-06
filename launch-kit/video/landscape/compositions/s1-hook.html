@@ -13,8 +13,13 @@
         }
         @font-face {
           font-family: "PlusJakartaSans";
-          src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype");
-          font-weight: 600;
+          src: url("assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype");
+          font-weight: 500;
+        }
+        @font-face {
+          font-family: "PlusJakartaSans";
+          src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype");
+          font-weight: 700;
         }
         @font-face {
           font-family: "JetBrainsMono";
@@ -30,342 +35,321 @@
         #root {
           position: absolute;
           inset: 0;
-          background: #000000;
+          background: #ffffff;
           overflow: hidden;
           font-family: "PlusJakartaSans", sans-serif;
         }
 
-        /* World 1: Stark Editorial White Shock (visible at Frame 0!) */
-        #s1-white-stage {
+        /* World 1: white editorial shock */
+        #s1-white {
           position: absolute;
           inset: 0;
           background: #ffffff;
-          display: flex;
-          flex-direction: column;
-          justify-content: center;
-          padding: 96px 140px;
-          gap: 28px;
+          color: #000000;
         }
-        .s1-status-row {
+        #s1-kicker {
+          position: absolute;
+          left: 96px;
+          top: 84px;
           display: flex;
           align-items: center;
-          gap: 16px;
+          gap: 18px;
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 36px;
+          letter-spacing: 0.1em;
         }
-        .s1-amber-dot {
-          width: 16px;
-          height: 16px;
+        #s1-dot {
+          width: 24px;
+          height: 24px;
           border-radius: 50%;
           background: #ff9f0a;
         }
-        .s1-status-text {
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 700;
-          font-size: 30px;
-          letter-spacing: 0.08em;
-          color: #141417;
-        }
-        .s1-hero-white {
+        #s1-title {
+          position: absolute;
+          left: 84px;
+          top: 128px;
           font-family: "SpaceGrotesk", sans-serif;
           font-weight: 700;
-          font-size: 146px;
-          line-height: 0.94;
-          letter-spacing: -0.04em;
-          color: #000000;
+          font-size: 404px;
+          line-height: 0.84;
+          letter-spacing: -0.035em;
+          white-space: nowrap;
         }
-        .s1-sub-white {
-          font-family: "PlusJakartaSans", sans-serif;
-          font-weight: 600;
-          font-size: 42px;
-          color: #4b4f58;
-          letter-spacing: -0.015em;
+        #s1-sub {
+          position: absolute;
+          left: 96px;
+          top: 852px;
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 104px;
+          letter-spacing: -0.03em;
+          white-space: nowrap;
+        }
+        .s1-w {
+          display: inline-block;
+          margin-right: 0.22em;
         }
 
-        /* Curtain flood into World 2 Carbon Void */
-        #s1-black-stage {
+        /* World 2: black ledger + loss */
+        #s1-black {
           position: absolute;
           inset: 0;
           background: #000000;
-          display: flex;
-          flex-direction: column;
-          justify-content: space-between;
-          padding: 96px 128px;
-        }
-        .s1-top-bar {
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          border-bottom: 1px solid #242429;
-          padding-bottom: 24px;
-        }
-        .s1-top-kicker {
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 700;
-          font-size: 28px;
-          letter-spacing: 0.09em;
-          color: #8e929b;
-        }
-        .s1-top-session {
-          display: flex;
-          align-items: center;
-          gap: 12px;
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 700;
-          font-size: 28px;
-          color: #ff9f0a;
-        }
-        #s1-headline {
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 98px;
-          line-height: 1.02;
-          letter-spacing: -0.035em;
           color: #ffffff;
         }
-        .s1-mints-row {
-          display: flex;
-          gap: 24px;
-          align-items: stretch;
+        #s1-ledger {
+          position: absolute;
+          inset: 0;
         }
-        .s1-mint-tile {
-          flex: 1;
-          background: #141417;
-          border: 1px solid #242429;
-          border-radius: 22px;
-          padding: 32px 28px;
-          display: flex;
-          flex-direction: column;
-          justify-content: space-between;
-          min-height: 256px;
-        }
-        .s1-mint-sym {
+        #s1-head {
+          position: absolute;
+          left: 96px;
+          top: 72px;
           font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 104px;
+          letter-spacing: -0.035em;
+          white-space: nowrap;
+        }
+        .s1-hw {
+          display: inline-block;
+          margin-right: 0.2em;
+        }
+        .s1-row {
+          position: absolute;
+          left: 96px;
+          width: 1728px;
+          height: 178px;
+          display: flex;
+          align-items: center;
+          border-top: 2px solid #242429;
+        }
+        #s1-row-1 {
+          top: 250px;
+        }
+        #s1-row-2 {
+          top: 428px;
+        }
+        #s1-row-3 {
+          top: 606px;
+        }
+        #s1-row-4 {
+          top: 784px;
+          border-bottom: 2px solid #242429;
+        }
+        .s1-fill {
+          position: absolute;
+          left: -96px;
+          top: 0;
+          width: 1920px;
+          height: 100%;
+          background: #ff453a;
+        }
+        .s1-cell {
+          position: relative;
+        }
+        .s1-rank {
+          width: 120px;
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 500;
+          font-size: 40px;
+          color: #8e929b;
+        }
+        .s1-sym {
+          width: 480px;
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 96px;
+          letter-spacing: -0.03em;
+        }
+        .s1-iss {
+          flex: 1;
+          font-weight: 500;
+          font-size: 42px;
+          color: #8e929b;
+        }
+        .s1-price {
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 700;
+          font-size: 92px;
+          letter-spacing: -0.02em;
+        }
+        .s1-bps {
+          width: 390px;
+          text-align: right;
+          font-family: "JetBrainsMono", monospace;
           font-weight: 700;
           font-size: 46px;
-          letter-spacing: -0.02em;
-          color: #ffffff;
-        }
-        .s1-mint-issuer {
-          font-family: "PlusJakartaSans", sans-serif;
-          font-weight: 600;
-          font-size: 28px;
           color: #8e929b;
-          margin-top: 6px;
         }
-        .s1-mint-price {
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 700;
-          font-size: 38px;
-          color: #ffffff;
-          margin-top: 28px;
-        }
-        .s1-mint-bps {
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 700;
-          font-size: 28px;
-          color: #8e929b;
-          margin-top: 6px;
-        }
-        #s1-tile-4 {
-          border-color: #3a1a1a;
-        }
-        #s1-tile-4-bps {
-          color: #ff3b30;
+        #s1-row-1 .s1-bps {
+          color: #d4ff00;
         }
 
-        /* Bottom shock callout bar */
-        #s1-shock-bar {
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          background: #1f0a0a;
-          border: 2px solid #ff3b30;
-          border-radius: 22px;
-          padding: 30px 42px;
+        #s1-loss {
+          position: absolute;
+          inset: 0;
+          background: #000000;
         }
-        .s1-shock-left {
-          display: flex;
-          flex-direction: column;
-          gap: 6px;
-        }
-        .s1-shock-label {
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 700;
-          font-size: 28px;
-          letter-spacing: 0.08em;
-          color: #ff6b63;
-        }
-        .s1-shock-desc {
+        #s1-loss-kicker {
+          position: absolute;
+          left: 96px;
+          top: 84px;
           font-family: "SpaceGrotesk", sans-serif;
           font-weight: 700;
-          font-size: 44px;
-          color: #ffffff;
-          letter-spacing: -0.02em;
-        }
-        #s1-loss-counter {
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 76px;
+          font-size: 92px;
           letter-spacing: -0.03em;
-          color: #ff3b30;
-          font-variant-numeric: tabular-nums;
+          white-space: nowrap;
+        }
+        #s1-num {
+          position: absolute;
+          left: 70px;
+          top: 178px;
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 560px;
+          line-height: 1;
+          letter-spacing: -0.045em;
+          color: #ff453a;
+          white-space: nowrap;
+        }
+        #s1-loss-sub {
+          position: absolute;
+          left: 96px;
+          top: 756px;
+          font-family: "SpaceGrotesk", sans-serif;
+          font-weight: 700;
+          font-size: 104px;
+          letter-spacing: -0.03em;
+          white-space: nowrap;
+        }
+        #s1-loss-src {
+          position: absolute;
+          left: 96px;
+          top: 916px;
+          font-family: "JetBrainsMono", monospace;
+          font-weight: 500;
+          font-size: 40px;
+          color: #8e929b;
+          white-space: nowrap;
+        }
+        .s1-lw {
+          display: inline-block;
+          margin-right: 0.2em;
         }
       </style>
 
       <div id="root" data-composition-id="s1-hook" data-width="1920" data-height="1080">
-        <!-- Frame 0 Thumbnail: Stark White Shock -->
-        <div id="s1-white-stage" data-beat="hook-frame0">
-          <div class="s1-status-row">
-            <div class="s1-amber-dot"></div>
-            <div class="s1-status-text">WEEKEND GAP</div>
+        <div id="s1-white" data-beat="wall-st-closed">
+          <div id="s1-kicker"><span id="s1-dot"></span>WEEKEND GAP</div>
+          <div id="s1-title">
+            <div>WALL ST</div>
+            <div>CLOSED</div>
           </div>
-          <div class="s1-hero-white">WALL ST CLOSED.</div>
-          <div class="s1-sub-white">Solana trades 24/7.</div>
+          <div id="s1-sub">
+            <span class="s1-w">Solana</span><span class="s1-w">trades</span><span class="s1-w">24/7</span>
+          </div>
         </div>
 
-        <!-- World 2 Flood: 4 Colliding NVDA Mints + -$27.50 Loss -->
-        <div id="s1-black-stage" data-beat="hook-trap">
-          <div class="s1-top-bar">
-            <div class="s1-top-kicker">SOLANA SPL CENSUS · NVIDIA</div>
-            <div class="s1-top-session">
-              <div class="s1-amber-dot"></div>
-              <span>WEEKEND GAP</span>
+        <div id="s1-black">
+          <div id="s1-ledger" data-beat="four-mints">
+            <div id="s1-head">
+              <span class="s1-hw">4</span><span class="s1-hw">SOLANA</span><span class="s1-hw">MINTS.</span
+              ><span class="s1-hw">1</span><span class="s1-hw">STOCK.</span>
+            </div>
+            <div id="s1-row-1" class="s1-row">
+              <div class="s1-cell s1-rank">#1</div>
+              <div class="s1-cell s1-sym">NVDAX</div>
+              <div class="s1-cell s1-iss">xStocks</div>
+              <div class="s1-cell s1-price">$134.06</div>
+              <div class="s1-cell s1-bps">+5.6 bps</div>
+            </div>
+            <div id="s1-row-2" class="s1-row">
+              <div class="s1-cell s1-rank">#2</div>
+              <div class="s1-cell s1-sym">NVDA</div>
+              <div class="s1-cell s1-iss">Backpack</div>
+              <div class="s1-cell s1-price">$134.47</div>
+              <div class="s1-cell s1-bps">+36.9 bps</div>
+            </div>
+            <div id="s1-row-3" class="s1-row">
+              <div class="s1-cell s1-rank">#3</div>
+              <div class="s1-cell s1-sym">NVDA</div>
+              <div class="s1-cell s1-iss">Securitize</div>
+              <div class="s1-cell s1-price">$138.64</div>
+              <div class="s1-cell s1-bps">+348.0 bps</div>
+            </div>
+            <div id="s1-row-4" class="s1-row">
+              <div id="s1-fill" class="s1-fill"></div>
+              <div class="s1-cell s1-rank s1-r4">#4</div>
+              <div class="s1-cell s1-sym">NVDAON</div>
+              <div class="s1-cell s1-iss s1-r4">Ondo Finance</div>
+              <div class="s1-cell s1-price">$170.90</div>
+              <div class="s1-cell s1-bps s1-r4">+2755.5 bps</div>
             </div>
           </div>
 
-          <div id="s1-headline">4 SOLANA MINTS. 1 STOCK.</div>
-
-          <div class="s1-mints-row">
-            <div id="s1-tile-1" class="s1-mint-tile">
-              <div>
-                <div class="s1-mint-sym">NVDAX</div>
-                <div class="s1-mint-issuer">xStocks</div>
-              </div>
-              <div>
-                <div class="s1-mint-price">$134.06</div>
-                <div class="s1-mint-bps">+5.6 bps</div>
-              </div>
+          <div id="s1-loss" data-beat="loss-27-50">
+            <div id="s1-loss-kicker">
+              <span class="s1-lw">PICK</span><span class="s1-lw">THE</span><span class="s1-lw">WRONG</span
+              ><span class="s1-lw">ONE</span>
             </div>
-
-            <div id="s1-tile-2" class="s1-mint-tile">
-              <div>
-                <div class="s1-mint-sym">NVDA</div>
-                <div class="s1-mint-issuer">Backpack</div>
-              </div>
-              <div>
-                <div class="s1-mint-price">$134.47</div>
-                <div class="s1-mint-bps">+36.9 bps</div>
-              </div>
+            <div id="s1-num">$27.50</div>
+            <div id="s1-loss-sub">
+              <span class="s1-lw">extra</span><span class="s1-lw">cost</span><span class="s1-lw">per</span
+              ><span class="s1-lw">$100</span>
             </div>
-
-            <div id="s1-tile-3" class="s1-mint-tile">
-              <div>
-                <div class="s1-mint-sym">NVDA</div>
-                <div class="s1-mint-issuer">Securitize</div>
-              </div>
-              <div>
-                <div class="s1-mint-price">$138.64</div>
-                <div class="s1-mint-bps">+348.0 bps</div>
-              </div>
-            </div>
-
-            <div id="s1-tile-4" class="s1-mint-tile">
-              <div>
-                <div class="s1-mint-sym">NVDAON</div>
-                <div class="s1-mint-issuer">Ondo Thin Pool</div>
-              </div>
-              <div>
-                <div class="s1-mint-price">$170.90</div>
-                <div id="s1-tile-4-bps" class="s1-mint-bps">+2,755 bps</div>
-              </div>
-            </div>
-          </div>
-
-          <div id="s1-shock-bar">
-            <div class="s1-shock-left">
-              <div class="s1-shock-label">WRONG MINT ON A $100 SWAP</div>
-              <div class="s1-shock-desc">Instant overpay before slippage</div>
-            </div>
-            <div id="s1-loss-counter">-$0.00</div>
+            <div id="s1-loss-src" class="s1-lw">NVDAON +2755.5 bps vs global consensus</div>
           </div>
         </div>
       </div>
 
       <script>
+        gsap.set(".s1-w", { opacity: 0, filter: "blur(10px)" });
+        gsap.set("#s1-black", { y: 1080 });
+        gsap.set(".s1-hw", { opacity: 0, filter: "blur(10px)" });
+        gsap.set(".s1-row", { opacity: 0, x: 160 });
+        gsap.set("#s1-fill", { scaleX: 0, transformOrigin: "0% 50%" });
+        gsap.set("#s1-loss", { opacity: 0 });
+        gsap.set("#s1-num", { scale: 1.3, filter: "blur(28px)", transformOrigin: "0% 50%" });
+        gsap.set(".s1-lw", { opacity: 0, filter: "blur(10px)" });
+
         const tl = gsap.timeline({ paused: true });
-        const lossEl = document.getElementById("s1-loss-counter");
-        const lossObj = { val: 0 };
 
-        // Frame 0 holds Stark White shock cleanly for 0.95s (fully readable), then black curtain sweeps up
-        tl.fromTo(
-          "#s1-black-stage",
-          { y: 1080 },
-          { y: 0, duration: 0.48, ease: "power2.inOut" },
-          0.95,
-        );
-        // Hide white stage once black curtain completely covers viewport (prevents overlap & whip sliver)
-        tl.set("#s1-white-stage", { opacity: 0 }, 1.45);
+        // World 1: the sub line lands word by word, "24/7" on the 1.0 tick
+        tl.to(".s1-w", { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.25 }, 0.5);
 
-        // Headline sharpens via blur-to-sharp (no slide-up)
-        tl.fromTo(
-          "#s1-headline",
-          { opacity: 0, filter: "blur(10px)" },
-          { opacity: 1, filter: "blur(0px)", duration: 0.34, ease: "expo.out" },
-          1.35,
-        );
+        // Curtain: black rises over white
+        tl.to("#s1-black", { y: 0, duration: 0.42, ease: "power4.inOut" }, 1.5);
 
-        // 4 colliding NVDA tiles snap horizontally from right
-        tl.fromTo(
-          ["#s1-tile-1", "#s1-tile-2", "#s1-tile-3", "#s1-tile-4"],
-          { x: 160, opacity: 0 },
-          { x: 0, opacity: 1, duration: 0.42, stagger: 0.07, ease: "expo.out" },
-          1.55,
-        );
+        tl.to("#s1-white", { opacity: 0, duration: 0.02, ease: "none" }, 1.94);
 
-        // Tile 4 turns full crimson alarm & pops slightly while tiles 1-3 dim
-        tl.to(
-          ["#s1-tile-1", "#s1-tile-2", "#s1-tile-3"],
-          { opacity: 0.38, duration: 0.28, ease: "power2.out" },
-          2.35,
-        );
-        tl.fromTo(
-          "#s1-tile-4",
-          { scale: 1, borderColor: "#3a1a1a", backgroundColor: "#141417" },
-          {
-            scale: 1.04,
-            borderColor: "#ff3b30",
-            backgroundColor: "#260909",
-            duration: 0.32,
-            ease: "back.out(1.5)",
-          },
-          2.35,
-        );
+        // Headline, word by word
+        tl.to(".s1-hw", { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger: 0.07 }, 1.95);
 
-        // Shock bar snaps up + counter ticks -$0.00 -> -$27.50
-        tl.fromTo(
-          "#s1-shock-bar",
-          { y: 80, opacity: 0 },
-          { y: 0, opacity: 1, duration: 0.36, ease: "expo.out" },
-          2.45,
-        );
-        tl.to(
-          lossObj,
-          {
-            val: 27.5,
-            duration: 0.85,
-            ease: "power3.out",
-            onUpdate: () => {
-              lossEl.textContent = `-$${lossObj.val.toFixed(2)}`;
-            },
-          },
-          2.55,
-        );
+        // Ledger rows on the half-beats
+        tl.to("#s1-row-1", { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 2.5);
+        tl.to("#s1-row-2", { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 2.75);
+        tl.to("#s1-row-3", { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 3.0);
+        tl.to("#s1-row-4", { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 3.25);
 
-        // Accelerating whip-exit left into S2
-        tl.to(
-          "#s1-black-stage",
-          { x: -1920, duration: 0.38, ease: "power3.in" },
-          4.62,
-        );
+        // The trap: row 4 floods crimson, the rest dims
+        tl.to("#s1-fill", { scaleX: 1, duration: 0.22, ease: "power3.out" }, 3.5);
+        tl.to(".s1-r4", { color: "#000000", duration: 0.12, ease: "none" }, 3.52);
+        tl.to("#s1-row-4 .s1-sym, #s1-row-4 .s1-price", { color: "#000000", duration: 0.12, ease: "none" }, 3.52);
+        tl.to("#s1-row-1, #s1-row-2, #s1-row-3, #s1-head", { opacity: 0.25, duration: 0.2, ease: "power2.out" }, 3.5);
+
+        // Ledger leaves up, the number lands
+        tl.to("#s1-ledger", { y: -1100, duration: 0.24, ease: "power3.in" }, 3.76);
+        tl.to("#s1-loss", { opacity: 1, duration: 0.03, ease: "none" }, 3.98);
+        tl.to("#s1-ledger", { opacity: 0, duration: 0.02, ease: "none" }, 4.02);
+        tl.to("#s1-num", { scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 4.0);
+        tl.to("#s1-loss-kicker .s1-lw", { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger: 0.06 }, 4.1);
+        tl.to("#s1-loss-sub .s1-lw", { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger: 0.06 }, 4.3);
+        tl.to("#s1-loss-src", { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 4.02);
+
+        // Whip left into the trap list
+        tl.to("#s1-loss", { x: -2000, duration: 0.24, ease: "power3.in" }, 5.76);
 
         window.__timelines["s1-hook"] = tl;
       </script>

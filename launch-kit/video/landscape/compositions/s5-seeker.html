@@ -16,222 +16,111 @@
           src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype");
           font-weight: 600;
         }
-        @font-face {
-          font-family: "JetBrainsMono";
-          src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype");
-          font-weight: 500;
-        }
-        @font-face {
-          font-family: "JetBrainsMono";
-          src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype");
-          font-weight: 700;
-        }
 
         #root {
           position: absolute;
           inset: 0;
-          background: #08080a;
+          background: #000000;
           overflow: hidden;
           font-family: "PlusJakartaSans", sans-serif;
         }
 
-        #s5-bg-plate {
+        .s5-line {
           position: absolute;
-          inset: 0;
-          background: linear-gradient(125deg, #000000 0%, #101014 55%, #000000 100%);
-        }
-
-        #s5-content {
-          position: absolute;
-          inset: 0;
-          padding: 72px 116px;
-          display: flex;
-          align-items: center;
-          gap: 88px;
-        }
-
-        /* Real physical Solana Seeker frames — zero 3D distortion */
-        .s5-phones {
-          position: relative;
-          width: 720px;
-          height: 920px;
-          display: flex;
-          align-items: center;
-          justify-content: flex-start;
-        }
-        .s5-phone-frame {
-          background: #141417;
-          border: 3px solid #32323a;
-          border-radius: 44px;
-          padding: 12px;
-          box-shadow: 0 36px 80px rgba(0, 0, 0, 0.72);
-          overflow: hidden;
-        }
-        #s5-phone-main {
-          position: relative;
-          width: 404px;
-          height: 874px;
-          z-index: 2;
-        }
-        #s5-phone-back {
-          position: absolute;
-          left: 340px;
-          top: 72px;
-          width: 356px;
-          height: 774px;
-          z-index: 1;
-          border-color: #24242a;
-        }
-        .s5-phone-img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-          border-radius: 34px;
-          display: block;
-        }
-
-        /* Right architectural specs column */
-        .s5-copy {
-          flex: 1;
-          display: flex;
-          flex-direction: column;
-          gap: 36px;
-        }
-        .s5-kicker {
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 700;
-          font-size: 28px;
-          letter-spacing: 0.09em;
-          color: #d4ff00;
-        }
-        #s5-headline {
+          left: 90px;
           font-family: "SpaceGrotesk", sans-serif;
           font-weight: 700;
-          font-size: 88px;
-          line-height: 0.98;
+          font-size: 190px;
+          line-height: 1;
           letter-spacing: -0.035em;
           color: #ffffff;
+          white-space: nowrap;
         }
-        .s5-specs {
-          display: flex;
-          flex-direction: column;
+        #s5-l1 {
+          top: 132px;
         }
-        .s5-spec-row {
-          padding: 24px 0;
-          border-top: 1px solid #242429;
-          display: flex;
-          flex-direction: column;
-          gap: 6px;
+        #s5-l2 {
+          top: 316px;
         }
-        .s5-spec-row:last-child {
-          border-bottom: 1px solid #242429;
+        #s5-l3 {
+          top: 500px;
         }
-        .s5-spec-title {
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 36px;
-          color: #ffffff;
-        }
-        .s5-spec-desc {
-          font-family: "PlusJakartaSans", sans-serif;
+        #s5-proof {
+          position: absolute;
+          left: 96px;
+          top: 768px;
           font-weight: 600;
-          font-size: 28px;
-          color: #8e929b;
+          font-size: 56px;
+          color: #d4d7de;
+          white-space: nowrap;
         }
 
-        /* White arrival curtain peeling cleanly from S4 CTA zoom */
-        #s5-white-peel {
+        /* Plain bezel around the real screens; bleeds off the bottom of the frame */
+        #s5-device {
+          position: absolute;
+          left: 1010px;
+          top: 84px;
+          width: 814px;
+          height: 1120px;
+          border: 12px solid #26262c;
+          border-bottom: none;
+          border-radius: 84px 84px 0 0;
+          background: #000000;
+          overflow: hidden;
+        }
+        .s5-screen {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 790px;
+          height: 1758px;
+          display: block;
+        }
+        #s5-dip {
           position: absolute;
           inset: 0;
-          background: #ffffff;
-          z-index: 20;
-          pointer-events: none;
+          background: #000000;
         }
       </style>
 
       <div id="root" data-composition-id="s5-seeker" data-width="1920" data-height="1080">
-        <div id="s5-bg-plate"></div>
+        <div id="s5-l1" class="s5-line">BUILT FOR</div>
+        <div id="s5-l2" class="s5-line">SOLANA</div>
+        <div id="s5-l3" class="s5-line">SEEKER</div>
+        <div id="s5-proof">SGT verified · Seed Vault signing</div>
 
-        <div id="s5-content" data-beat="seeker-payoff">
-          <div class="s5-phones">
-            <div id="s5-phone-main" class="s5-phone-frame">
-              <img class="s5-phone-img" src="assets/images/seeker-home.png" alt="FairMark Home Cockpit on Solana Seeker" />
-            </div>
-            <div id="s5-phone-back" class="s5-phone-frame">
-              <img class="s5-phone-img" src="assets/images/seeker-pass.png" alt="FairMark Seeker Hardware Pass" />
-            </div>
-          </div>
-
-          <div class="s5-copy">
-            <div class="s5-kicker">NATIVE ANDROID · SEEKER CONNECT</div>
-            <div id="s5-headline">BUILT FOR SOLANA SEEKER</div>
-            <div class="s5-specs">
-              <div id="s5-sp1" class="s5-spec-row">
-                <div class="s5-spec-title">Seed Vault 1-Tap Execution</div>
-                <div class="s5-spec-desc">Verified Jupiter V0 swaps and on-chain Memo proofs</div>
-              </div>
-              <div id="s5-sp2" class="s5-spec-row">
-                <div class="s5-spec-title">Seeker OS Native</div>
-                <div class="s5-spec-desc">Home-screen spread widget and Android Share Sheet</div>
-              </div>
-              <div id="s5-sp3" class="s5-spec-row">
-                <div class="s5-spec-title">Zero API Keys in APK</div>
-                <div class="s5-spec-desc">Live Analyst Pro proxy · SGT verified hardware pass</div>
-              </div>
-            </div>
-          </div>
+        <div id="s5-device" data-layout-allow-overflow data-beat="seeker-native">
+          <img id="s5-home" class="s5-screen" src="assets/images/seeker-home.png" alt="FairMark Home on Solana Seeker" />
+          <img id="s5-pass" class="s5-screen" src="assets/images/seeker-pass.png" alt="FairMark Seeker Pass" />
         </div>
 
-        <div id="s5-white-peel"></div>
+        <div id="s5-dip"></div>
       </div>
 
       <script>
+        gsap.set(".s5-line", { opacity: 0, scale: 1.1, transformOrigin: "0% 50%" });
+        gsap.set("#s5-proof", { opacity: 0, filter: "blur(10px)" });
+        gsap.set("#s5-device", { y: 1100 });
+        gsap.set("#s5-pass", { x: 800 });
+        gsap.set("#s5-dip", { opacity: 0 });
+
         const tl = gsap.timeline({ paused: true });
 
-        // Crisp editorial shutter wipe UP from S4 white CTA zoom (zero muddy gray frame!)
-        tl.fromTo(
-          "#s5-white-peel",
-          { y: 0 },
-          { y: -1080, duration: 0.34, ease: "expo.out" },
-          0,
-        );
+        // Title: one line per half-beat
+        tl.to("#s5-l1", { opacity: 1, scale: 1, duration: 0.14, ease: "power4.out" }, 0.02);
+        tl.to("#s5-l2", { opacity: 1, scale: 1, duration: 0.14, ease: "power4.out" }, 0.25);
+        tl.to("#s5-l3", { opacity: 1, scale: 1, duration: 0.14, ease: "power4.out" }, 0.5);
 
-        // Main Seeker Home Cockpit enters crisp & bold; Seeker Pass fans smoothly behind
-        tl.fromTo(
-          "#s5-phone-main",
-          { y: 120, opacity: 0 },
-          { y: 0, opacity: 1, duration: 0.58, ease: "expo.out" },
-          0.12,
-        );
-        tl.fromTo(
-          "#s5-phone-back",
-          { x: -120, opacity: 0 },
-          { x: 0, opacity: 0.88, duration: 0.62, ease: "expo.out" },
-          0.42,
-        );
+        // The real Home screen rises
+        tl.to("#s5-device", { y: 0, duration: 0.55, ease: "expo.out" }, 0.08);
 
-        // Headline lands crisp via blur-sharp (dead still after landing)
-        tl.fromTo(
-          "#s5-headline",
-          { opacity: 0, filter: "blur(8px)" },
-          { opacity: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out" },
-          0.32,
-        );
+        // Screen slides to the Seeker Pass, the proof line lands with it
+        tl.to("#s5-home", { x: -800, duration: 0.4, ease: "power3.inOut" }, 0.95);
+        tl.to("#s5-pass", { x: 0, duration: 0.4, ease: "power3.inOut" }, 0.95);
+        tl.to("#s5-proof", { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 1.0);
 
-        // Hairline spec rows stagger cleanly
-        tl.fromTo(
-          ["#s5-sp1", "#s5-sp2", "#s5-sp3"],
-          { x: 64, opacity: 0 },
-          { x: 0, opacity: 1, duration: 0.42, stagger: 0.12, ease: "expo.out" },
-          0.75,
-        );
-
-        // Clean dip-out as riser builds toward End Card
-        tl.to(
-          "#s5-content",
-          { opacity: 0, scale: 0.96, duration: 0.38, ease: "power3.in" },
-          4.42,
-        );
+        // Dip before the cut to the end card
+        tl.to("#s5-dip", { opacity: 0.45, duration: 0.1, ease: "none" }, 2.48);
 
         window.__timelines["s5-seeker"] = tl;
       </script>

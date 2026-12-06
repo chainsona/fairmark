@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        #root {
+          position: absolute;
+          inset: 0;
+          background: #000000;
+          overflow: hidden;
+        }
+
+        /* Camera over the real NVDA consensus screen (1200 x 2670 screenshot px) */
+        #s3-cam {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 1200px;
+          height: 2670px;
+        }
+        #s3-shot {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 1200px;
+          height: 2670px;
+          display: block;
+        }
+        /* Masks in the card's own colour: they wipe off to reveal the real pixels */
+        .s3-mask {
+          position: absolute;
+          background: #141417;
+        }
+        #s3-ring {
+          position: absolute;
+          left: 49px;
+          top: 1634px;
+          width: 1102px;
+          height: 550px;
+          border: 5px solid #d4ff00;
+          border-radius: 60px;
+        }
+      </style>
+
+      <div id="root" data-composition-id="s3-consensus" data-width="1920" data-height="1080">
+        <div id="s3-cam" data-layout-allow-overflow data-beat="consensus-mark">
+          <img
+            id="s3-shot"
+            src="assets/images/seeker-nvda-consensus.png"
+            alt="FairMark NVDA global consensus mark on Seeker"
+          />
+          <div id="s3-mask-chart" class="s3-mask" style="left: 676px; top: 546px; width: 436px; height: 146px"></div>
+          <div id="s3-mask-ruler" class="s3-mask" style="left: 95px; top: 1062px; width: 1012px; height: 72px"></div>
+          <div id="s3-mask-leg1" class="s3-mask" style="left: 95px; top: 1148px; width: 700px; height: 62px"></div>
+          <div id="s3-mask-leg2" class="s3-mask" style="left: 95px; top: 1222px; width: 560px; height: 64px"></div>
+          <div id="s3-mask-pool" class="s3-mask" style="left: 95px; top: 2120px; width: 1012px; height: 24px"></div>
+          <div id="s3-ring"></div>
+        </div>
+      </div>
+
+      <script>
+        const S = 1.6;
+        gsap.set("#s3-cam", { transformOrigin: "0 0", scale: 1.72, x: (1920 - 1200 * 1.72) / 2, y: -330 * 1.72 });
+        gsap.set(".s3-mask", { transformOrigin: "100% 50%", scaleX: 1 });
+        gsap.set("#s3-ring", { clipPath: "inset(0% 100% 0% 0%)" });
+
+        const tl = gsap.timeline({ paused: true });
+
+        // Cut in slightly large on the hero card, settle
+        tl.to("#s3-cam", { scale: S, x: 0, y: -300 * S, duration: 0.5, ease: "expo.out" }, 0);
+        // 7D trend draws on
+        tl.to("#s3-mask-chart", { scaleX: 0, duration: 0.8, ease: "power2.inOut" }, 0.2);
+
+        // Pan to the Price Spectrum
+        tl.to("#s3-cam", { y: -830 * S, duration: 0.5, ease: "power2.inOut" }, 1.4);
+        // The ruler measures out: mark, best mint, then the outlier at the far end
+        tl.to("#s3-mask-ruler", { scaleX: 0, duration: 0.65, ease: "power2.inOut" }, 1.9);
+        tl.to("#s3-mask-leg1", { scaleX: 0, duration: 0.3, ease: "power3.out" }, 2.2);
+        tl.to("#s3-mask-leg2", { scaleX: 0, duration: 0.14, ease: "power3.out" }, 2.6);
+
+        // Pan lands on the #1 mint exactly on the drop (local 4.0 = 16.0 s)
+        tl.to("#s3-cam", { y: -1560 * S, duration: 0.5, ease: "power3.inOut" }, 3.5);
+        tl.to("#s3-ring", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.3, ease: "power3.out" }, 4.0);
+        tl.to("#s3-mask-pool", { scaleX: 0, duration: 0.6, ease: "power2.out" }, 4.1);
+
+        // Fast scroll out, continued by the next scene
+        tl.to("#s3-cam", { y: -1995 * S, duration: 0.42, ease: "power3.in" }, 5.58);
+
+        window.__timelines["s3-consensus"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

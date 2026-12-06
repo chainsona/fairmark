@@ -1,0 +1,6 @@
+{"chunks": [
+  {"text": "[Intro]", "duration_ms": 10000, "positive_styles": ["minimal tense electronic pulse", "120 BPM", "four-on-the-floor kick", "deep sub bass", "ticking hi-hats", "dark and precise", "sparse"], "negative_styles": ["vocals", "slow", "ambient pad only", "breakdown"]},
+  {"text": "[Build]", "duration_ms": 12000, "positive_styles": ["120 BPM", "driving four-on-the-floor kick", "tight plucked synth arpeggio", "rolling bass", "crisp hi-hats", "rising energy", "clean punchy mix"], "negative_styles": ["vocals", "slow", "breakdown"]},
+  {"text": "[Drop]", "duration_ms": 6000, "positive_styles": ["120 BPM", "bright confident lift", "wide synth stabs", "full drums", "triumphant", "high energy"], "negative_styles": ["vocals", "slow"]},
+  {"text": "[Outro]", "duration_ms": 4000, "positive_styles": ["120 BPM", "one final big impact hit on the first beat", "then ringing tail fading out", "resolved"], "negative_styles": ["vocals", "new melody"]}
+]}

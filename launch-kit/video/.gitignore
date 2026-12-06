@@ -4,3 +4,5 @@
 .waveform-cache/
 node_modules/
 *.log
+assets/music/*.wav
+assets/music/*.beats.json
