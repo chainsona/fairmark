@@ -16,11 +16,6 @@
           src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype");
           font-weight: 600;
         }
-        @font-face {
-          font-family: "JetBrainsMono";
-          src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype");
-          font-weight: 700;
-        }
 
         #root {
           position: absolute;
@@ -29,145 +24,103 @@
           overflow: hidden;
           font-family: "PlusJakartaSans", sans-serif;
         }
-        #v5-content {
+
+        .v5-line {
           position: absolute;
-          inset: 0;
-          padding: 288px 156px 640px 92px;
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          justify-content: space-between;
-          gap: 20px;
-        }
-        .v5-head {
-          width: 100%;
-          display: flex;
-          flex-direction: column;
-          gap: 8px;
-        }
-        .v5-kicker {
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 700;
-          font-size: 30px;
-          color: #d4ff00;
-          letter-spacing: 0.08em;
-        }
-        #v5-title {
+          left: 72px;
           font-family: "SpaceGrotesk", sans-serif;
           font-weight: 700;
-          font-size: 74px;
-          line-height: 0.96;
+          font-size: 164px;
+          line-height: 1;
           letter-spacing: -0.035em;
           color: #ffffff;
+          white-space: nowrap;
+        }
+        #v5-l1 {
+          top: 320px;
+        }
+        #v5-l2 {
+          top: 470px;
+        }
+        #v5-l3 {
+          top: 620px;
+        }
+        #v5-proof {
+          position: absolute;
+          left: 72px;
+          top: 812px;
+          font-weight: 600;
+          font-size: 48px;
+          color: #d4d7de;
+          white-space: nowrap;
         }
 
-        .v5-phone-row {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          gap: 28px;
-          width: 100%;
-        }
-        .v5-frame {
-          background: #141417;
-          border: 3px solid #32323a;
-          border-radius: 38px;
-          padding: 10px;
+        /* Plain bezel around the real screens; bleeds off the bottom of the frame */
+        #v5-device {
+          position: absolute;
+          left: 160px;
+          top: 900px;
+          width: 760px;
+          height: 1240px;
+          border: 12px solid #26262c;
+          border-bottom: none;
+          border-radius: 84px 84px 0 0;
+          background: #000000;
           overflow: hidden;
         }
-        #v5-phone {
-          width: 356px;
-          height: 760px;
-        }
-        .v5-img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-          border-radius: 28px;
+        .v5-screen {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 736px;
+          height: 1638px;
           display: block;
         }
-
-        .v5-pills {
-          flex: 1;
-          display: flex;
-          flex-direction: column;
-          gap: 20px;
-        }
-        .v5-spec {
-          border-top: 1px solid #242429;
-          padding-top: 18px;
-        }
-        .v5-spec-t {
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 36px;
-          color: #ffffff;
-        }
-        .v5-spec-d {
-          font-size: 29px;
-          font-weight: 600;
-          color: #8e929b;
-          margin-top: 4px;
-        }
-
-        #v5-peel {
+        #v5-dip {
           position: absolute;
           inset: 0;
-          background: #ffffff;
-          z-index: 20;
-          pointer-events: none;
+          background: #000000;
         }
       </style>
 
       <div id="root" data-composition-id="v5-seeker" data-width="1080" data-height="1920">
-        <div id="v5-content">
-          <div class="v5-head">
-            <div class="v5-kicker">NATIVE ANDROID · SEEKER</div>
-            <div id="v5-title">BUILT FOR SEEKER</div>
-          </div>
+        <div id="v5-l1" class="v5-line">BUILT FOR</div>
+        <div id="v5-l2" class="v5-line">SOLANA</div>
+        <div id="v5-l3" class="v5-line">SEEKER</div>
+        <div id="v5-proof">SGT verified · Seed Vault signing</div>
 
-          <div class="v5-phone-row">
-            <div id="v5-phone" class="v5-frame">
-              <img class="v5-img" src="assets/images/seeker-home.png" alt="FairMark Home Cockpit on Seeker" />
-            </div>
-
-            <div class="v5-pills">
-              <div id="v5-s1" class="v5-spec">
-                <div class="v5-spec-t">Seed Vault</div>
-                <div class="v5-spec-d">1-tap Jupiter swaps &amp; Memo proofs</div>
-              </div>
-              <div id="v5-s2" class="v5-spec">
-                <div class="v5-spec-t">Seeker OS</div>
-                <div class="v5-spec-d">Home Widget &amp; Share Sheet</div>
-              </div>
-              <div id="v5-s3" class="v5-spec">
-                <div class="v5-spec-t">Zero Keys</div>
-                <div class="v5-spec-d">Live proxy &amp; SGT pass</div>
-              </div>
-            </div>
-          </div>
+        <div id="v5-device" data-layout-allow-overflow data-beat="seeker-native">
+          <img id="v5-home" class="v5-screen" src="assets/images/seeker-home.png" alt="FairMark Home on Solana Seeker" />
+          <img id="v5-pass" class="v5-screen" src="assets/images/seeker-pass.png" alt="FairMark Seeker Pass" />
         </div>
 
-        <div id="v5-peel"></div>
+        <div id="v5-dip"></div>
       </div>
 
       <script>
+        gsap.set(".v5-line", { opacity: 0, scale: 1.1, transformOrigin: "0% 50%" });
+        gsap.set("#v5-proof", { opacity: 0, filter: "blur(10px)" });
+        gsap.set("#v5-device", { y: 1200 });
+        gsap.set("#v5-pass", { x: 760 });
+        gsap.set("#v5-dip", { opacity: 0 });
+
         const tl = gsap.timeline({ paused: true });
-        tl.fromTo("#v5-peel", { y: 0 }, { y: -1920, duration: 0.34, ease: "expo.out" }, 0);
-        tl.fromTo("#v5-phone", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.52, ease: "expo.out" }, 0.12);
-        tl.fromTo(
-          "#v5-title",
-          { opacity: 0, filter: "blur(8px)" },
-          { opacity: 1, filter: "blur(0px)", duration: 0.38, ease: "expo.out" },
-          0.25,
-        );
-        tl.fromTo(
-          ["#v5-s1", "#v5-s2", "#v5-s3"],
-          { x: 56, opacity: 0 },
-          { x: 0, opacity: 1, duration: 0.4, stagger: 0.12, ease: "expo.out" },
-          0.6,
-        );
-        tl.to("#v5-content", { opacity: 0, scale: 0.96, duration: 0.34, ease: "power3.in" }, 3.86);
+
+        // Title: one line per half-beat
+        tl.to("#v5-l1", { opacity: 1, scale: 1, duration: 0.14, ease: "power4.out" }, 0.02);
+        tl.to("#v5-l2", { opacity: 1, scale: 1, duration: 0.14, ease: "power4.out" }, 0.25);
+        tl.to("#v5-l3", { opacity: 1, scale: 1, duration: 0.14, ease: "power4.out" }, 0.5);
+
+        // The real Home screen rises
+        tl.to("#v5-device", { y: 0, duration: 0.55, ease: "expo.out" }, 0.08);
+
+        // Screen slides to the Seeker Pass, the proof line lands with it
+        tl.to("#v5-home", { x: -760, duration: 0.4, ease: "power3.inOut" }, 0.95);
+        tl.to("#v5-pass", { x: 0, duration: 0.4, ease: "power3.inOut" }, 0.95);
+        tl.to("#v5-proof", { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 1.0);
+
+        // Dip before the cut to the end card
+        tl.to("#v5-dip", { opacity: 0.45, duration: 0.1, ease: "none" }, 2.48);
 
         window.__timelines["v5-seeker"] = tl;
       </script>

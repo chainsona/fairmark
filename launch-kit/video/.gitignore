@@ -4,5 +4,6 @@
 .waveform-cache/
 node_modules/
 *.log
-assets/music/*.wav
-assets/music/*.beats.json
+**/assets/music/*.wav
+**/assets/music/*.beats.json
+**/assets/music/bed-take2.wav.json
