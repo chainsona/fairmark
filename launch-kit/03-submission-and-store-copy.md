@@ -63,7 +63,9 @@ Unlike the static browser `rwa-analytics` recipe, FairMark is a native Seeker ex
 - **Category:** `DeFi` / `Finance`
 - **Keywords:** `solana, tokenized stocks, rwa, nvda, tsla, jupiter, coingecko, seeker, spread, execution`
 - **Support Email:** `[HUMAN: SUPPORT_EMAIL]`
-- **Website / Privacy Policy:** `https://github.com/MaikersHQ/fairmark` (or `https://fairmark.maikers.com`)
+- **Website:** `https://fairmark.maikers.com`
+- **Privacy Policy:** `https://fairmark.maikers.com/privacy`
+- **Terms of Use:** `https://fairmark.maikers.com/terms`
 - **Long Description:**
   ```text
   See the real price before you swap tokenized stocks on Solana.
