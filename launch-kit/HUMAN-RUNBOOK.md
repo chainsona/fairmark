@@ -1,97 +1,50 @@
-# FairMark — Human Owner Runbook & Placeholder Registry
+# FairMark — Human Owner Runbook & Launch Checklist
 
-Every item below requires **you (human owner)** because it touches account credentials, public visibility toggles, live video capture, or posting from your own social handle. Everything else—API proxy, brandkit, vector logos, APK, copy, and live post generator—is already built and live.
-
----
-
-## 1. Master Placeholder Registry (Find & Replace Before Publishing)
-
-Search `launch-kit/` for `[HUMAN:` to locate every field to fill in once:
-
-| Placeholder | What To Put There | Where Used |
-|---|---|---|
-| `[HUMAN: @X_HANDLE]` | Your public X handle (e.g. `@Soona` or `@fairmark_app` — keep zero real-name refs) | All calendars, Superteam form, dApp Store |
-| `[HUMAN: GITHUB_REPO_URL]` | `https://github.com/chainsona/fairmark` (once flipped public) | Superteam form, GitHub Release, X Launch Thread |
-| `[HUMAN: APK_RELEASE_URL]` | Direct GitHub Release `.apk` download URL after running Step 2 below | Superteam form, Launch Day Thread, Discord/TG |
-| `[HUMAN: DEMO_VIDEO_URL]` | Unlisted YouTube / Loom / X Video link to your <=3 min physical Seeker walkthrough | Superteam form, README, Launch Day Thread |
-| `[HUMAN: SUPERTEAM_SUBMISSION_URL]` | Live Superteam Earn submission link after submitting Step 5 | Day 10 X post & Discord check-in |
-| `[HUMAN: SUPPORT_EMAIL]` | Public support inbox (e.g. `code@chainsona.dev`) | Solana dApp Store Publisher Portal |
-| `[HUMAN: DAPP_STORE_URL]` | Solana dApp Store listing link once approved post-hackathon | Phase 2 posts (`02-post-hackathon-growth-engine.md`) |
+Status as of **Mon Dec 7, 2026**: infrastructure, public repository, production-signed APK, Solana dApp Store submission, promo v3 videos, and bespoke social visual assets are **all shipped**. Only 3 human-only actions remain below.
 
 ---
 
-## 2. Pre-Launch Checklist (Do Once — ~25 Minutes Total)
+## 1. Completed Milestones (Already Live)
 
-### Step A — Flip Repo Public & Set GitHub Social Preview (2 min)
-1. Open `https://github.com/chainsona/fairmark/settings`.
-2. Scroll to **Danger Zone -> Change repository visibility -> Make public** (zero secrets or personal-name refs exist in code or git history—already audited).
-3. Under **Settings -> General -> Social preview -> Edit -> Upload an image**, upload:
-   - `design/brand/og-github-1280x640.png`
-
-### Step B — Publish GitHub Release `v1.0.0` with Standalone Seeker APK (2 min)
-Run from repo root (copy body from `launch-kit/03-submission-and-store-copy.md`):
-```bash
-gh release create v1.0.0 \
-  fairmark-v1.0.0-seeker.apk \
-  --repo chainsona/fairmark \
-  --title "FairMark v1.0.0 — Solana Seeker Release" \
-  --notes-file launch-kit/release-notes-v1.0.0.md
-```
-Copy the resulting APK asset URL into `[HUMAN: APK_RELEASE_URL]`.
-
-### Step C — Ready-to-Post Promo Videos + Optional <=3 Min Physical Seeker Walkthrough
-- **Promo Videos (ALREADY RENDERED & READY FOR X / REELS / SHORTS / SUPERTEAM):**
-  - Widescreen `1920×1080` (`32s`, 30fps, H.264 + AAC `-16 LUFS`): `launch-kit/video/fairmark-promo-1080p.mp4`
-  - Vertical `1080×1920` (`30s`, 30fps, TikTok/Reels/Shorts safe-banded): `launch-kit/video/fairmark-promo-vertical-9x16.mp4`
-  - Editable HyperFrames sources: `launch-kit/video/landscape/` and `launch-kit/video/vertical/` (drop any custom `.mp3` track into `assets/` to layer background music over the built-in SFX).
-- **Optional Full <=3 Min Physical Seeker Walkthrough (10 min):**
-  Follow `launch-kit/04-demo-video-script.md` shot-by-shot. Record crisp 1080p directly over USB ADB while narrating:
-```bash
-# Start recording (max 180s; Ctrl+C to stop cleanly)
-adb -s SM02E4060322950 shell screenrecord --bit-rate 12000000 --time-limit 175 /sdcard/fairmark-demo.mp4
-# Pull recording to Desktop
-adb -s SM02E4060322950 pull /sdcard/fairmark-demo.mp4 ~/Desktop/fairmark-demo.mp4
-```
-- **Pro tip:** Also film 15 seconds of your physical Seeker hardware showing the FairMark home-screen icon + Android Home Widget + Seed Vault thumbprint confirmation on your phone camera if you want maximum hardware credibility for judges!
-- Upload to X Video (for launch thread) + YouTube/Loom (for Superteam submission link) -> paste into `[HUMAN: DEMO_VIDEO_URL]`.
-
-### Step D — Optional Profile & X Account Setup (5 min)
-If creating a dedicated `@fairmark_app` X account (or refreshing `@Soona` header for launch week):
-- **Avatar:** `apps/mobile/assets/images/icon.png` (1024×1024 Carbon Monolith F-Mark)
-- **Header Banner (1500×500):** `design/brand/02-og-launch-banner.png` (crops cleanly center-aligned)
-- **Bio:** `See the real price. Pre-trade execution for tokenized stocks on Solana Seeker. 70+ venues, fake-OI filtering, 1-tap Seed Vault swaps. Data by @coingecko_api.`
-- **Link:** `https://github.com/chainsona/fairmark` (later `https://fairmark.chainsona.dev` or Solana dApp Store link)
-
-### Step E — Submit on Superteam Earn Before Dec 15, 23:59 UTC (5 min)
-1. Go to `https://superteam.fun/earn/hackathon/long-tail` -> select **Seeker Mobile Apps with Coingecko Data** track.
-2. Paste filled copy from `launch-kit/03-submission-and-store-copy.md`.
-3. Attach:
-   - `[HUMAN: GITHUB_REPO_URL]`
-   - `[HUMAN: APK_RELEASE_URL]`
-   - `[HUMAN: DEMO_VIDEO_URL]`
-   - Live API health proof: `https://fairmark.chainsona.dev/health`
-   - Screenshots: `docs/screenshots/seeker-home.png`, `docs/screenshots/seeker-markets.png`, `docs/screenshots/seeker-nvda-consensus.png`, `docs/screenshots/seeker-nvda-traps.png`, `docs/screenshots/seeker-nvda-execution.png`, `docs/screenshots/seeker-pass.png`, `docs/screenshots/seeker-share-resolver.png`, plus `design/brand/01-brandkit-master.png`.
+- [x] **Public GitHub Repository:** `https://github.com/chainsona/fairmark` (`All Rights Reserved`, GPG-signed history, zero secrets)
+- [x] **GitHub Release `v1.0.0` APK (`42.7 MB`, `arm64-v8a`, `O=Soona` signed):** `https://github.com/chainsona/fairmark/releases/tag/v1.0.0`
+- [x] **Live Hosted Proxy & Pages:** `https://fairmark.chainsona.dev` (`/health`, `/privacy`, `/terms`, CoinGecko Analyst Pro active)
+- [x] **Solana dApp Store `v1.0.0` Submitted:** Mainnet Release NFT [`3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7`](https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7)
+- [x] **Promo v3 Motion Films Ready:** `launch-kit/video/fairmark-promo-v3-1080p.mp4` (`16:9`), `fairmark-promo-v3-vertical-9x16.mp4` (`9:16`), `fairmark-promo-v3-square-1x1.mp4` (`1:1`) + `launch-kit/video/thumbnails-v3/`
+- [x] **Bespoke Social Visual Pack Ready:** `launch-kit/social-assets/` (`01`–`06` 16:9 cards + `x-header-1500x500.png`)
 
 ---
 
-## 3. Daily Operating Loop (Hackathon Dec 6–15 & Post-Hackathon)
+## 2. Remaining Human-Only Actions (Before Tue Dec 15, 23:59 UTC)
 
-1. **Before posting any live data tweet**, run our automated generator to pull real-time numbers from `https://fairmark.chainsona.dev`:
+### Action 1 — Record `<= 3 min` Physical Seeker Demo Video & Submit Superteam Form (~15 min)
+1. Follow [`launch-kit/04-demo-video-script.md`](./04-demo-video-script.md) shot-by-shot on physical Seeker (`SM02E4060322950`):
+   ```bash
+   adb -s SM02E4060322950 shell screenrecord --bit-rate 12000000 --time-limit 175 /sdcard/fairmark-demo.mp4
+   adb -s SM02E4060322950 pull /sdcard/fairmark-demo.mp4 ~/Desktop/fairmark-demo.mp4
+   ```
+2. Upload to YouTube (Unlisted/Public with `launch-kit/video/thumbnails-v3/fairmark-promo-v3-thumb-youtube-1280x720.jpg`) or Loom.
+3. Paste the video URL into the open Superteam Earn **`Seeker Mobile Apps with Coingecko Data`** form (`Demo video*`) and click **Submit**.
+4. Copy the resulting submission URL into `[HUMAN: SUPERTEAM_SUBMISSION_URL]` in `launch-kit/01-hackathon-calendar-dec6-15.md` (Day 9 Tweet 5/5).
+
+### Action 2 — Optional Profile & GitHub Social Preview Polish (~3 min)
+- **GitHub Social Preview (`Settings -> General -> Social preview`):** upload `design/brand/og-github-1280x640.png`
+- **X Header Banner (`@chainsona` or `@fairmark_app`):** upload `launch-kit/social-assets/x-header-1500x500.png` (exact `1500×500`, left-bottom avatar safe)
+- **X Avatar (if dedicated handle):** upload `publishing/assets/icon-512.png`
+
+### Action 3 — Execute the 9-Day Social Schedule (`Mon Dec 7 – Tue Dec 15`)
+1. Open [`launch-kit/01-hackathon-calendar-dec6-15.md`](./01-hackathon-calendar-dec6-15.md) and post **Day 1 (TODAY, `15:00 UTC` / `16:00 CET`)** with `launch-kit/video/fairmark-promo-v3-1080p.mp4`.
+2. Before **Day 6 (Sat Dec 12)** or any live-data post, pull fresh numbers from `fairmark.chainsona.dev`:
    ```bash
    node scripts/generate-spread-post.mjs
    ```
-   It fetches live `NVDA`, `TSLA`, `AAPL`, `XAU`, and `SPY` spreads, fake-OI traps, and savings math directly from your live Analyst Pro backend and outputs ready-to-paste X copy with mandatory `Data by @coingecko_api` attribution!
-2. **Every post:** Keep CoinGecko API attribution (`Data by @coingecko_api` or visible footer in screenshots) and note that FairMark computes consensus marks, rankings, and risk labels.
-3. **Engage in the first 30 minutes:** Reply thoughtfully on active Solana tokenized-stock threads (`@xStocksFi`, `@Backpack`, `@solana`, `@SolanaFloor`, `@orca_so`) with live data screenshots—never spam links.
+3. Cross-post Day 1 + Day 9 into Solana Mobile Discord `#showcase` and Superteam Long Tail Telegram (`https://t.me/+uEoXo_kXpe84NjM9`).
 
 ---
 
-## 4. Post-Hackathon Solana dApp Store Submission (Dec 16–20)
+## 3. Remaining Placeholders (`launch-kit/`)
 
-1. Sign release APK with your production upload keystore (replace debug signing key in `apps/mobile/android/app/build.gradle` before dApp Store publishing—never commit keystore or passwords!).
-2. Open Solana Mobile Publisher Portal (`https://publish.solanamobile.com`).
-3. Paste listing copy from `launch-kit/03-submission-and-store-copy.md` and upload:
-   - App Icon: `apps/mobile/assets/images/icon.png` (1024×1024)
-   - Feature Banner: `design/brand/02-og-launch-banner.png`
-   - Phone Screenshots: `docs/screenshots/seeker-*.png`
-4. Once live, drop `[HUMAN: DAPP_STORE_URL]` into Phase 2 posts and DM/reply to `@0xC00per` (*Weekly Top 5 Seeker dApps*) and `@beeman_nl`.
+| Placeholder | Fill When | Where Used |
+| --- | --- | --- |
+| `[HUMAN: SUPERTEAM_SUBMISSION_URL]` | Immediately after Action 1 Submit | `launch-kit/01-hackathon-calendar-dec6-15.md` (Day 9 Tweet 5/5) |
+| `[HUMAN: DAPP_STORE_URL]` | Once Solana dApp Store approves `v1.0.0` | `launch-kit/02-post-hackathon-growth-engine.md` (Week 3) |
