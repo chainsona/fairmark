@@ -11,7 +11,10 @@ Render: `../fairmark-promo-v3-square-1x1.mp4`. Source: `../shared/build.py`.
 ## Looked at
 - Snapshots of every shot (hook, ledger, traps, consensus A/B/C, guardrail sheet, pose E, payoff, Seeker, end card) and frames either side of every cut.
 - Frame 0 is a finished thumbnail: lockup, headline, +$27.50, source line, Seeker on the consensus screen with the NVDAON ring. Exported to `../thumbnails-v3/`.
-- Fixed during review: the traps card sub-line wraps inside its card; kickers are plain text beside the phone; the phone is whole in frame on traps, consensus and guardrail (it had cropped app numbers at the right edge); the Seeker phone no longer touches the chips.
+- Fixed during review: the traps card sub-line wraps inside its card; the phone is whole in frame on traps, consensus and guardrail (it had cropped app numbers at the right edge); the Seeker phone no longer touches the chips.
+
+## Owner feedback
+- 2026-12-07: no pill / chip labels. Removed the "Solana Seeker" chip from the hook, the "Global consensus mark" and "Overpay guardrail" kickers, and the Seeker and end-card chips; CoinGecko attribution is now a plain gecko + text line. Domain is fairmark.trade.
 
 ## Not heard
 - The music (ElevenLabs take 2) and the four tap clicks were measured, not listened to.

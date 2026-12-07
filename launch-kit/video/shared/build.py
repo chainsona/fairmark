@@ -97,8 +97,8 @@ def base_css(P):
         .{P}-red {{ color: #ff453a; }}
         .{P}-gray {{ color: #8e929b; }}
         .{P}-w {{ display: inline-block; }}
-        .{P}-chip {{ display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }}
-        .{P}-dot {{ width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }}
+        .{P}-note {{ display: flex; align-items: center; gap: 0.5em; font-weight: 500; color: #a9adb5; white-space: nowrap; }}
+        .{P}-note .{P}-gk {{ width: 1.25em; height: 1.25em; flex: none; }}
         .{P}-card {{ background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }}
         .{P}-mast {{ position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }}
 
@@ -203,20 +203,20 @@ L = {
             "pose": (0.90, 600, 1583, 1420, 560),
         },
         "consensus": {
-            "k": (120, 262, 28), "h": (112, 330, 132, ["See the", "[acid]real [acid]price."]), "card": (120, 660, 560),
+            "h": (112, 290, 132, ["See the", "[acid]real [acid]price."]), "card": (120, 640, 560),
             "A": (0.95, 600, 820, 1420, 540), "B": (0.95, 600, 1180, 1420, 560), "C": (0.95, 600, 1910, 1420, 600),
         },
         "guardrail": {
-            "k": (120, 262, 28), "hA": (112, 330, 112, ["Tap an", "illiquid mint."]),
-            "hB": (112, 330, 112, ["One-tap switch", "to [acid]#1."]),
+            "hA": (112, 300, 112, ["Tap an", "illiquid mint."]),
+            "hB": (112, 300, 112, ["One-tap switch", "to [acid]#1."]),
             "T": (0.95, 600, 483, 1420, 420), "G": (0.95, 600, 1340, 1420, 560), "E": (0.95, 600, 1960, 1420, 640),
             "pay": {"k": (120, 286, 44), "num": (96, 346, 400), "sub": (120, 776, 120)},
         },
         "seeker": {
-            "h": (112, 318, 128, ["Built for", "[acid]Solana [acid]Seeker"]), "chips": (120, 628, 28, "row"),
+            "h": (112, 318, 128, ["Built for", "[acid]Solana [acid]Seeker"]), "sub": (120, 616, 40),
             "dev": (0.47, 1210, 6),
         },
-        "endcard": {"lock": (236, 200, 150), "tag": (500, 140), "pill": (704, 60), "row": (884, 34)},
+        "endcard": {"lock": (236, 200, 150), "tag": (500, 140), "pill": (704, 60), "row": (884, 32)},
     },
     "vertical": {
         # Text sits in the box every platform leaves clear (TikTok, Reels, Shorts):
@@ -236,26 +236,26 @@ L = {
             "pose": (0.82, 600, 1583, 540, 1090),
         },
         "consensus": {
-            "mast": 664, "k": (120, 300, 28), "h": (120, 372, 112, ["See the", "[acid]real [acid]price."]),
+            "mast": 650, "h": (120, 312, 112, ["See the", "[acid]real [acid]price."]),
             "card": (120, 312, 620), "card_swap": True,
             "A": (0.85, 600, 820, 540, 1170), "B": (0.85, 600, 1180, 540, 1170), "C": (0.85, 600, 1910, 540, 890),
         },
         "guardrail": {
-            "mast": 610, "k": (120, 300, 28), "hA": (120, 372, 96, ["Tap an", "illiquid mint."]),
-            "hB": (120, 372, 96, ["One-tap switch", "to [acid]#1."]),
-            "T": (0.85, 600, 483, 540, 990), "G": (0.85, 600, 1340, 540, 1100), "E": (0.85, 600, 1960, 540, 1110),
+            "mast": 560, "hA": (120, 312, 96, ["Tap an", "illiquid mint."]),
+            "hB": (120, 312, 96, ["One-tap switch", "to [acid]#1."]),
+            "T": (0.85, 600, 483, 540, 940), "G": (0.85, 600, 1340, 540, 1050), "E": (0.85, 600, 1960, 540, 1060),
             "pay": {"k": (120, 450, 38), "num": (120, 547, 220), "sub": (120, 840, 100)},
         },
         "seeker": {
-            "h": (120, 312, 104, ["Built for", "[acid]Solana [acid]Seeker"]), "chips": (120, 542, 28, "stack"),
-            "dev": (0.52, 252, 720),
+            "h": (120, 312, 104, ["Built for", "[acid]Solana [acid]Seeker"]), "sub": (120, 536, 36),
+            "dev": (0.52, 252, 660),
         },
         "endcard": {"cx": 504, "lock": (380, 140, 96), "tag": (590, 104, ["See the", "[acid]real [acid]price."]),
-                    "pill": (850, 46), "row": (1000, 28), "row_stack": True},
+                    "pill": (850, 46), "row": (1000, 30)},
     },
     "square": {
         "hook": {
-            "brand": (60, 54, 30), "no_chip": True, "h1": (56, 116, 76, ["Stop", "overpaying", "for Solana", "[acid]stocks."]),
+            "brand": (60, 54, 30), "h1": (56, 116, 76, ["Stop", "overpaying", "for Solana", "[acid]stocks."]),
             "num": (56, 442, 112), "sub": (62, 566, 36), "src": (62, 620, 28, ["NVDAON +2755.5 bps", "vs global consensus"]),
             "p0": (0.50, 600, 1250, 817, 574), "p1": (0.56, 600, 1250, 817, 560),
         },
@@ -269,20 +269,20 @@ L = {
             "pose": (0.52, 600, 1583, 792, 560),
         },
         "consensus": {
-            "k": (60, 76, 28), "h": (56, 134, 88, ["See the", "[acid]real", "[acid]price."]), "card": (60, 428, 420),
-            "A": (0.50, 600, 820, 790, 470), "B": (0.50, 600, 1180, 790, 500), "C": (0.50, 600, 1910, 790, 560), "plain_k": True,
+            "h": (56, 84, 88, ["See the", "[acid]real", "[acid]price."]), "card": (60, 400, 420),
+            "A": (0.50, 600, 820, 790, 470), "B": (0.50, 600, 1180, 790, 500), "C": (0.50, 600, 1910, 790, 560),
         },
         "guardrail": {
-            "k": (60, 76, 28), "hA": (56, 134, 80, ["Tap an", "illiquid", "mint."]),
-            "hB": (56, 134, 80, ["One-tap", "switch", "to [acid]#1."]),
-            "T": (0.50, 600, 483, 790, 300), "G": (0.50, 600, 1340, 790, 560), "E": (0.50, 600, 1960, 790, 660), "plain_k": True,
+            "hA": (56, 84, 80, ["Tap an", "illiquid", "mint."]),
+            "hB": (56, 84, 80, ["One-tap", "switch", "to [acid]#1."]),
+            "T": (0.50, 600, 483, 790, 300), "G": (0.50, 600, 1340, 790, 560), "E": (0.50, 600, 1960, 790, 660),
             "pay": {"k": (60, 320, 30), "num": (46, 372, 250), "sub": (60, 660, 96)},
         },
         "seeker": {
-            "h": (56, 104, 84, ["Built for", "[acid]Solana", "[acid]Seeker"]), "chips": (60, 384, 28, "stack"),
+            "h": (56, 104, 84, ["Built for", "[acid]Solana", "[acid]Seeker"]), "sub": (60, 384, 32),
             "dev": (0.40, 624, 66),
         },
-        "endcard": {"lock": (200, 120, 92), "tag": (400, 92), "pill": (564, 44), "row": (734, 28)},
+        "endcard": {"lock": (200, 120, 92), "tag": (400, 92), "pill": (564, 44), "row": (720, 30)},
     },
 }
 
@@ -311,7 +311,6 @@ def s_hook(F, P, lay):
         #{P}1-brand {{ left: {bx}px; top: {by}px; display: flex; align-items: center; gap: 22px; font-size: {bs}px; }}
         #{P}1-brand .{P}-mk {{ width: 1.5em; height: 1.5em; }}
         #{P}1-word {{ font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: 0.14em; }}
-        #{P}1-seeker {{ font-size: 28px; color: #c9ccd2; }}
         #{P}1-h1 {{ left: {hx}px; top: {hy}px; font-size: {hs}px; }}
         #{P}1-num {{ left: {nx}px; top: {ny}px; font-size: {ns}px; color: #ff453a; letter-spacing: -0.05em; }}
         #{P}1-sub {{ left: {sx_}px; top: {sy_}px; font-size: {ssz}px; letter-spacing: -0.03em; }}
@@ -323,8 +322,7 @@ def s_hook(F, P, lay):
               <div id="{P}1-ring"></div>
               <div id="{P}1-pulse"></div>"""
     body = f"""{device(P, f"{P}1-dev", inner, "thumbnail")}
-        <div id="{P}1-brand" class="{P}-abs">{F_MARK.format(c=f"{P}-mk", pid="", did="")}<span id="{P}1-word">FAIRMARK</span>
-{"" if lay.get("no_chip") else f'<span id="{P}1-seeker" class="{P}-k {P}-chip"><span class="{P}-dot"></span>Solana Seeker</span>'}</div>
+        <div id="{P}1-brand" class="{P}-abs">{F_MARK.format(c=f"{P}-mk", pid="", did="")}<span id="{P}1-word">FAIRMARK</span></div>
         <div id="{P}1-h1" class="{P}-abs {P}-h">{lines(P, hl, f"{P}1-hw")}</div>
         <div id="{P}1-num" class="{P}-abs {P}-h">+$27.50</div>
         <div id="{P}1-sub" class="{P}-abs {P}-h">extra cost per $100</div>
@@ -492,11 +490,9 @@ def s_traps(F, P, lay):
 
 
 def s_consensus(F, P, lay):
-    kx, ky, ks = lay["k"]
     hx, hy, hs, hl = lay["h"]
     cx, cy, cw = lay["card"]
     css = f"""
-        #{P}4-k {{ left: {kx}px; top: {ky}px; font-size: {ks}px; }}
         #{P}4-h {{ left: {hx}px; top: {hy}px; font-size: {hs}px; }}
         .{P}4-mask {{ position: absolute; background: #141417; }}
         #{P}4-ring {{ position: absolute; left: 46px; top: 1631px; width: 1108px; height: 556px; border: 9px solid #d4ff00; border-radius: 62px; }}"""
@@ -512,19 +508,16 @@ def s_consensus(F, P, lay):
     inner += "".join(f'\n              <div id="{P}4-mask-{n}" class="{P}4-mask" style="left: {x}px; top: {y}px; width: {w}px; height: {h}px"></div>' for n, x, y, w, h in masks)
     inner += f'\n              <div id="{P}4-ring"></div>'
     body = f"""{device(P, f"{P}4-dev", inner, "consensus-mark")}{mast}
-        <div id="{P}4-k" class="{P}-abs {P}-k {"" if lay.get("plain_k") else P + "-chip"} {P}-acid"><span class="{P}-dot"></span>Global consensus mark</div>
         <div id="{P}4-h" class="{P}-abs {P}-h">{lines(P, hl, f"{P}4-hw")}</div>{card_html(P, f"{P}4-card", "Live spread saved", '<span class="' + P + '-acid">$27.50</span>', "", "per $100 vs worst mint", f"{P}-acid", f"{P}-gray")}"""
     script = f"""
         const pA = {pose_js(lay["A"])}, pB = {pose_js(lay["B"])}, pC = {pose_js(lay["C"])};
         gsap.set("#{P}4-dev", {{ transformOrigin: "0 0", ...pA, scale: pA.scale * 1.14, x: pA.x - {int(F["W"] * 0.05)}, y: pA.y - {int(F["H"] * 0.08)} }});
         gsap.set(".{P}4-mask", {{ transformOrigin: "100% 50%", scaleX: 1 }});
         gsap.set("#{P}4-ring", {{ clipPath: "inset(0% 100% 0% 0%)" }});
-        gsap.set("#{P}4-k", {{ opacity: 0, y: 16 }});
         gsap.set(".{P}4-hw", {{ opacity: 0, y: 30 }});
         gsap.set("#{P}4-card", {{ opacity: 0, y: 24 }});
         // Arrive slightly large on the hero card, settle
         tl.to("#{P}4-dev", {{ ...pA, duration: 0.45, ease: "expo.out" }}, 0);
-        tl.to("#{P}4-k", {{ opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }}, 0.1);
         tl.to(".{P}4-hw", {{ opacity: 1, y: 0, duration: 0.18, ease: "power3.out", stagger: 0.1 }}, 0.2);
         tl.to("#{P}4-mask-chart", {{ scaleX: 0, duration: 0.7, ease: "power2.inOut" }}, 0.2);
         // Price spectrum: mark, best mint, then the outlier at the far end
@@ -536,7 +529,7 @@ def s_consensus(F, P, lay):
         tl.to("#{P}4-dev", {{ ...pC, duration: 0.45, ease: "power3.inOut" }}, 2.05);
         tl.to("#{P}4-ring", {{ clipPath: "inset(0% 0% 0% 0%)", duration: 0.3, ease: "power3.out" }}, 2.5);
         tl.to("#{P}4-mask-pool", {{ scaleX: 0, duration: 0.6, ease: "power2.out" }}, 2.6);
-        {'tl.to("#' + P + '4-k, .' + P + '4-hw", { opacity: 0, y: -24, duration: 0.2, ease: "power2.in" }, 2.5);' if lay.get("card_swap") else ""}
+        {'tl.to(".' + P + '4-hw", { opacity: 0, y: -24, duration: 0.2, ease: "power2.in" }, 2.5);' if lay.get("card_swap") else ""}
         tl.to("#{P}4-card", {{ opacity: 1, y: 0, duration: 0.26, ease: "expo.out" }}, 2.75);
         tl.to("#{P}4-dev", {{ scale: pC.scale * 1.03, x: pC.x - {int(F["W"] * 0.008)}, duration: 2.0, ease: "none" }}, 3.0);"""
     return css, body, script
@@ -563,12 +556,10 @@ SHEET_CSS = """
 
 def s_guardrail(F, P, lay):
     W, H = F["W"], F["H"]
-    kx, ky, ks = lay["k"]
     ax, ay, as_, al = lay["hA"]
     bx, by, bs, bl = lay["hB"]
     pay = lay["pay"]
     css = SHEET_CSS.format(P=P) + f"""
-        #{P}5-k {{ left: {kx}px; top: {ky}px; font-size: {ks}px; }}
         #{P}5-hA {{ left: {ax}px; top: {ay}px; font-size: {as_}px; }}
         #{P}5-hB {{ left: {bx}px; top: {by}px; font-size: {bs}px; }}
         #{P}5-flood {{ position: absolute; left: 0; top: 0; width: 100px; height: 100px; background: #ffffff; }}
@@ -606,7 +597,6 @@ def s_guardrail(F, P, lay):
                 <div id="{P}5-save-ring"></div>
               </div>{tap_markup(P, f"{P}5-t1", 600, 483)}{tap_markup(P, f"{P}5-t2", 600, 1423)}{tap_markup(P, f"{P}5-t3", 600, 2224)}"""
     body = f"""{device(P, f"{P}5-dev", inner, "wrong-mint")}{mast}
-        <div id="{P}5-k" class="{P}-abs {P}-k {"" if lay.get("plain_k") else P + "-chip"} {P}-red"><span class="{P}-dot" style="background: #ff453a"></span>Overpay guardrail</div>
         <div id="{P}5-hA" class="{P}-abs {P}-h">{lines(P, al, f"{P}5-aw")}</div>
         <div id="{P}5-hB" class="{P}-abs {P}-h">{lines(P, bl, f"{P}5-bw")}</div>
         <div id="{P}5-flood" data-layout-ignore></div>
@@ -628,7 +618,6 @@ def s_guardrail(F, P, lay):
         gsap.set(".{P}5-aw", {{ opacity: 0, y: 30 }});
         gsap.set("#{P}5-hB", {{ opacity: 0 }});
         gsap.set(".{P}5-bw", {{ opacity: 0, y: 30 }});
-        gsap.set("#{P}5-k", {{ opacity: 0, y: 16 }});
         // Flood starts as the Confirm button where the camera holds it (pose E)
         const bx = pE.x + pE.scale * (72 + 54 * SS), by = pE.y + pE.scale * (64 + 2149 * SS);
         const bw = pE.scale * 1092 * SS, bh = pE.scale * 151 * SS;
@@ -641,7 +630,6 @@ def s_guardrail(F, P, lay):
         gsap.set(".{P}5-pw", {{ opacity: 0, filter: "blur(10px)" }});
         gsap.set("#{P}5-shutter", {{ y: {H} }});
 
-        tl.to("#{P}5-k", {{ opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }}, 0.05);
         tl.to(".{P}5-aw", {{ opacity: 1, y: 0, duration: 0.18, ease: "power3.out", stagger: 0.08 }}, 0.1);
         // Tap the wrong mint (15.5 s); the sheet rises with the guardrail
         tap("#{P}5-t1", 0.5);
@@ -664,7 +652,7 @@ def s_guardrail(F, P, lay):
         tl.set("#{P}5-flood", {{ opacity: 1 }}, 3.55);
         tl.to("#{P}5-flood", {{ scale: (far * 2) / bh + 1, duration: 0.32, ease: "power3.in" }}, 3.56);
         tl.set("#{P}5-pay", {{ opacity: 1 }}, 3.88);
-        tl.set("#{P}5-dev, #{P}5-flood, #{P}5-k, #{P}5-hB", {{ opacity: 0 }}, 3.9);
+        tl.set("#{P}5-dev, #{P}5-flood, #{P}5-hB", {{ opacity: 0 }}, 3.9);
         tl.to("#{P}5-pay", {{ backgroundColor: "#d4ff00", duration: 0.3, ease: "power2.inOut" }}, 3.9);
         tl.to("#{P}5-pay-num", {{ scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }}, 3.9);
         tl.to("#{P}5-pay-k", {{ opacity: 1, duration: 0.16, ease: "power2.out" }}, 3.92);
@@ -676,34 +664,29 @@ def s_guardrail(F, P, lay):
 
 def s_seeker(F, P, lay):
     hx, hy, hs, hl = lay["h"]
-    cx, cy, cs, cmode = lay["chips"]
+    ux, uy, us = lay["sub"]
     k, dx, dy = lay["dev"]
-    gap = "column" if cmode == "stack" else "row"
     css = f"""
         #{P}6-h {{ left: {hx}px; top: {hy}px; font-size: {hs}px; }}
-        #{P}6-chips {{ left: {cx}px; top: {cy}px; font-size: {cs}px; display: flex; flex-direction: {gap}; align-items: flex-start; gap: 18px; }}
-        #{P}6-chips .{P}-gk {{ width: 1.3em; height: 1.3em; }}
+        #{P}6-sub {{ left: {ux}px; top: {uy}px; font-size: {us}px; }}
         #{P}6-pass {{ position: absolute; left: 0; top: 0; }}"""
     inner = f"""
               <img id="{P}6-home" class="{P}-shot" src="assets/images/shot-home.png" alt="FairMark home on Solana Seeker" />
               <img id="{P}6-pass" class="{P}-shot" src="assets/images/shot-pass.png" alt="FairMark Seeker Pass with SGT verified seeker" />{tap_markup(P, f"{P}6-t1", 967, 2520)}"""
     body = f"""{device(P, f"{P}6-dev", inner, "built-for-seeker")}
         <div id="{P}6-h" class="{P}-abs {P}-h">{lines(P, hl, f"{P}6-hw")}</div>
-        <div id="{P}6-chips" class="{P}-abs">
-          <div class="{P}6-c {P}-k {P}-chip"><span class="{P}-dot"></span>SGT · SKR · Seed Vault</div>
-          <div class="{P}6-c {P}-k {P}-chip">{GECKO.format(c=f"{P}-gk")}Data by Coingecko API</div>
-        </div>"""
+        <div id="{P}6-sub" class="{P}-abs {P}-note">SGT · SKR · Seed Vault</div>"""
     script = f"""{TAP_JS}
         gsap.set("#{P}6-dev", {{ transformOrigin: "0 0", scale: {k}, x: {dx}, y: {dy} + {int(F["H"] * 0.5)} }});
         gsap.set("#{P}6-pass", {{ x: 1200 }});
         gsap.set(".{P}-tap, .{P}-rip", {{ opacity: 0 }});
         gsap.set(".{P}6-hw", {{ opacity: 0, y: 30 }});
-        gsap.set(".{P}6-c", {{ opacity: 0, y: 16 }});
+        gsap.set("#{P}6-sub", {{ opacity: 0, y: 16 }});
         // The whole phone rises into frame
         tl.to("#{P}6-dev", {{ y: {dy}, duration: 0.5, ease: "expo.out" }}, 0);
         tl.to("#{P}6-dev", {{ scale: {k} * 1.03, x: {dx} - {round(k * 1108 * 0.015, 1)}, y: {dy} - {int(F["H"] * 0.012)}, duration: 3.0, ease: "none" }}, 0.5);
         tl.to(".{P}6-hw", {{ opacity: 1, y: 0, duration: 0.18, ease: "power3.out", stagger: 0.1 }}, 0.12);
-        tl.to(".{P}6-c", {{ opacity: 1, y: 0, duration: 0.2, ease: "power3.out", stagger: 0.15 }}, 0.7);
+        tl.to("#{P}6-sub", {{ opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }}, 0.6);
         // Tap the Seeker tab (21.75 s): the Seeker Pass pushes in
         tap("#{P}6-t1", 1.25);
         tl.to("#{P}6-pass", {{ x: 0, duration: 0.34, ease: "expo.out" }}, 1.3);
@@ -720,7 +703,6 @@ def s_endcard(F, P, lay):
     py_, ps = lay["pill"]
     ry, rs = lay["row"]
     cw = 2 * lay.get("cx", W / 2)  # centre line of the end card; the boxes span 0..cw
-    rdir = "flex-direction: column; align-items: center; gap: 16px;" if lay.get("row_stack") else "gap: 20px;"
     css = f"""
         #{P}7-lock {{ left: 0; top: {ly}px; width: {cw:g}px; display: flex; justify-content: center; align-items: center; gap: {int(ms * 0.2)}px; }}
         #{P}7-mark {{ width: {ms}px; height: {ms}px; flex: none; overflow: visible; }}
@@ -728,32 +710,28 @@ def s_endcard(F, P, lay):
         #{P}7-tag {{ left: 0; top: {ty}px; width: {cw:g}px; text-align: center; font-size: {ts}px; }}
         #{P}7-pillrow {{ left: 0; top: {py_}px; width: {cw:g}px; display: flex; justify-content: center; }}
         #{P}7-pill {{ background: #ffffff; color: #000000; border-radius: 999px; padding: 0.42em 1.15em; font-weight: 600; font-size: {ps}px; white-space: nowrap; }}
-        #{P}7-row {{ left: 0; top: {ry}px; width: {cw:g}px; display: flex; justify-content: center; {rdir} font-size: {rs}px; }}
-        #{P}7-row .{P}-gk {{ width: 1.3em; height: 1.3em; }}"""
+        #{P}7-row {{ left: 0; top: {ry}px; width: {cw:g}px; display: flex; justify-content: center; font-size: {rs}px; }}"""
     body = f"""
         <div id="{P}7-lock" class="{P}-abs" data-beat="mark-lock">{F_MARK.format(c="", pid=f'id="{P}7-f" ', did=f'id="{P}7-dot" ').replace("<svg class=\"\"", f'<svg id="{P}7-mark"')}
           <div id="{P}7-wclip"><div id="{P}7-word" data-var-text="brandName">FAIRMARK</div></div>
         </div>
         <div id="{P}7-tag" class="{P}-abs {P}-h">{lines(P, tl_lines, f"{P}7-tw")}</div>
-        <div id="{P}7-pillrow" class="{P}-abs"><div id="{P}7-pill" data-var-text="ctaUrl">fairmark.chainsona.dev</div></div>
-        <div id="{P}7-row" class="{P}-abs">
-          <div class="{P}7-c {P}-k {P}-chip">{GECKO.format(c=f"{P}-gk")}Data by Coingecko API</div>
-          <div class="{P}7-c {P}-k {P}-chip"><span class="{P}-dot"></span>Solana Seeker</div>
-        </div>"""
+        <div id="{P}7-pillrow" class="{P}-abs"><div id="{P}7-pill" data-var-text="ctaUrl">fairmark.trade</div></div>
+        <div id="{P}7-row" class="{P}-abs"><div id="{P}7-attr" class="{P}-note">{GECKO.format(c=f"{P}-gk")}Data by Coingecko API</div></div>"""
     script = f"""
         gsap.set("#{P}7-f", {{ y: -70, opacity: 0 }});
         gsap.set("#{P}7-dot", {{ scale: 0, svgOrigin: "178 196" }});
         gsap.set("#{P}7-wclip", {{ clipPath: "inset(0% 100% 0% 0%)" }});
         gsap.set(".{P}7-tw", {{ opacity: 0, y: 30 }});
         gsap.set("#{P}7-pill", {{ opacity: 0, scale: 0.9, transformOrigin: "50% 50%" }});
-        gsap.set(".{P}7-c", {{ opacity: 0, y: 12 }});
+        gsap.set("#{P}7-attr", {{ opacity: 0, y: 12 }});
         // The F lands and the Acid Volt dot snaps on the final hit (24.0 s)
         tl.to("#{P}7-f", {{ y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }}, 0);
         tl.to("#{P}7-dot", {{ scale: 1, duration: 0.22, ease: "back.out(2.4)" }}, 0.06);
         tl.to("#{P}7-wclip", {{ clipPath: "inset(0% 0% 0% 0%)", duration: 0.38, ease: "power3.out" }}, 0.18);
         tl.to(".{P}7-tw", {{ opacity: 1, y: 0, duration: 0.2, ease: "power3.out", stagger: 0.08 }}, 0.5);
         tl.to("#{P}7-pill", {{ opacity: 1, scale: 1, duration: 0.22, ease: "expo.out" }}, 0.85);
-        tl.to(".{P}7-c", {{ opacity: 1, y: 0, duration: 0.2, ease: "power3.out", stagger: 0.12 }}, 1.1);"""
+        tl.to("#{P}7-attr", {{ opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }}, 1.1);"""
     return css, body, script
 
 
@@ -782,7 +760,7 @@ def index_html(fmt, F):
   data-resolution="{F["res"]}"
   data-composition-variables='[
     {{"id":"brandName","type":"string","label":"Brand Name","default":"FAIRMARK"}},
-    {{"id":"ctaUrl","type":"string","label":"CTA URL","default":"fairmark.chainsona.dev"}}
+    {{"id":"ctaUrl","type":"string","label":"CTA URL","default":"fairmark.trade"}}
   ]'
 >
   <head>

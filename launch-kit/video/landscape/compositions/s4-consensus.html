@@ -22,8 +22,8 @@
         .s-red { color: #ff453a; }
         .s-gray { color: #8e929b; }
         .s-w { display: inline-block; }
-        .s-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
-        .s-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .s-note { display: flex; align-items: center; gap: 0.5em; font-weight: 500; color: #a9adb5; white-space: nowrap; }
+        .s-note .s-gk { width: 1.25em; height: 1.25em; flex: none; }
         .s-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
         .s-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
 
@@ -38,11 +38,10 @@
         .s-tap { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; background: rgba(255, 255, 255, 0.3); border: 4px solid rgba(255, 255, 255, 0.9); }
         .s-rip { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.7); }
 
-        #s4-k { left: 120px; top: 262px; font-size: 28px; }
-        #s4-h { left: 112px; top: 330px; font-size: 132px; }
+        #s4-h { left: 112px; top: 290px; font-size: 132px; }
         .s4-mask { position: absolute; background: #141417; }
         #s4-ring { position: absolute; left: 46px; top: 1631px; width: 1108px; height: 556px; border: 9px solid #d4ff00; border-radius: 62px; }
-        #s4-card { left: 120px; top: 660px; width: 560px; }
+        #s4-card { left: 120px; top: 640px; width: 560px; }
         .s4-card-k { font-size: 28px; }
         .s4-card-big { font-size: 96px; margin: 14px 0 10px; letter-spacing: -0.04em; }
         .s4-card-small { font-size: 0.42em; letter-spacing: -0.02em; margin-left: 0.25em; color: #ffffff; }
@@ -66,7 +65,6 @@
           <img class="s-frame" src="assets/images/seeker-frame.png" alt="" />
           <div class="s-cam"></div>
         </div>
-        <div id="s4-k" class="s-abs s-k s-chip s-acid"><span class="s-dot"></span>Global consensus mark</div>
         <div id="s4-h" class="s-abs s-h"><div><span class="s-w s4-hw">See</span> <span class="s-w s4-hw">the</span></div><div><span class="s-w s-acid s4-hw">real</span> <span class="s-w s-acid s4-hw">price.</span></div></div>
         <div id="s4-card" class="s-abs s-card">
           <div class="s-k s-acid s4-card-k">Live spread saved</div>
@@ -86,12 +84,10 @@
         gsap.set("#s4-dev", { transformOrigin: "0 0", ...pA, scale: pA.scale * 1.14, x: pA.x - 96, y: pA.y - 86 });
         gsap.set(".s4-mask", { transformOrigin: "100% 50%", scaleX: 1 });
         gsap.set("#s4-ring", { clipPath: "inset(0% 100% 0% 0%)" });
-        gsap.set("#s4-k", { opacity: 0, y: 16 });
         gsap.set(".s4-hw", { opacity: 0, y: 30 });
         gsap.set("#s4-card", { opacity: 0, y: 24 });
         // Arrive slightly large on the hero card, settle
         tl.to("#s4-dev", { ...pA, duration: 0.45, ease: "expo.out" }, 0);
-        tl.to("#s4-k", { opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }, 0.1);
         tl.to(".s4-hw", { opacity: 1, y: 0, duration: 0.18, ease: "power3.out", stagger: 0.1 }, 0.2);
         tl.to("#s4-mask-chart", { scaleX: 0, duration: 0.7, ease: "power2.inOut" }, 0.2);
         // Price spectrum: mark, best mint, then the outlier at the far end

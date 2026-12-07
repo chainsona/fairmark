@@ -22,8 +22,8 @@
         .q-red { color: #ff453a; }
         .q-gray { color: #8e929b; }
         .q-w { display: inline-block; }
-        .q-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
-        .q-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .q-note { display: flex; align-items: center; gap: 0.5em; font-weight: 500; color: #a9adb5; white-space: nowrap; }
+        .q-note .q-gk { width: 1.25em; height: 1.25em; flex: none; }
         .q-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
         .q-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
 
@@ -41,7 +41,6 @@
         #q1-brand { left: 60px; top: 54px; display: flex; align-items: center; gap: 22px; font-size: 30px; }
         #q1-brand .q-mk { width: 1.5em; height: 1.5em; }
         #q1-word { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: 0.14em; }
-        #q1-seeker { font-size: 28px; color: #c9ccd2; }
         #q1-h1 { left: 56px; top: 116px; font-size: 76px; }
         #q1-num { left: 56px; top: 442px; font-size: 112px; color: #ff453a; letter-spacing: -0.05em; }
         #q1-sub { left: 62px; top: 566px; font-size: 36px; letter-spacing: -0.03em; }
@@ -63,8 +62,7 @@
           <img class="q-frame" src="assets/images/seeker-frame.png" alt="" />
           <div class="q-cam"></div>
         </div>
-        <div id="q1-brand" class="q-abs"><svg class="q-mk" viewBox="0 0 256 256" aria-hidden="true"><path fill="#FFFFFF" d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z"/><circle cx="178" cy="196" r="26" fill="#D4FF00"/></svg><span id="q1-word">FAIRMARK</span>
-</div>
+        <div id="q1-brand" class="q-abs"><svg class="q-mk" viewBox="0 0 256 256" aria-hidden="true"><path fill="#FFFFFF" d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z"/><circle cx="178" cy="196" r="26" fill="#D4FF00"/></svg><span id="q1-word">FAIRMARK</span></div>
         <div id="q1-h1" class="q-abs q-h"><div><span class="q-w q1-hw">Stop</span></div><div><span class="q-w q1-hw">overpaying</span></div><div><span class="q-w q1-hw">for</span> <span class="q-w q1-hw">Solana</span></div><div><span class="q-w q-acid q1-hw">stocks.</span></div></div>
         <div id="q1-num" class="q-abs q-h">+$27.50</div>
         <div id="q1-sub" class="q-abs q-h">extra cost per $100</div>

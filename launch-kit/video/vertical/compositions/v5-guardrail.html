@@ -22,8 +22,8 @@
         .v-red { color: #ff453a; }
         .v-gray { color: #8e929b; }
         .v-w { display: inline-block; }
-        .v-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
-        .v-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .v-note { display: flex; align-items: center; gap: 0.5em; font-weight: 500; color: #a9adb5; white-space: nowrap; }
+        .v-note .v-gk { width: 1.25em; height: 1.25em; flex: none; }
         .v-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
         .v-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
 
@@ -54,16 +54,15 @@
         #v5-switch { background: #d4ff00; border-radius: 999px; padding: 30px 0; text-align: center; font-weight: 700; font-size: 36px; color: #0a0d00; }
         #v5-fade { position: absolute; left: 0; top: 800px; width: 1200px; height: 980px; background: linear-gradient(to bottom, rgba(20, 20, 23, 0) 0%, #141417 40%); }
         #v5-save-ring { position: absolute; left: 70px; top: 1982px; width: 1060px; height: 104px; border: 8px solid #d4ff00; border-radius: 30px; }
-        #v5-k { left: 120px; top: 300px; font-size: 28px; }
-        #v5-hA { left: 120px; top: 372px; font-size: 96px; }
-        #v5-hB { left: 120px; top: 372px; font-size: 96px; }
+        #v5-hA { left: 120px; top: 312px; font-size: 96px; }
+        #v5-hB { left: 120px; top: 312px; font-size: 96px; }
         #v5-flood { position: absolute; left: 0; top: 0; width: 100px; height: 100px; background: #ffffff; }
         #v5-pay { position: absolute; inset: 0; background: #ffffff; color: #000000; }
         #v5-pay-k { left: 120px; top: 450px; font-size: 38px; }
         #v5-pay-num { left: 120px; top: 547px; font-size: 220px; letter-spacing: -0.05em; }
         #v5-pay-sub { left: 120px; top: 840px; font-size: 100px; letter-spacing: -0.03em; }
         #v5-shutter { position: absolute; inset: 0; background: #000000; }
-        #v5-mast { height: 610px; }
+        #v5-mast { height: 560px; }
       </style>
 
       <div id="root" data-composition-id="v5-guardrail" data-width="1080" data-height="1920">
@@ -105,7 +104,6 @@
           <div class="v-cam"></div>
         </div>
         <div id="v5-mast" class="v-mast" data-layout-ignore></div>
-        <div id="v5-k" class="v-abs v-k v-chip v-red"><span class="v-dot" style="background: #ff453a"></span>Overpay guardrail</div>
         <div id="v5-hA" class="v-abs v-h"><div><span class="v-w v5-aw">Tap</span> <span class="v-w v5-aw">an</span></div><div><span class="v-w v5-aw">illiquid</span> <span class="v-w v5-aw">mint.</span></div></div>
         <div id="v5-hB" class="v-abs v-h"><div><span class="v-w v5-bw">One-tap</span> <span class="v-w v5-bw">switch</span></div><div><span class="v-w v5-bw">to</span> <span class="v-w v-acid v5-bw">#1.</span></div></div>
         <div id="v5-flood" data-layout-ignore></div>
@@ -130,7 +128,7 @@
           tl.fromTo(id + "-r", { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 2.3, duration: 0.45, ease: "power2.out", immediateRender: false }, t);
           tl.to(id, { opacity: 0, duration: 0.22, ease: "power1.out" }, t + 0.1);
         };
-        const pT = pose(0.85, 600, 483, 540, 990), pG = pose(0.85, 600, 1340, 540, 1100), pE = pose(0.85, 600, 1960, 540, 1110);
+        const pT = pose(0.85, 600, 483, 540, 940), pG = pose(0.85, 600, 1340, 540, 1050), pE = pose(0.85, 600, 1960, 540, 1060);
         gsap.set("#v5-dev", { transformOrigin: "0 0", ...pT });
         gsap.set("#v5-scrim", { opacity: 0 });
         gsap.set("#v5-sheet", { y: 1780 });
@@ -141,7 +139,6 @@
         gsap.set(".v5-aw", { opacity: 0, y: 30 });
         gsap.set("#v5-hB", { opacity: 0 });
         gsap.set(".v5-bw", { opacity: 0, y: 30 });
-        gsap.set("#v5-k", { opacity: 0, y: 16 });
         // Flood starts as the Confirm button where the camera holds it (pose E)
         const bx = pE.x + pE.scale * (72 + 54 * SS), by = pE.y + pE.scale * (64 + 2149 * SS);
         const bw = pE.scale * 1092 * SS, bh = pE.scale * 151 * SS;
@@ -154,7 +151,6 @@
         gsap.set(".v5-pw", { opacity: 0, filter: "blur(10px)" });
         gsap.set("#v5-shutter", { y: 1920 });
 
-        tl.to("#v5-k", { opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }, 0.05);
         tl.to(".v5-aw", { opacity: 1, y: 0, duration: 0.18, ease: "power3.out", stagger: 0.08 }, 0.1);
         // Tap the wrong mint (15.5 s); the sheet rises with the guardrail
         tap("#v5-t1", 0.5);
@@ -177,7 +173,7 @@
         tl.set("#v5-flood", { opacity: 1 }, 3.55);
         tl.to("#v5-flood", { scale: (far * 2) / bh + 1, duration: 0.32, ease: "power3.in" }, 3.56);
         tl.set("#v5-pay", { opacity: 1 }, 3.88);
-        tl.set("#v5-dev, #v5-flood, #v5-k, #v5-hB", { opacity: 0 }, 3.9);
+        tl.set("#v5-dev, #v5-flood, #v5-hB", { opacity: 0 }, 3.9);
         tl.to("#v5-pay", { backgroundColor: "#d4ff00", duration: 0.3, ease: "power2.inOut" }, 3.9);
         tl.to("#v5-pay-num", { scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 3.9);
         tl.to("#v5-pay-k", { opacity: 1, duration: 0.16, ease: "power2.out" }, 3.92);

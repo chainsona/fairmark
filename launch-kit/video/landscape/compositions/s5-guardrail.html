@@ -22,8 +22,8 @@
         .s-red { color: #ff453a; }
         .s-gray { color: #8e929b; }
         .s-w { display: inline-block; }
-        .s-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
-        .s-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .s-note { display: flex; align-items: center; gap: 0.5em; font-weight: 500; color: #a9adb5; white-space: nowrap; }
+        .s-note .s-gk { width: 1.25em; height: 1.25em; flex: none; }
         .s-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
         .s-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
 
@@ -54,9 +54,8 @@
         #s5-switch { background: #d4ff00; border-radius: 999px; padding: 30px 0; text-align: center; font-weight: 700; font-size: 36px; color: #0a0d00; }
         #s5-fade { position: absolute; left: 0; top: 800px; width: 1200px; height: 980px; background: linear-gradient(to bottom, rgba(20, 20, 23, 0) 0%, #141417 40%); }
         #s5-save-ring { position: absolute; left: 70px; top: 1982px; width: 1060px; height: 104px; border: 8px solid #d4ff00; border-radius: 30px; }
-        #s5-k { left: 120px; top: 262px; font-size: 28px; }
-        #s5-hA { left: 112px; top: 330px; font-size: 112px; }
-        #s5-hB { left: 112px; top: 330px; font-size: 112px; }
+        #s5-hA { left: 112px; top: 300px; font-size: 112px; }
+        #s5-hB { left: 112px; top: 300px; font-size: 112px; }
         #s5-flood { position: absolute; left: 0; top: 0; width: 100px; height: 100px; background: #ffffff; }
         #s5-pay { position: absolute; inset: 0; background: #ffffff; color: #000000; }
         #s5-pay-k { left: 120px; top: 286px; font-size: 44px; }
@@ -103,7 +102,6 @@
           <img class="s-frame" src="assets/images/seeker-frame.png" alt="" />
           <div class="s-cam"></div>
         </div>
-        <div id="s5-k" class="s-abs s-k s-chip s-red"><span class="s-dot" style="background: #ff453a"></span>Overpay guardrail</div>
         <div id="s5-hA" class="s-abs s-h"><div><span class="s-w s5-aw">Tap</span> <span class="s-w s5-aw">an</span></div><div><span class="s-w s5-aw">illiquid</span> <span class="s-w s5-aw">mint.</span></div></div>
         <div id="s5-hB" class="s-abs s-h"><div><span class="s-w s5-bw">One-tap</span> <span class="s-w s5-bw">switch</span></div><div><span class="s-w s5-bw">to</span> <span class="s-w s-acid s5-bw">#1.</span></div></div>
         <div id="s5-flood" data-layout-ignore></div>
@@ -139,7 +137,6 @@
         gsap.set(".s5-aw", { opacity: 0, y: 30 });
         gsap.set("#s5-hB", { opacity: 0 });
         gsap.set(".s5-bw", { opacity: 0, y: 30 });
-        gsap.set("#s5-k", { opacity: 0, y: 16 });
         // Flood starts as the Confirm button where the camera holds it (pose E)
         const bx = pE.x + pE.scale * (72 + 54 * SS), by = pE.y + pE.scale * (64 + 2149 * SS);
         const bw = pE.scale * 1092 * SS, bh = pE.scale * 151 * SS;
@@ -152,7 +149,6 @@
         gsap.set(".s5-pw", { opacity: 0, filter: "blur(10px)" });
         gsap.set("#s5-shutter", { y: 1080 });
 
-        tl.to("#s5-k", { opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }, 0.05);
         tl.to(".s5-aw", { opacity: 1, y: 0, duration: 0.18, ease: "power3.out", stagger: 0.08 }, 0.1);
         // Tap the wrong mint (15.5 s); the sheet rises with the guardrail
         tap("#s5-t1", 0.5);
@@ -175,7 +171,7 @@
         tl.set("#s5-flood", { opacity: 1 }, 3.55);
         tl.to("#s5-flood", { scale: (far * 2) / bh + 1, duration: 0.32, ease: "power3.in" }, 3.56);
         tl.set("#s5-pay", { opacity: 1 }, 3.88);
-        tl.set("#s5-dev, #s5-flood, #s5-k, #s5-hB", { opacity: 0 }, 3.9);
+        tl.set("#s5-dev, #s5-flood, #s5-hB", { opacity: 0 }, 3.9);
         tl.to("#s5-pay", { backgroundColor: "#d4ff00", duration: 0.3, ease: "power2.inOut" }, 3.9);
         tl.to("#s5-pay-num", { scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 3.9);
         tl.to("#s5-pay-k", { opacity: 1, duration: 0.16, ease: "power2.out" }, 3.92);

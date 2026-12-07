@@ -14,5 +14,8 @@ Render: `../fairmark-promo-v3-vertical-9x16.mp4`. Source: `../shared/build.py`.
 - Fixed during review: all text moved into x 120-888, y 288-1248 (41 safe-zone warnings to 0); masts lengthened so the traps evidence line and the consensus headline no longer sit on phone text; the consensus card now replaces the headline instead of covering the #1 ring; the Seeker phone shrunk so the tapped tab bar stays on screen; payoff and end card centred in the clear box.
 - The phone runs under the platform UI at the bottom of most shots; that is picture, not text.
 
+## Owner feedback
+- 2026-12-07: no pill / chip labels. Removed the "Solana Seeker" chip from the hook, the "Global consensus mark" and "Overpay guardrail" kickers, and the Seeker and end-card chips; CoinGecko attribution is now a plain gecko + text line. Domain is fairmark.trade.
+
 ## Not heard
 - The music (ElevenLabs take 2) and the four tap clicks were measured, not listened to.

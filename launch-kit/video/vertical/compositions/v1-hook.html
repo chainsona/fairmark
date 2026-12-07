@@ -22,8 +22,8 @@
         .v-red { color: #ff453a; }
         .v-gray { color: #8e929b; }
         .v-w { display: inline-block; }
-        .v-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
-        .v-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .v-note { display: flex; align-items: center; gap: 0.5em; font-weight: 500; color: #a9adb5; white-space: nowrap; }
+        .v-note .v-gk { width: 1.25em; height: 1.25em; flex: none; }
         .v-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
         .v-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
 
@@ -41,7 +41,6 @@
         #v1-brand { left: 120px; top: 300px; display: flex; align-items: center; gap: 22px; font-size: 32px; }
         #v1-brand .v-mk { width: 1.5em; height: 1.5em; }
         #v1-word { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: 0.14em; }
-        #v1-seeker { font-size: 28px; color: #c9ccd2; }
         #v1-h1 { left: 120px; top: 372px; font-size: 88px; }
         #v1-num { left: 120px; top: 576px; font-size: 104px; color: #ff453a; letter-spacing: -0.05em; }
         #v1-sub { left: 126px; top: 694px; font-size: 40px; letter-spacing: -0.03em; }
@@ -63,8 +62,7 @@
           <img class="v-frame" src="assets/images/seeker-frame.png" alt="" />
           <div class="v-cam"></div>
         </div>
-        <div id="v1-brand" class="v-abs"><svg class="v-mk" viewBox="0 0 256 256" aria-hidden="true"><path fill="#FFFFFF" d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z"/><circle cx="178" cy="196" r="26" fill="#D4FF00"/></svg><span id="v1-word">FAIRMARK</span>
-<span id="v1-seeker" class="v-k v-chip"><span class="v-dot"></span>Solana Seeker</span></div>
+        <div id="v1-brand" class="v-abs"><svg class="v-mk" viewBox="0 0 256 256" aria-hidden="true"><path fill="#FFFFFF" d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z"/><circle cx="178" cy="196" r="26" fill="#D4FF00"/></svg><span id="v1-word">FAIRMARK</span></div>
         <div id="v1-h1" class="v-abs v-h"><div><span class="v-w v1-hw">Stop</span> <span class="v-w v1-hw">overpaying</span></div><div><span class="v-w v1-hw">for</span> <span class="v-w v1-hw">Solana</span> <span class="v-w v-acid v1-hw">stocks.</span></div></div>
         <div id="v1-num" class="v-abs v-h">+$27.50</div>
         <div id="v1-sub" class="v-abs v-h">extra cost per $100</div>

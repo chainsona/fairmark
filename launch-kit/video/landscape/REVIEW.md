@@ -13,5 +13,8 @@ Render: `../fairmark-promo-v3-1080p.mp4`. Source: `../shared/build.py`.
 - Frame 0 is a finished thumbnail: lockup, headline, +$27.50, source line, Seeker on the consensus screen with the NVDAON ring. Exported to `../thumbnails-v3/`.
 - Fixed during review: phone bigger in the thumbnail, Seeker shot shows the whole phone, end card enlarged.
 
+## Owner feedback
+- 2026-12-07: no pill / chip labels. Removed the "Solana Seeker" chip from the hook, the "Global consensus mark" and "Overpay guardrail" kickers, and the Seeker and end-card chips; CoinGecko attribution is now a plain gecko + text line. Domain is fairmark.trade.
+
 ## Not heard
 - The music (ElevenLabs take 2) and the four tap clicks were measured, not listened to.

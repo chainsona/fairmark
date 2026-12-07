@@ -22,8 +22,8 @@
         .q-red { color: #ff453a; }
         .q-gray { color: #8e929b; }
         .q-w { display: inline-block; }
-        .q-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
-        .q-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .q-note { display: flex; align-items: center; gap: 0.5em; font-weight: 500; color: #a9adb5; white-space: nowrap; }
+        .q-note .q-gk { width: 1.25em; height: 1.25em; flex: none; }
         .q-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
         .q-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
 
@@ -44,8 +44,7 @@
         #q7-tag { left: 0; top: 400px; width: 1080px; text-align: center; font-size: 92px; }
         #q7-pillrow { left: 0; top: 564px; width: 1080px; display: flex; justify-content: center; }
         #q7-pill { background: #ffffff; color: #000000; border-radius: 999px; padding: 0.42em 1.15em; font-weight: 600; font-size: 44px; white-space: nowrap; }
-        #q7-row { left: 0; top: 734px; width: 1080px; display: flex; justify-content: center; gap: 20px; font-size: 28px; }
-        #q7-row .q-gk { width: 1.3em; height: 1.3em; }
+        #q7-row { left: 0; top: 720px; width: 1080px; display: flex; justify-content: center; font-size: 30px; }
       </style>
 
       <div id="root" data-composition-id="q7-endcard" data-width="1080" data-height="1080">
@@ -53,11 +52,8 @@
           <div id="q7-wclip"><div id="q7-word" data-var-text="brandName">FAIRMARK</div></div>
         </div>
         <div id="q7-tag" class="q-abs q-h"><div><span class="q-w q7-tw">See</span> <span class="q-w q7-tw">the</span> <span class="q-w q-acid q7-tw">real</span> <span class="q-w q-acid q7-tw">price.</span></div></div>
-        <div id="q7-pillrow" class="q-abs"><div id="q7-pill" data-var-text="ctaUrl">fairmark.chainsona.dev</div></div>
-        <div id="q7-row" class="q-abs">
-          <div class="q7-c q-k q-chip"><svg class="q-gk" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#FFE866"/><path d="M16 54c1-13 5-25 13-32 7-6 18-5 22 1 3 5 1 11-5 14-5 2-10 2-13 5-2 3-3 8-4 13z" fill="#4BCC00"/><path d="M29 22c-6 4-10 13-11 26l4 2c2-11 6-18 11-22 3-2 7-3 10-3-4-4-10-5-14-3z" fill="#35AF00"/><circle cx="37" cy="27" r="4.2" fill="#FFFFFF"/><circle cx="38.2" cy="26.6" r="2.1" fill="#0D1217"/></svg>Data by Coingecko API</div>
-          <div class="q7-c q-k q-chip"><span class="q-dot"></span>Solana Seeker</div>
-        </div>
+        <div id="q7-pillrow" class="q-abs"><div id="q7-pill" data-var-text="ctaUrl">fairmark.trade</div></div>
+        <div id="q7-row" class="q-abs"><div id="q7-attr" class="q-note"><svg class="q-gk" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#FFE866"/><path d="M16 54c1-13 5-25 13-32 7-6 18-5 22 1 3 5 1 11-5 14-5 2-10 2-13 5-2 3-3 8-4 13z" fill="#4BCC00"/><path d="M29 22c-6 4-10 13-11 26l4 2c2-11 6-18 11-22 3-2 7-3 10-3-4-4-10-5-14-3z" fill="#35AF00"/><circle cx="37" cy="27" r="4.2" fill="#FFFFFF"/><circle cx="38.2" cy="26.6" r="2.1" fill="#0D1217"/></svg>Data by Coingecko API</div></div>
       </div>
 
       <script>
@@ -72,14 +68,14 @@
         gsap.set("#q7-wclip", { clipPath: "inset(0% 100% 0% 0%)" });
         gsap.set(".q7-tw", { opacity: 0, y: 30 });
         gsap.set("#q7-pill", { opacity: 0, scale: 0.9, transformOrigin: "50% 50%" });
-        gsap.set(".q7-c", { opacity: 0, y: 12 });
+        gsap.set("#q7-attr", { opacity: 0, y: 12 });
         // The F lands and the Acid Volt dot snaps on the final hit (24.0 s)
         tl.to("#q7-f", { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 0);
         tl.to("#q7-dot", { scale: 1, duration: 0.22, ease: "back.out(2.4)" }, 0.06);
         tl.to("#q7-wclip", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.38, ease: "power3.out" }, 0.18);
         tl.to(".q7-tw", { opacity: 1, y: 0, duration: 0.2, ease: "power3.out", stagger: 0.08 }, 0.5);
         tl.to("#q7-pill", { opacity: 1, scale: 1, duration: 0.22, ease: "expo.out" }, 0.85);
-        tl.to(".q7-c", { opacity: 1, y: 0, duration: 0.2, ease: "power3.out", stagger: 0.12 }, 1.1);
+        tl.to("#q7-attr", { opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }, 1.1);
         window.__timelines["q7-endcard"] = tl;
       </script>
     </template>

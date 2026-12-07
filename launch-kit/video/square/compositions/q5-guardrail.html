@@ -22,8 +22,8 @@
         .q-red { color: #ff453a; }
         .q-gray { color: #8e929b; }
         .q-w { display: inline-block; }
-        .q-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
-        .q-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .q-note { display: flex; align-items: center; gap: 0.5em; font-weight: 500; color: #a9adb5; white-space: nowrap; }
+        .q-note .q-gk { width: 1.25em; height: 1.25em; flex: none; }
         .q-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
         .q-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
 
@@ -54,9 +54,8 @@
         #q5-switch { background: #d4ff00; border-radius: 999px; padding: 30px 0; text-align: center; font-weight: 700; font-size: 36px; color: #0a0d00; }
         #q5-fade { position: absolute; left: 0; top: 800px; width: 1200px; height: 980px; background: linear-gradient(to bottom, rgba(20, 20, 23, 0) 0%, #141417 40%); }
         #q5-save-ring { position: absolute; left: 70px; top: 1982px; width: 1060px; height: 104px; border: 8px solid #d4ff00; border-radius: 30px; }
-        #q5-k { left: 60px; top: 76px; font-size: 28px; }
-        #q5-hA { left: 56px; top: 134px; font-size: 80px; }
-        #q5-hB { left: 56px; top: 134px; font-size: 80px; }
+        #q5-hA { left: 56px; top: 84px; font-size: 80px; }
+        #q5-hB { left: 56px; top: 84px; font-size: 80px; }
         #q5-flood { position: absolute; left: 0; top: 0; width: 100px; height: 100px; background: #ffffff; }
         #q5-pay { position: absolute; inset: 0; background: #ffffff; color: #000000; }
         #q5-pay-k { left: 60px; top: 320px; font-size: 30px; }
@@ -103,7 +102,6 @@
           <img class="q-frame" src="assets/images/seeker-frame.png" alt="" />
           <div class="q-cam"></div>
         </div>
-        <div id="q5-k" class="q-abs q-k  q-red"><span class="q-dot" style="background: #ff453a"></span>Overpay guardrail</div>
         <div id="q5-hA" class="q-abs q-h"><div><span class="q-w q5-aw">Tap</span> <span class="q-w q5-aw">an</span></div><div><span class="q-w q5-aw">illiquid</span></div><div><span class="q-w q5-aw">mint.</span></div></div>
         <div id="q5-hB" class="q-abs q-h"><div><span class="q-w q5-bw">One-tap</span></div><div><span class="q-w q5-bw">switch</span></div><div><span class="q-w q5-bw">to</span> <span class="q-w q-acid q5-bw">#1.</span></div></div>
         <div id="q5-flood" data-layout-ignore></div>
@@ -139,7 +137,6 @@
         gsap.set(".q5-aw", { opacity: 0, y: 30 });
         gsap.set("#q5-hB", { opacity: 0 });
         gsap.set(".q5-bw", { opacity: 0, y: 30 });
-        gsap.set("#q5-k", { opacity: 0, y: 16 });
         // Flood starts as the Confirm button where the camera holds it (pose E)
         const bx = pE.x + pE.scale * (72 + 54 * SS), by = pE.y + pE.scale * (64 + 2149 * SS);
         const bw = pE.scale * 1092 * SS, bh = pE.scale * 151 * SS;
@@ -152,7 +149,6 @@
         gsap.set(".q5-pw", { opacity: 0, filter: "blur(10px)" });
         gsap.set("#q5-shutter", { y: 1080 });
 
-        tl.to("#q5-k", { opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }, 0.05);
         tl.to(".q5-aw", { opacity: 1, y: 0, duration: 0.18, ease: "power3.out", stagger: 0.08 }, 0.1);
         // Tap the wrong mint (15.5 s); the sheet rises with the guardrail
         tap("#q5-t1", 0.5);
@@ -175,7 +171,7 @@
         tl.set("#q5-flood", { opacity: 1 }, 3.55);
         tl.to("#q5-flood", { scale: (far * 2) / bh + 1, duration: 0.32, ease: "power3.in" }, 3.56);
         tl.set("#q5-pay", { opacity: 1 }, 3.88);
-        tl.set("#q5-dev, #q5-flood, #q5-k, #q5-hB", { opacity: 0 }, 3.9);
+        tl.set("#q5-dev, #q5-flood, #q5-hB", { opacity: 0 }, 3.9);
         tl.to("#q5-pay", { backgroundColor: "#d4ff00", duration: 0.3, ease: "power2.inOut" }, 3.9);
         tl.to("#q5-pay-num", { scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 3.9);
         tl.to("#q5-pay-k", { opacity: 1, duration: 0.16, ease: "power2.out" }, 3.92);
