@@ -1,0 +1,12 @@
+# Mirror of /opt/fairmark/cloudflared/config.yml on mkr (142.132.235.25).
+# The credentials JSON stays on the host only (mode 600, uid 65532).
+tunnel: 678b3455-234c-479d-883b-2ff11bb6ed75
+credentials-file: /etc/cloudflared/678b3455-234c-479d-883b-2ff11bb6ed75.json
+ingress:
+  - hostname: fairmark.trade
+    service: http://fairmark-api:8789
+  - hostname: fairmark.chainsona.dev
+    service: http://fairmark-api:8789
+  - hostname: fairmark.maikers.com
+    service: http://fairmark-api:8789
+  - service: http_status:404
