@@ -12,7 +12,13 @@ All assets follow the **Carbon Monolith** system (`#000000` OLED Void, `#141417`
 | [`04-overpay-guardrail-card.png`](./04-overpay-guardrail-card.png) | `1600×900` | `16:9` | **Day 4 (Thu Dec 10)** — 4 issuers print `"NVDA"` + Overpay Guardrail 1-tap rescue |
 | [`05-gold-1g-vs-1oz-card.png`](./05-gold-1g-vs-1oz-card.png) | `1600×900` | `16:9` | **Day 5 (Fri Dec 11)** — Live `$VNXAU` 1g vs 1oz Gold bug engineering story |
 | [`06-seeker-native-stack-card.png`](./06-seeker-native-stack-card.png) | `1600×900` | `16:9` | **Day 7 (Sun Dec 13)** & **Launch Tweet 4/5** — Seeker native OS stack + dApp Store NFT |
+| [`07-issuer-scoreboard-card.png`](./07-issuer-scoreboard-card.png) | `1600×900` | `16:9` | **Actor Leverage (Tue Dec 8 Slot C & Reddit)** — 4 Solana `$NVDA` issuers scoreboard (`@xStocksFi`, `@Backpack`, `@sunrise`) |
+| [`08-frontier-traders-spread-card.png`](./08-frontier-traders-spread-card.png) | `1600×900` | `16:9` | **Timely Dec 7–10 Wave** — `$25K` xStocks Frontier Traders spread shield (`@joinfrontier` / `@BitgetWallet`) |
+| [`09-live-consensus-vs-friday-close-card.png`](./09-live-consensus-vs-friday-close-card.png) | `1600×900` | `16:9` | **Wed Dec 9 Slot A & `@murtuza_merc` Reply** — Live 69-venue 24/7 consensus vs frozen Friday close |
+| [`10-zero-keys-architecture-card.png`](./10-zero-keys-architecture-card.png) | `1600×900` | `16:9` | **Thu Dec 10 Slot A & Dev/Judge Magnet** — Zero API keys in APK security architecture |
 | [`x-header-1500x500.png`](./x-header-1500x500.png) | `1500×500` | `3:1` | **X Profile Header** (`@chainsona` / `@fairmark_app` — left-bottom avatar safe zone) |
+
+See [`../05-actor-leverage-playbook.md`](../05-actor-leverage-playbook.md) for verified actor targets + exact Quote-Tweets/replies/DMs, and [`../06-high-volume-content-bank.md`](../06-high-volume-content-bank.md) for the `3×/day` sprint matrix + multi-platform copy.
 
 ## 2. Promo v3 Motion Films & Thumbnails (`launch-kit/video/`)
 
