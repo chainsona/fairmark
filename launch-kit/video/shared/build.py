@@ -91,7 +91,6 @@ def base_css(P):
         #root {{ position: absolute; inset: 0; overflow: hidden; font-family: "PlusJakartaSans", sans-serif; color: #ffffff; }}
         .{P}-abs {{ position: absolute; }}
         .{P}-h {{ font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 0.94; white-space: nowrap; }}
-        .{P}-k {{ font-family: "JetBrainsMono", monospace; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }}
         .{P}-m {{ font-family: "JetBrainsMono", monospace; font-weight: 500; white-space: nowrap; }}
         .{P}-acid {{ color: #d4ff00; }}
         .{P}-red {{ color: #ff453a; }}
@@ -232,7 +231,7 @@ L = {
             "loss": (120, 1166, 52),
         },
         "traps": {
-            "mast": 700, "h": (120, 312, 112, ["Raw averages", "[red]lie."]), "line": (126, 552, 28),
+            "mast": 700, "h": (120, 312, 112, ["Raw averages", "[red]lie."]), "line": (126, 548, 36),
             "pose": (0.82, 600, 1583, 540, 1090),
         },
         "consensus": {
@@ -415,10 +414,9 @@ def s_ledger(F, P, lay):
     return css, body, script
 
 
-def card_html(P, cid, kicker, big, small, sub, kcls, subcls):
+def card_html(P, cid, big, small, sub, subcls):
     return f"""
         <div id="{cid}" class="{P}-abs {P}-card">
-          <div class="{P}-k {kcls} {cid}-k">{kicker}</div>
           <div class="{P}-h {cid}-big">{big}<span class="{cid}-small">{small}</span></div>
           <div class="{P}-m {subcls} {cid}-sub">{sub}</div>
         </div>"""
@@ -427,8 +425,7 @@ def card_html(P, cid, kicker, big, small, sub, kcls, subcls):
 def card_css(cid, x, y, w, scale=1.0):
     return f"""
         #{cid} {{ left: {x}px; top: {y}px; width: {w}px; }}
-        .{cid}-k {{ font-size: 28px; }}
-        .{cid}-big {{ font-size: {round(96 * scale)}px; margin: 14px 0 10px; letter-spacing: -0.04em; }}
+        .{cid}-big {{ font-size: {round(96 * scale)}px; margin: 0 0 10px; letter-spacing: -0.04em; }}
         .{cid}-small {{ font-size: 0.42em; letter-spacing: -0.02em; margin-left: 0.25em; color: #ffffff; }}
         .{cid}-sub {{ font-size: 28px; line-height: 1.3; white-space: normal; }}"""
 
@@ -444,12 +441,12 @@ def s_traps(F, P, lay):
     if "card" in lay:
         cx, cy, cw = lay["card"]
         css += card_css(f"{P}3-card", cx, cy, cw, 1.0 if F["W"] > 1080 else 0.85)
-        extra = card_html(P, f"{P}3-card", "Fake-OI shield", "69", "venues", "6 wash-vol traps blocked", f"{P}-red", f"{P}-red")
+        extra = card_html(P, f"{P}3-card", "69", "venues", "6 wash-vol traps blocked", f"{P}-red")
     if "line" in lay:
         lx, ly, ls = lay["line"]
         css += f"""
-        #{P}3-line {{ left: {lx}px; top: {ly}px; font-size: {ls}px; }}"""
-        extra = f'\n        <div id="{P}3-line" class="{P}-abs {P}-k {P}-red">Fake-OI shield · 6 traps blocked</div>'
+        #{P}3-line {{ left: {lx}px; top: {ly}px; font-size: {ls}px; font-weight: 600; white-space: nowrap; }}"""
+        extra = f'\n        <div id="{P}3-line" class="{P}-abs {P}-red">6 wash-vol traps blocked</div>'
     mast = ""
     if "mast" in lay:
         css += f"""
@@ -508,7 +505,7 @@ def s_consensus(F, P, lay):
     inner += "".join(f'\n              <div id="{P}4-mask-{n}" class="{P}4-mask" style="left: {x}px; top: {y}px; width: {w}px; height: {h}px"></div>' for n, x, y, w, h in masks)
     inner += f'\n              <div id="{P}4-ring"></div>'
     body = f"""{device(P, f"{P}4-dev", inner, "consensus-mark")}{mast}
-        <div id="{P}4-h" class="{P}-abs {P}-h">{lines(P, hl, f"{P}4-hw")}</div>{card_html(P, f"{P}4-card", "Live spread saved", '<span class="' + P + '-acid">$27.50</span>', "", "per $100 vs worst mint", f"{P}-acid", f"{P}-gray")}"""
+        <div id="{P}4-h" class="{P}-abs {P}-h">{lines(P, hl, f"{P}4-hw")}</div>{card_html(P, f"{P}4-card", '<span class="' + P + '-acid">$27.50</span>', "", "saved per $100 vs worst mint", f"{P}-gray")}"""
     script = f"""
         const pA = {pose_js(lay["A"])}, pB = {pose_js(lay["B"])}, pC = {pose_js(lay["C"])};
         gsap.set("#{P}4-dev", {{ transformOrigin: "0 0", ...pA, scale: pA.scale * 1.14, x: pA.x - {int(F["W"] * 0.05)}, y: pA.y - {int(F["H"] * 0.08)} }});
@@ -564,7 +561,7 @@ def s_guardrail(F, P, lay):
         #{P}5-hB {{ left: {bx}px; top: {by}px; font-size: {bs}px; }}
         #{P}5-flood {{ position: absolute; left: 0; top: 0; width: 100px; height: 100px; background: #ffffff; }}
         #{P}5-pay {{ position: absolute; inset: 0; background: #ffffff; color: #000000; }}
-        #{P}5-pay-k {{ left: {pay["k"][0]}px; top: {pay["k"][1]}px; font-size: {pay["k"][2]}px; }}
+        #{P}5-pay-k {{ left: {pay["k"][0]}px; top: {pay["k"][1]}px; font-size: {pay["k"][2]}px; font-weight: 600; letter-spacing: -0.01em; white-space: nowrap; }}
         #{P}5-pay-num {{ left: {pay["num"][0]}px; top: {pay["num"][1]}px; font-size: {pay["num"][2]}px; letter-spacing: -0.05em; }}
         #{P}5-pay-sub {{ left: {pay["sub"][0]}px; top: {pay["sub"][1]}px; font-size: {pay["sub"][2]}px; letter-spacing: -0.03em; }}
         #{P}5-shutter {{ position: absolute; inset: 0; background: #000000; }}"""
@@ -601,7 +598,7 @@ def s_guardrail(F, P, lay):
         <div id="{P}5-hB" class="{P}-abs {P}-h">{lines(P, bl, f"{P}5-bw")}</div>
         <div id="{P}5-flood" data-layout-ignore></div>
         <div id="{P}5-pay" data-beat="savings-13-75">
-          <div id="{P}5-pay-k" class="{P}-abs {P}-k">Est. savings vs worst mint</div>
+          <div id="{P}5-pay-k" class="{P}-abs">Est. savings vs worst mint</div>
           <div id="{P}5-pay-num" class="{P}-abs {P}-h">+$13.75</div>
           <div id="{P}5-pay-sub" class="{P}-abs {P}-h">{wspan(P, "on a $50 swap", f"{P}5-pw")}</div>
         </div>

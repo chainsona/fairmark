@@ -15,6 +15,7 @@ Render: `../fairmark-promo-v3-square-1x1.mp4`. Source: `../shared/build.py`.
 
 ## Owner feedback
 - 2026-12-07: no pill / chip labels. Removed the "Solana Seeker" chip from the hook, the "Global consensus mark" and "Overpay guardrail" kickers, and the Seeker and end-card chips; CoinGecko attribution is now a plain gecko + text line. Domain is fairmark.trade.
+- Then: grid background dropped (plain black + glow); caps labels dropped from the cards; payoff label "Est. savings vs worst mint" kept as plain sentence case because it marks +$13.75 as an estimate.
 
 ## Not heard
 - The music (ElevenLabs take 2) and the four tap clicks were measured, not listened to.
