@@ -29,8 +29,8 @@ Status as of **Mon Dec 7, 2026**: infrastructure, public repository, production-
 
 ### Action 2 — Optional Profile & GitHub Social Preview Polish (~3 min)
 - **GitHub Social Preview (`Settings -> General -> Social preview`):** upload `design/brand/og-github-1280x640.png`
-- **X Header Banner (`@chainsona` or `@fairmark_app`):** upload `launch-kit/social-assets/x-header-1500x500.png` (exact `1500×500`, left-bottom avatar safe)
-- **X Avatar (if dedicated handle):** upload `publishing/assets/icon-512.png`
+- **X Header Banner (`@chainsona` sprint · `@fairmark_trade` product hub):** upload `launch-kit/social-assets/x-header-1500x500.png` (exact `1500×500`, left-bottom avatar safe)
+- **X Avatar (`@fairmark_trade`):** upload `publishing/assets/icon-512.png`
 
 ### Action 3 — Execute the 9-Day Social Schedule (`Mon Dec 7 – Tue Dec 15`)
 1. Open [`launch-kit/01-hackathon-calendar-dec6-15.md`](./01-hackathon-calendar-dec6-15.md) and post **Day 1 (TODAY, `15:00 UTC` / `16:00 CET`)** with `launch-kit/video/fairmark-promo-v3-1080p.mp4`.

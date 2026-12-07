@@ -16,7 +16,7 @@ All assets follow the **Carbon Monolith** system (`#000000` OLED Void, `#141417`
 | [`08-frontier-traders-spread-card.png`](./08-frontier-traders-spread-card.png) | `1600×900` | `16:9` | **Timely Dec 7–10 Wave** — `$25K` xStocks Frontier Traders spread shield (`@joinfrontier` / `@BitgetWallet`) |
 | [`09-live-consensus-vs-friday-close-card.png`](./09-live-consensus-vs-friday-close-card.png) | `1600×900` | `16:9` | **Wed Dec 9 Slot A & `@murtuza_merc` Reply** — Live 69-venue 24/7 consensus vs frozen Friday close |
 | [`10-zero-keys-architecture-card.png`](./10-zero-keys-architecture-card.png) | `1600×900` | `16:9` | **Thu Dec 10 Slot A & Dev/Judge Magnet** — Zero API keys in APK security architecture |
-| [`x-header-1500x500.png`](./x-header-1500x500.png) | `1500×500` | `3:1` | **X Profile Header** (`@chainsona` / `@fairmark_app` — left-bottom avatar safe zone) |
+| [`x-header-1500x500.png`](./x-header-1500x500.png) | `1500×500` | `3:1` | **X Profile Header** (`@chainsona` sprint · `@fairmark_trade` product hub — left-bottom avatar safe zone) |
 
 See [`../05-actor-leverage-playbook.md`](../05-actor-leverage-playbook.md) for verified actor targets + exact Quote-Tweets/replies/DMs, and [`../06-high-volume-content-bank.md`](../06-high-volume-content-bank.md) for the `3×/day` sprint matrix + multi-platform copy.
 
