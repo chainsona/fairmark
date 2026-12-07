@@ -221,7 +221,7 @@ Drop a reply if you have a Seeker and want the APK first thing tomorrow.
 
 **Tweet 1/5 (Hero Video + Timestamps — proven high-bookmark format):**
 ```text
-Introducing FairMark — Skyscanner for tokenized stocks on @solanamobile Seeker.
+Introducing FairMark — pre-trade execution terminal for tokenized stocks on @solanamobile Seeker.
 
 See the real price across 70+ venues, avoid +2,700 bps thin-mint traps, and execute verified Solana SPL swaps in 1 tap via Seed Vault.
 
