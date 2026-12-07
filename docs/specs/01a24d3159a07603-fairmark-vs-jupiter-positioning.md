@@ -85,7 +85,8 @@ Audited against [publishing/config.yaml](../../publishing/config.yaml), `aapt2 d
   - Production RSA-2048 release-signed `42.7 MB` `arm64-v8a` APK (`com.fairmark.seeker`, `versionCode=1`, `versionName=1.0.0`, `minSdk=24`, `targetSdk=36`, `O=Soona`, fresh-installed on physical Seeker `SM02E4060322950`).
   - Exact opaque `512×512` icon ([icon-512.png](../../publishing/assets/icon-512.png)), `1200×600` store banner ([banner-1200x600.png](../../publishing/assets/banner-1200x600.png)), `1200×1200` Editor's Choice graphic ([feature-1200x1200.png](../../publishing/assets/feature-1200x1200.png)), and 5 clean `1200×2670` store screenshots ([publishing/README.md](../../publishing/README.md)).
   - Live `HTTP/2 200` with Cloudflare TLS on `https://fairmark.chainsona.dev/`, `/health`, `/privacy`, and `/terms` (All Rights Reserved license, zero API keys in APK, 0% store cut).
-- **Pending:** Solana Mobile dApp Store review queue approval + recording `<= 3 min` demo video + flipping `chainsona/fairmark` `PUBLIC` for Superteam Earn submission.
+- **Public Repo & Release Verified:** `https://github.com/chainsona/fairmark` (`PUBLIC`, All Rights Reserved) + Release `v1.0.0` (`fairmark-v1.0.0-seeker.apk`) live and publicly downloadable.
+- **Pending:** Solana Mobile dApp Store review queue approval + recording `<= 3 min` demo video for Superteam Earn submission.
 
 ## References
 
