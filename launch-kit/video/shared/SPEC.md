@@ -6,7 +6,7 @@ GOAL:    A Solana trader feels the cost of buying the wrong NVDA mint (+$27.50 p
 OUTPUT:  HyperFrames, 30 fps, three cuts of one story: 1920 x 1080 (landscape), 1080 x 1920 (vertical, TikTok / Reels / Shorts), 1080 x 1080 (square, X feed).
 TIME:    28.0 s = 840 frames. Music is the clock: ElevenLabs take 2 (`music/plan.json`), drives from frame 0, kicks on every 0.5 s, short break 15.0-15.6 s, final impact 24.0 s, tail to 28.0 s.
 SOUND:   Music bed at 0.8. Only four effects: one soft click (0.45) on each on-screen tap, 15.5 / 17.0 / 18.5 / 21.75 s. No whooshes, risers, thuds or drops (v2 feedback: "sound effect annoying").
-LOOK:    Carbon Monolith, the identity in `design/brand/logo/manifest.json`: OLED black, faint 64 px grid, Acid Volt #D4FF00 light behind the phone, crimson #FF453A for the trap.
+LOOK:    Carbon Monolith, the identity in `design/brand/logo/manifest.json`: OLED black (no grid), Acid Volt #D4FF00 light behind the phone, crimson #FF453A for the trap.
          Mark: the F. (`M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z` + Acid dot at 178,196 r26), wordmark FAIRMARK in Space Grotesk 700 tracked 0.12-0.14em. Tagline "See the real price." Domain fairmark.trade.
          CoinGecko attribution as the app shows it: gecko lockup + "Data by Coingecko API".
          Type: Space Grotesk 700 for display, Plus Jakarta Sans for UI, JetBrains Mono for numbers and in-card labels. Nothing meant to be read under 28 px.

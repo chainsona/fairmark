@@ -771,11 +771,9 @@ def index_html(fmt, F):
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}
       html, body {{ margin: 0; width: {W}px; height: {H}px; overflow: hidden; background: #000000; color: #ffffff; font-family: "PlusJakartaSans", sans-serif; -webkit-font-smoothing: antialiased; }}
       #root {{ position: relative; width: 100%; height: 100%; overflow: hidden; background: #000000; }}
-      /* Carbon Monolith ground: OLED black, faint 64 px grid, Acid Volt light behind the phone */
+      /* Carbon Monolith ground: OLED black, Acid Volt light behind the phone */
       #ground {{ position: absolute; inset: 0; background:
         radial-gradient(60% 55% at {glow}, rgba(212, 255, 0, 0.07), rgba(212, 255, 0, 0) 70%),
-        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px) 0 0 / 64px 64px,
-        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px) 0 0 / 64px 64px,
         #000000; }}
       .scene-slot {{ position: absolute; inset: 0; }}
     </style>
