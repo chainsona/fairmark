@@ -6,7 +6,7 @@ Live verified links (ready to paste):
 - **Public Repo:** `https://github.com/chainsona/fairmark`
 - **Installable Seeker APK (`v1.0.0`, `42.7 MB`):** `https://github.com/chainsona/fairmark/releases/tag/v1.0.0`
 - **Solana dApp Store Release NFT:** `https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7`
-- **Live Hosted Proxy & Spread Terminal:** `https://fairmark.chainsona.dev`
+- **Live Hosted Proxy & Spread Terminal:** `https://fairmark.trade`
 
 ## Posting & Attention Rules
 - **Windows:** Weekdays **14:30–16:00 UTC** (`15:30–17:00 CET`, US pre-market / EU afternoon) · Weekend **17:00 UTC** (`18:00 CET`, peak Weekend Gap).
@@ -59,7 +59,7 @@ Public repo + production-signed Seeker APK v1.0.0 are live today (and submitted 
 
 • Repo: https://github.com/chainsona/fairmark
 • APK: https://github.com/chainsona/fairmark/releases/tag/v1.0.0
-• Live proxy: https://fairmark.chainsona.dev
+• Live proxy: https://fairmark.trade
 ```
 
 **Telegram / Discord Cross-Post (`https://t.me/+uEoXo_kXpe84NjM9`):**
@@ -69,7 +69,7 @@ Shipped FairMark v1.0.0 for the Long Tail Seeker Mobile Apps track!
 Pre-trade execution terminal comparing competing Solana tokenized-stock SPL mints against a fake-OI-filtered 69+ venue CoinGecko consensus mark, with 1-tap Seed Vault Jupiter swaps, .skr/SGT/staked SKR identity, Home Widget, Share Sheet, and Mainnet dApp Store submission (Release NFT 3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7).
 
 APK + source: https://github.com/chainsona/fairmark
-Live proxy: https://fairmark.chainsona.dev
+Live proxy: https://fairmark.trade
 Data by CoinGecko API
 ```
 
@@ -177,7 +177,7 @@ Testing against live @coingecko_api Analyst Pro markets beats mock JSON every ti
 
 ## Day 6 — Sat Dec 12 (Weekend Spread Report #1 — Franchise Launch)
 - **Channel:** X Live Data Drop (`17:00 UTC` / `18:00 CET` — Wall St Closed!)
-- **Prep (30 sec):** Run `node scripts/generate-spread-post.mjs` to pull fresh live Saturday spreads from `https://fairmark.chainsona.dev`.
+- **Prep (30 sec):** Run `node scripts/generate-spread-post.mjs` to pull fresh live Saturday spreads from `https://fairmark.trade`.
 - **Attach:** `launch-kit/social-assets/01-showcase-bento.png`
 
 **Template (replace bracketed fields with `generate-spread-post.mjs` output):**
@@ -224,7 +224,7 @@ FairMark is 100% native Android for @solanamobile Seeker:
 ```text
 FairMark v1.0.0 is public and ready to sideload on your @solanamobile Seeker ahead of tomorrow's Long Tail deadline.
 
-Zero setup needed — defaults to our live Analyst Pro proxy (fairmark.chainsona.dev), or flip to Devnet in Seeker -> Network & Advanced for free Memo proof tests.
+Zero setup needed — defaults to our live Analyst Pro proxy (fairmark.trade), or flip to Devnet in Seeker -> Network & Advanced for free Memo proof tests.
 
 Try it and tell us which tokenized stock mint surprised you most:
 https://github.com/chainsona/fairmark/releases/tag/v1.0.0
@@ -295,7 +295,7 @@ Try FairMark on Solana Seeker today:
 
 • Installable APK (v1.0.0): https://github.com/chainsona/fairmark/releases/tag/v1.0.0
 • Source Code: https://github.com/chainsona/fairmark
-• Live Proxy: https://fairmark.chainsona.dev
+• Live Proxy: https://fairmark.trade
 • dApp Store Release NFT: https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7
 • Superteam Submission: [HUMAN: SUPERTEAM_SUBMISSION_URL]
 

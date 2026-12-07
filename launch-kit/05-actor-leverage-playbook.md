@@ -131,7 +131,7 @@ Data by @coingecko_api · Rankings computed by FairMark.
 ```text
 Heads up for anyone grinding the $25K xStocks volume board: volume doesn't care about PnL, so bleeding +50 to +270 bps per swap quietly eats your leaderboard payout.
 
-Right now $NVDA (-26.8 bps), $TSLA (-22.9 bps), and $XAU (-113.9 bps) are trading tightest vs 60-100 global CoinGecko venues while $AAPL sits at +52 bps. Free live spread check on Seeker / fairmark.chainsona.dev.
+Right now $NVDA (-26.8 bps), $TSLA (-22.9 bps), and $XAU (-113.9 bps) are trading tightest vs 60-100 global CoinGecko venues while $AAPL sits at +52 bps. Free live spread check on Seeker / fairmark.trade.
 ```
 
 ### Target J — Friendly Collab Reply to `@MondayGeneralER` (Launched Dec 6 — Weekend Stock Gap!)
@@ -153,7 +153,7 @@ Love seeing more weekend-gap tooling on Solana. We're tracking the exact same Fr
 3. **`@marinonchain` (Top Seeker Creator, `30K` views/post):**
    > `"Hey Marino — love your Seeker/SKR breakdowns. Built a native Seeker app (FairMark) that reads live .skr, Token-2022 SGT, and Anchor PDA staked SKR balances alongside tokenized stock spreads. Public APK + dApp Store v1.0.0 submitted — happy to share early access if you want to test on your Seeker!"`
 4. **`@steinRWA` (Top RWA Fragmentation Analyst):**
-   > `"Hey Stein — loved your liquidity fragmentation breakdown on tokenized stocks. We built an open live CoinGecko Analyst Pro endpoint (https://fairmark.chainsona.dev/api/rwa/nvidia) that returns all competing Solana mints, OI-weighted 69-venue consensus, and excluded wash-volume traps in JSON. Free to pull data for your next piece!"`
+   > `"Hey Stein — loved your liquidity fragmentation breakdown on tokenized stocks. We built an open live CoinGecko Analyst Pro endpoint (https://fairmark.trade/api/rwa/nvidia) that returns all competing Solana mints, OI-weighted 69-venue consensus, and excluded wash-volume traps in JSON. Free to pull data for your next piece!"`
 5. **`@murtuza_merc` (Journalist covering Solana off-hours stock pricing):**
    > `"Hey Murtuza — saw your piece on pricing Solana stock tokens when Wall St is closed. We just measured +2,755 bps Sunday divergence across 4 NVDA SPL mints and $34.8M wash volume on $2,821 OI venues. Happy to share live weekend snapshots for any follow-up article."`
 6. **`@solana_stream` (Covering Long Tail Builders):**

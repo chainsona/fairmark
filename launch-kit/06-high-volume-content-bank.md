@@ -77,7 +77,7 @@ Data by @coingecko_api · Computed by FairMark.
 Most hackathon mobile apps hardcode API keys straight into the APK.
 
 Here is how FairMark calls 10+ @coingecko_api Analyst Pro endpoints on Solana Seeker with ZERO secrets on-device:
-• Native Android APK -> Cloudflare TLS -> Hono TS SWR proxy (fairmark.chainsona.dev)
+• Native Android APK -> Cloudflare TLS -> Hono TS SWR proxy (fairmark.trade)
 • TTL caching + zero idle polling (465K/500K credits intact)
 • Server-side fake-OI filtering, 1g/1oz scale guard & .skr/SGT/SKR PDA resolution
 
@@ -91,7 +91,7 @@ Wall Street shuts in a few hours. That's when ~60% of Solana tokenized-stock vol
 
 Before you swap $NVDA, $TSLA, $CRCL, or $XAU this weekend, check the 69-venue global consensus mark and GT safety score in 3 seconds on Seeker.
 
-Live terminal: https://fairmark.chainsona.dev · Data by @coingecko_api
+Live terminal: https://fairmark.trade · Data by @coingecko_api
 ```
 
 ### Hook #6 — Saturday Morning Dispersion Check
@@ -183,7 +183,7 @@ Pulling 69+ live derivative venues and Solana on-chain pools via CoinGecko API:
 - On $CRCL over the weekend, CRCLX (-8.2 bps) vs CRCLON (+3,618 bps) was a $36.26 difference per $100.
 - We also caught 6 perp venues reporting $34M+ in 24h volume on <$3K open interest (which poisons naive averages) and a 1-gram gold token ($VNXAU) looking like a "-96% discount" vs 1-oz gold ($XAU).
 
-I turned the whole engine into a native Solana Seeker app (FairMark) that ranks every SPL mint before you route via Jupiter + Seed Vault. Source + standalone APK are public if anyone wants to inspect the math or test on Seeker: https://github.com/chainsona/fairmark (live spread API: https://fairmark.chainsona.dev).
+I turned the whole engine into a native Solana Seeker app (FairMark) that ranks every SPL mint before you route via Jupiter + Seed Vault. Source + standalone APK are public if anyone wants to inspect the math or test on Seeker: https://github.com/chainsona/fairmark (live spread API: https://fairmark.trade).
 
 Data by CoinGecko API; consensus marks & rankings computed by FairMark.
 ```

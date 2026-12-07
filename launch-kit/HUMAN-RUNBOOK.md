@@ -8,7 +8,7 @@ Status as of **Mon Dec 7, 2026**: infrastructure, public repository, production-
 
 - [x] **Public GitHub Repository:** `https://github.com/chainsona/fairmark` (`All Rights Reserved`, GPG-signed history, zero secrets)
 - [x] **GitHub Release `v1.0.0` APK (`42.7 MB`, `arm64-v8a`, `O=Soona` signed):** `https://github.com/chainsona/fairmark/releases/tag/v1.0.0`
-- [x] **Live Hosted Proxy & Pages:** `https://fairmark.chainsona.dev` (`/health`, `/privacy`, `/terms`, CoinGecko Analyst Pro active)
+- [x] **Live Hosted Proxy & Pages:** `https://fairmark.trade` (`/health`, `/privacy`, `/terms`, CoinGecko Analyst Pro active)
 - [x] **Solana dApp Store `v1.0.0` Submitted:** Mainnet Release NFT [`3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7`](https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7)
 - [x] **Promo v3 Motion Films Ready:** `launch-kit/video/fairmark-promo-v3-1080p.mp4` (`16:9`), `fairmark-promo-v3-vertical-9x16.mp4` (`9:16`), `fairmark-promo-v3-square-1x1.mp4` (`1:1`) + `launch-kit/video/thumbnails-v3/`
 - [x] **Bespoke Social Visual Pack Ready:** `launch-kit/social-assets/` (`01`–`06` 16:9 cards + `x-header-1500x500.png`)
@@ -34,7 +34,7 @@ Status as of **Mon Dec 7, 2026**: infrastructure, public repository, production-
 
 ### Action 3 — Execute the 9-Day Social Schedule (`Mon Dec 7 – Tue Dec 15`)
 1. Open [`launch-kit/01-hackathon-calendar-dec6-15.md`](./01-hackathon-calendar-dec6-15.md) and post **Day 1 (TODAY, `15:00 UTC` / `16:00 CET`)** with `launch-kit/video/fairmark-promo-v3-1080p.mp4`.
-2. Before **Day 6 (Sat Dec 12)** or any live-data post, pull fresh numbers from `fairmark.chainsona.dev`:
+2. Before **Day 6 (Sat Dec 12)** or any live-data post, pull fresh numbers from `fairmark.trade`:
    ```bash
    node scripts/generate-spread-post.mjs
    ```
