@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "SpaceGrotesk"; src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Regular.ttf") format("truetype"); font-weight: 400; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype"); font-weight: 600; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; }
+        #root { position: absolute; inset: 0; overflow: hidden; font-family: "PlusJakartaSans", sans-serif; color: #ffffff; }
+        .s-abs { position: absolute; }
+        .s-h { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 0.94; white-space: nowrap; }
+        .s-k { font-family: "JetBrainsMono", monospace; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }
+        .s-m { font-family: "JetBrainsMono", monospace; font-weight: 500; white-space: nowrap; }
+        .s-acid { color: #d4ff00; }
+        .s-red { color: #ff453a; }
+        .s-gray { color: #8e929b; }
+        .s-w { display: inline-block; }
+        .s-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
+        .s-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .s-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
+        .s-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
+
+        /* Solana Seeker: real frame from the press render, store screenshot under the glass */
+        .s-dev { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .s-glow { position: absolute; left: -420px; top: 200px; width: 1948px; height: 1900px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.16), rgba(212, 255, 0, 0)); }
+        .s-screen { position: absolute; left: 72px; top: 64px; width: 964px; height: 2145px; border-radius: 104px; overflow: hidden; background: #000000; }
+        .s-scr { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; transform: scale(0.803333); transform-origin: 0 0; }
+        .s-shot { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; display: block; }
+        .s-frame { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .s-cam { position: absolute; left: 543px; top: 99px; width: 26px; height: 26px; border-radius: 50%; background: #000000; box-shadow: inset 0 0 0 4px #12181b; }
+        .s-tap { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; background: rgba(255, 255, 255, 0.3); border: 4px solid rgba(255, 255, 255, 0.9); }
+        .s-rip { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.7); }
+
+        #s7-lock { left: 0; top: 236px; width: 1920px; display: flex; justify-content: center; align-items: center; gap: 40px; }
+        #s7-mark { width: 200px; height: 200px; flex: none; overflow: visible; }
+        #s7-word { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; font-size: 150px; letter-spacing: 0.12em; line-height: 1; }
+        #s7-tag { left: 0; top: 500px; width: 1920px; text-align: center; font-size: 140px; }
+        #s7-pillrow { left: 0; top: 704px; width: 1920px; display: flex; justify-content: center; }
+        #s7-pill { background: #ffffff; color: #000000; border-radius: 999px; padding: 0.42em 1.15em; font-weight: 600; font-size: 60px; white-space: nowrap; }
+        #s7-row { left: 0; top: 884px; width: 1920px; display: flex; justify-content: center; gap: 20px; font-size: 34px; }
+        #s7-row .s-gk { width: 1.3em; height: 1.3em; }
+      </style>
+
+      <div id="root" data-composition-id="s7-endcard" data-width="1920" data-height="1080">
+        <div id="s7-lock" class="s-abs" data-beat="mark-lock"><svg id="s7-mark" viewBox="0 0 256 256" aria-hidden="true"><path id="s7-f" fill="#FFFFFF" d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z"/><circle id="s7-dot" cx="178" cy="196" r="26" fill="#D4FF00"/></svg>
+          <div id="s7-wclip"><div id="s7-word" data-var-text="brandName">FAIRMARK</div></div>
+        </div>
+        <div id="s7-tag" class="s-abs s-h"><div><span class="s-w s7-tw">See</span> <span class="s-w s7-tw">the</span> <span class="s-w s-acid s7-tw">real</span> <span class="s-w s-acid s7-tw">price.</span></div></div>
+        <div id="s7-pillrow" class="s-abs"><div id="s7-pill" data-var-text="ctaUrl">fairmark.chainsona.dev</div></div>
+        <div id="s7-row" class="s-abs">
+          <div class="s7-c s-k s-chip"><svg class="s-gk" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#FFE866"/><path d="M16 54c1-13 5-25 13-32 7-6 18-5 22 1 3 5 1 11-5 14-5 2-10 2-13 5-2 3-3 8-4 13z" fill="#4BCC00"/><path d="M29 22c-6 4-10 13-11 26l4 2c2-11 6-18 11-22 3-2 7-3 10-3-4-4-10-5-14-3z" fill="#35AF00"/><circle cx="37" cy="27" r="4.2" fill="#FFFFFF"/><circle cx="38.2" cy="26.6" r="2.1" fill="#0D1217"/></svg>Data by Coingecko API</div>
+          <div class="s7-c s-k s-chip"><span class="s-dot"></span>Solana Seeker</div>
+        </div>
+      </div>
+
+      <script>
+        const SS = 964 / 1200;
+        // Device pose: put screenshot point (sx, sy) at frame point (fx, fy) at device scale k
+        const pose = (k, sx, sy, fx, fy) => ({ scale: k, x: fx - k * (72 + sx * SS), y: fy - k * (64 + sy * SS) });
+        const words = (sel) => gsap.utils.toArray(sel);
+        const tl = gsap.timeline({ paused: true });
+
+        gsap.set("#s7-f", { y: -70, opacity: 0 });
+        gsap.set("#s7-dot", { scale: 0, svgOrigin: "178 196" });
+        gsap.set("#s7-wclip", { clipPath: "inset(0% 100% 0% 0%)" });
+        gsap.set(".s7-tw", { opacity: 0, y: 30 });
+        gsap.set("#s7-pill", { opacity: 0, scale: 0.9, transformOrigin: "50% 50%" });
+        gsap.set(".s7-c", { opacity: 0, y: 12 });
+        // The F lands and the Acid Volt dot snaps on the final hit (24.0 s)
+        tl.to("#s7-f", { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 0);
+        tl.to("#s7-dot", { scale: 1, duration: 0.22, ease: "back.out(2.4)" }, 0.06);
+        tl.to("#s7-wclip", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.38, ease: "power3.out" }, 0.18);
+        tl.to(".s7-tw", { opacity: 1, y: 0, duration: 0.2, ease: "power3.out", stagger: 0.08 }, 0.5);
+        tl.to("#s7-pill", { opacity: 1, scale: 1, duration: 0.22, ease: "expo.out" }, 0.85);
+        tl.to(".s7-c", { opacity: 1, y: 0, duration: 0.2, ease: "power3.out", stagger: 0.12 }, 1.1);
+        window.__timelines["s7-endcard"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

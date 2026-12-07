@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "SpaceGrotesk"; src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Regular.ttf") format("truetype"); font-weight: 400; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype"); font-weight: 600; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; }
+        #root { position: absolute; inset: 0; overflow: hidden; font-family: "PlusJakartaSans", sans-serif; color: #ffffff; }
+        .q-abs { position: absolute; }
+        .q-h { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 0.94; white-space: nowrap; }
+        .q-k { font-family: "JetBrainsMono", monospace; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }
+        .q-m { font-family: "JetBrainsMono", monospace; font-weight: 500; white-space: nowrap; }
+        .q-acid { color: #d4ff00; }
+        .q-red { color: #ff453a; }
+        .q-gray { color: #8e929b; }
+        .q-w { display: inline-block; }
+        .q-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
+        .q-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .q-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
+        .q-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
+
+        /* Solana Seeker: real frame from the press render, store screenshot under the glass */
+        .q-dev { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .q-glow { position: absolute; left: -420px; top: 200px; width: 1948px; height: 1900px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.16), rgba(212, 255, 0, 0)); }
+        .q-screen { position: absolute; left: 72px; top: 64px; width: 964px; height: 2145px; border-radius: 104px; overflow: hidden; background: #000000; }
+        .q-scr { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; transform: scale(0.803333); transform-origin: 0 0; }
+        .q-shot { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; display: block; }
+        .q-frame { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .q-cam { position: absolute; left: 543px; top: 99px; width: 26px; height: 26px; border-radius: 50%; background: #000000; box-shadow: inset 0 0 0 4px #12181b; }
+        .q-tap { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; background: rgba(255, 255, 255, 0.3); border: 4px solid rgba(255, 255, 255, 0.9); }
+        .q-rip { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.7); }
+
+        #q4-k { left: 60px; top: 76px; font-size: 28px; }
+        #q4-h { left: 56px; top: 134px; font-size: 88px; }
+        .q4-mask { position: absolute; background: #141417; }
+        #q4-ring { position: absolute; left: 46px; top: 1631px; width: 1108px; height: 556px; border: 9px solid #d4ff00; border-radius: 62px; }
+        #q4-card { left: 60px; top: 428px; width: 420px; }
+        .q4-card-k { font-size: 28px; }
+        .q4-card-big { font-size: 82px; margin: 14px 0 10px; letter-spacing: -0.04em; }
+        .q4-card-small { font-size: 0.42em; letter-spacing: -0.02em; margin-left: 0.25em; color: #ffffff; }
+        .q4-card-sub { font-size: 28px; line-height: 1.3; white-space: normal; }
+      </style>
+
+      <div id="root" data-composition-id="q4-consensus" data-width="1080" data-height="1080">
+        <div id="q4-dev" class="q-dev" data-layout-allow-overflow data-layout-allow-overlap data-beat="consensus-mark">
+          <div class="q-glow" data-layout-ignore></div>
+          <div class="q-screen">
+            <div class="q-scr">
+              <img class="q-shot" src="assets/images/shot-consensus.png" alt="FairMark NVDA global consensus mark on Solana Seeker" />
+              <div id="q4-mask-chart" class="q4-mask" style="left: 676px; top: 546px; width: 436px; height: 146px"></div>
+              <div id="q4-mask-ruler" class="q4-mask" style="left: 95px; top: 1062px; width: 1012px; height: 72px"></div>
+              <div id="q4-mask-leg1" class="q4-mask" style="left: 95px; top: 1148px; width: 700px; height: 62px"></div>
+              <div id="q4-mask-leg2" class="q4-mask" style="left: 95px; top: 1222px; width: 560px; height: 64px"></div>
+              <div id="q4-mask-pool" class="q4-mask" style="left: 95px; top: 2120px; width: 1012px; height: 24px"></div>
+              <div id="q4-ring"></div>
+            </div>
+          </div>
+          <img class="q-frame" src="assets/images/seeker-frame.png" alt="" />
+          <div class="q-cam"></div>
+        </div>
+        <div id="q4-k" class="q-abs q-k  q-acid"><span class="q-dot"></span>Global consensus mark</div>
+        <div id="q4-h" class="q-abs q-h"><div><span class="q-w q4-hw">See</span> <span class="q-w q4-hw">the</span></div><div><span class="q-w q-acid q4-hw">real</span></div><div><span class="q-w q-acid q4-hw">price.</span></div></div>
+        <div id="q4-card" class="q-abs q-card">
+          <div class="q-k q-acid q4-card-k">Live spread saved</div>
+          <div class="q-h q4-card-big"><span class="q-acid">$27.50</span><span class="q4-card-small"></span></div>
+          <div class="q-m q-gray q4-card-sub">per $100 vs worst mint</div>
+        </div>
+      </div>
+
+      <script>
+        const SS = 964 / 1200;
+        // Device pose: put screenshot point (sx, sy) at frame point (fx, fy) at device scale k
+        const pose = (k, sx, sy, fx, fy) => ({ scale: k, x: fx - k * (72 + sx * SS), y: fy - k * (64 + sy * SS) });
+        const words = (sel) => gsap.utils.toArray(sel);
+        const tl = gsap.timeline({ paused: true });
+
+        const pA = pose(0.5, 600, 820, 790, 470), pB = pose(0.5, 600, 1180, 790, 500), pC = pose(0.5, 600, 1910, 790, 560);
+        gsap.set("#q4-dev", { transformOrigin: "0 0", ...pA, scale: pA.scale * 1.14, x: pA.x - 54, y: pA.y - 86 });
+        gsap.set(".q4-mask", { transformOrigin: "100% 50%", scaleX: 1 });
+        gsap.set("#q4-ring", { clipPath: "inset(0% 100% 0% 0%)" });
+        gsap.set("#q4-k", { opacity: 0, y: 16 });
+        gsap.set(".q4-hw", { opacity: 0, y: 30 });
+        gsap.set("#q4-card", { opacity: 0, y: 24 });
+        // Arrive slightly large on the hero card, settle
+        tl.to("#q4-dev", { ...pA, duration: 0.45, ease: "expo.out" }, 0);
+        tl.to("#q4-k", { opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }, 0.1);
+        tl.to(".q4-hw", { opacity: 1, y: 0, duration: 0.18, ease: "power3.out", stagger: 0.1 }, 0.2);
+        tl.to("#q4-mask-chart", { scaleX: 0, duration: 0.7, ease: "power2.inOut" }, 0.2);
+        // Price spectrum: mark, best mint, then the outlier at the far end
+        tl.to("#q4-dev", { ...pB, duration: 0.45, ease: "power2.inOut" }, 1.0);
+        tl.to("#q4-mask-ruler", { scaleX: 0, duration: 0.6, ease: "power2.inOut" }, 1.25);
+        tl.to("#q4-mask-leg1", { scaleX: 0, duration: 0.26, ease: "power3.out" }, 1.75);
+        tl.to("#q4-mask-leg2", { scaleX: 0, duration: 0.14, ease: "power3.out" }, 2.0);
+        // The #1 mint lands on the downbeat (12.5 s)
+        tl.to("#q4-dev", { ...pC, duration: 0.45, ease: "power3.inOut" }, 2.05);
+        tl.to("#q4-ring", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.3, ease: "power3.out" }, 2.5);
+        tl.to("#q4-mask-pool", { scaleX: 0, duration: 0.6, ease: "power2.out" }, 2.6);
+        
+        tl.to("#q4-card", { opacity: 1, y: 0, duration: 0.26, ease: "expo.out" }, 2.75);
+        tl.to("#q4-dev", { scale: pC.scale * 1.03, x: pC.x - 8, duration: 2.0, ease: "none" }, 3.0);
+        window.__timelines["q4-consensus"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

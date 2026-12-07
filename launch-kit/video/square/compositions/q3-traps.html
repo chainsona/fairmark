@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "SpaceGrotesk"; src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Regular.ttf") format("truetype"); font-weight: 400; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype"); font-weight: 600; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; }
+        #root { position: absolute; inset: 0; overflow: hidden; font-family: "PlusJakartaSans", sans-serif; color: #ffffff; }
+        .q-abs { position: absolute; }
+        .q-h { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 0.94; white-space: nowrap; }
+        .q-k { font-family: "JetBrainsMono", monospace; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }
+        .q-m { font-family: "JetBrainsMono", monospace; font-weight: 500; white-space: nowrap; }
+        .q-acid { color: #d4ff00; }
+        .q-red { color: #ff453a; }
+        .q-gray { color: #8e929b; }
+        .q-w { display: inline-block; }
+        .q-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
+        .q-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .q-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
+        .q-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
+
+        /* Solana Seeker: real frame from the press render, store screenshot under the glass */
+        .q-dev { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .q-glow { position: absolute; left: -420px; top: 200px; width: 1948px; height: 1900px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.16), rgba(212, 255, 0, 0)); }
+        .q-screen { position: absolute; left: 72px; top: 64px; width: 964px; height: 2145px; border-radius: 104px; overflow: hidden; background: #000000; }
+        .q-scr { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; transform: scale(0.803333); transform-origin: 0 0; }
+        .q-shot { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; display: block; }
+        .q-frame { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .q-cam { position: absolute; left: 543px; top: 99px; width: 26px; height: 26px; border-radius: 50%; background: #000000; box-shadow: inset 0 0 0 4px #12181b; }
+        .q-tap { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; background: rgba(255, 255, 255, 0.3); border: 4px solid rgba(255, 255, 255, 0.9); }
+        .q-rip { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.7); }
+
+        #q3-h { left: 56px; top: 76px; font-size: 88px; }
+        .q3-dim { position: absolute; left: 0; width: 1200px; background: #000000; }
+        .q3-strike { position: absolute; left: 54px; width: 1092px; height: 7px; background: #ff453a; }
+        .q3-box { position: absolute; left: 38px; width: 452px; height: 58px; border: 5px solid #ff453a; border-radius: 12px; }
+        #q3-card { left: 60px; top: 380px; width: 420px; }
+        .q3-card-k { font-size: 28px; }
+        .q3-card-big { font-size: 82px; margin: 14px 0 10px; letter-spacing: -0.04em; }
+        .q3-card-small { font-size: 0.42em; letter-spacing: -0.02em; margin-left: 0.25em; color: #ffffff; }
+        .q3-card-sub { font-size: 28px; line-height: 1.3; white-space: normal; }
+      </style>
+
+      <div id="root" data-composition-id="q3-traps" data-width="1080" data-height="1080">
+        <div id="q3-dev" class="q-dev" data-layout-allow-overflow data-layout-allow-overlap data-beat="traps-excluded">
+          <div class="q-glow" data-layout-ignore></div>
+          <div class="q-screen">
+            <div class="q-scr">
+              <img class="q-shot" src="assets/images/shot-traps.png" alt="FairMark Traps Excluded list on Solana Seeker" />
+              <div id="q3-dim-1" class="q3-dim" style="top: 1036px; height: 177px"></div>
+              <div id="q3-dim-2" class="q3-dim" style="top: 1214px; height: 183px"></div>
+              <div id="q3-dim-3" class="q3-dim" style="top: 1398px; height: 182px"></div>
+              <div id="q3-dim-4" class="q3-dim" style="top: 1581px; height: 183px"></div>
+              <div id="q3-dim-5" class="q3-dim" style="top: 1765px; height: 183px"></div>
+              <div id="q3-dim-6" class="q3-dim" style="top: 1949px; height: 183px"></div>
+              <div id="q3-strike-1" class="q3-strike" style="top: 1087px"></div>
+              <div id="q3-strike-2" class="q3-strike" style="top: 1270px"></div>
+              <div id="q3-strike-3" class="q3-strike" style="top: 1454px"></div>
+              <div id="q3-strike-4" class="q3-strike" style="top: 1638px"></div>
+              <div id="q3-strike-5" class="q3-strike" style="top: 1822px"></div>
+              <div id="q3-strike-6" class="q3-strike" style="top: 2006px"></div>
+              <div id="q3-box-1" class="q3-box" style="top: 1110px"></div>
+              <div id="q3-box-2" class="q3-box" style="top: 1293px"></div>
+            </div>
+          </div>
+          <img class="q-frame" src="assets/images/seeker-frame.png" alt="" />
+          <div class="q-cam"></div>
+        </div>
+        <div id="q3-h" class="q-abs q-h"><div><span class="q-w q3-hw">Raw</span></div><div><span class="q-w q3-hw">averages</span></div><div><span class="q-w q-red q3-hw">lie.</span></div></div>
+        <div id="q3-card" class="q-abs q-card">
+          <div class="q-k q-red q3-card-k">Fake-OI shield</div>
+          <div class="q-h q3-card-big">69<span class="q3-card-small">venues</span></div>
+          <div class="q-m q-red q3-card-sub">6 wash-vol traps blocked</div>
+        </div>
+      </div>
+
+      <script>
+        const SS = 964 / 1200;
+        // Device pose: put screenshot point (sx, sy) at frame point (fx, fy) at device scale k
+        const pose = (k, sx, sy, fx, fy) => ({ scale: k, x: fx - k * (72 + sx * SS), y: fy - k * (64 + sy * SS) });
+        const words = (sel) => gsap.utils.toArray(sel);
+        const tl = gsap.timeline({ paused: true });
+
+        const pz = pose(0.52, 600, 1583, 792, 560);
+        gsap.set("#q3-dev", { transformOrigin: "0 0", ...pz, y: pz.y + 972 });
+        gsap.set(".q3-dim", { opacity: 0 });
+        gsap.set(".q3-strike", { scaleX: 0, transformOrigin: "0% 50%" });
+        gsap.set(".q3-box", { clipPath: "inset(0% 100% 0% 0%)" });
+        gsap.set(".q3-hw", { opacity: 0, y: 30 });
+        gsap.set("#q3-card", { opacity: 0, y: 24 });
+        // The phone comes up from below, continuing the ledger's exit
+        tl.to("#q3-dev", { y: pz.y, duration: 0.42, ease: "expo.out" }, 0);
+        tl.to(".q3-hw", { opacity: 1, y: 0, duration: 0.18, ease: "power3.out", stagger: 0.12 }, 0.1);
+        // Evidence: box the two wash-volume lines, then strike all six venues on the half beats
+        tl.to("#q3-box-1", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.22, ease: "power3.out" }, 0.75);
+        tl.to("#q3-box-2", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.22, ease: "power3.out" }, 1.0);
+        [1, 2, 3, 4, 5, 6].forEach((n, i) => {
+          const t = 1.25 + i * 0.25;
+          tl.to("#q3-strike-" + n, { scaleX: 1, duration: 0.18, ease: "power3.out" }, t);
+          tl.to("#q3-dim-" + n, { opacity: 0.55, duration: 0.18, ease: "power2.out" }, t + 0.03);
+        });
+        tl.to("#q3-card", { opacity: 1, y: 0, duration: 0.26, ease: "expo.out" }, 2.25);
+        // Push in through the list into the next screen
+        tl.to("#q3-dev", { scale: pz.scale * 1.22, x: pz.x - 64, y: pz.y - 194, duration: 0.2, ease: "power3.in" }, 3.8);
+        window.__timelines["q3-traps"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

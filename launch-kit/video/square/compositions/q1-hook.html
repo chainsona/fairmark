@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "SpaceGrotesk"; src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Regular.ttf") format("truetype"); font-weight: 400; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype"); font-weight: 600; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; }
+        #root { position: absolute; inset: 0; overflow: hidden; font-family: "PlusJakartaSans", sans-serif; color: #ffffff; }
+        .q-abs { position: absolute; }
+        .q-h { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 0.94; white-space: nowrap; }
+        .q-k { font-family: "JetBrainsMono", monospace; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }
+        .q-m { font-family: "JetBrainsMono", monospace; font-weight: 500; white-space: nowrap; }
+        .q-acid { color: #d4ff00; }
+        .q-red { color: #ff453a; }
+        .q-gray { color: #8e929b; }
+        .q-w { display: inline-block; }
+        .q-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
+        .q-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .q-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
+        .q-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
+
+        /* Solana Seeker: real frame from the press render, store screenshot under the glass */
+        .q-dev { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .q-glow { position: absolute; left: -420px; top: 200px; width: 1948px; height: 1900px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.16), rgba(212, 255, 0, 0)); }
+        .q-screen { position: absolute; left: 72px; top: 64px; width: 964px; height: 2145px; border-radius: 104px; overflow: hidden; background: #000000; }
+        .q-scr { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; transform: scale(0.803333); transform-origin: 0 0; }
+        .q-shot { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; display: block; }
+        .q-frame { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .q-cam { position: absolute; left: 543px; top: 99px; width: 26px; height: 26px; border-radius: 50%; background: #000000; box-shadow: inset 0 0 0 4px #12181b; }
+        .q-tap { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; background: rgba(255, 255, 255, 0.3); border: 4px solid rgba(255, 255, 255, 0.9); }
+        .q-rip { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.7); }
+
+        #q1-brand { left: 60px; top: 54px; display: flex; align-items: center; gap: 22px; font-size: 30px; }
+        #q1-brand .q-mk { width: 1.5em; height: 1.5em; }
+        #q1-word { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: 0.14em; }
+        #q1-seeker { font-size: 28px; color: #c9ccd2; }
+        #q1-h1 { left: 56px; top: 116px; font-size: 76px; }
+        #q1-num { left: 56px; top: 442px; font-size: 112px; color: #ff453a; letter-spacing: -0.05em; }
+        #q1-sub { left: 62px; top: 566px; font-size: 36px; letter-spacing: -0.03em; }
+        #q1-src { left: 62px; top: 620px; font-size: 28px; line-height: 1.35; color: #8e929b; }
+        #q1-ring { position: absolute; left: 78px; top: 1210px; width: 560px; height: 92px; border: 7px solid #ff453a; border-radius: 46px; }
+        #q1-pulse { position: absolute; left: 990px; top: 1066px; width: 64px; height: 64px; border-radius: 50%; border: 6px solid #ff453a; }
+      </style>
+
+      <div id="root" data-composition-id="q1-hook" data-width="1080" data-height="1080">
+        <div id="q1-dev" class="q-dev" data-layout-allow-overflow data-layout-allow-overlap data-beat="thumbnail">
+          <div class="q-glow" data-layout-ignore></div>
+          <div class="q-screen">
+            <div class="q-scr">
+              <img class="q-shot" src="assets/images/shot-consensus.png" alt="FairMark NVDA consensus screen on Solana Seeker" />
+              <div id="q1-ring"></div>
+              <div id="q1-pulse"></div>
+            </div>
+          </div>
+          <img class="q-frame" src="assets/images/seeker-frame.png" alt="" />
+          <div class="q-cam"></div>
+        </div>
+        <div id="q1-brand" class="q-abs"><svg class="q-mk" viewBox="0 0 256 256" aria-hidden="true"><path fill="#FFFFFF" d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z"/><circle cx="178" cy="196" r="26" fill="#D4FF00"/></svg><span id="q1-word">FAIRMARK</span>
+</div>
+        <div id="q1-h1" class="q-abs q-h"><div><span class="q-w q1-hw">Stop</span></div><div><span class="q-w q1-hw">overpaying</span></div><div><span class="q-w q1-hw">for</span> <span class="q-w q1-hw">Solana</span></div><div><span class="q-w q-acid q1-hw">stocks.</span></div></div>
+        <div id="q1-num" class="q-abs q-h">+$27.50</div>
+        <div id="q1-sub" class="q-abs q-h">extra cost per $100</div>
+        <div id="q1-src" class="q-abs q-m"><div>NVDAON +2755.5 bps</div><div>vs global consensus</div></div>
+      </div>
+
+      <script>
+        const SS = 964 / 1200;
+        // Device pose: put screenshot point (sx, sy) at frame point (fx, fy) at device scale k
+        const pose = (k, sx, sy, fx, fy) => ({ scale: k, x: fx - k * (72 + sx * SS), y: fy - k * (64 + sy * SS) });
+        const words = (sel) => gsap.utils.toArray(sel);
+        const tl = gsap.timeline({ paused: true });
+
+        // Frame 0 is the thumbnail: everything is already on screen. The camera moves from the first frame.
+        const p0 = pose(0.5, 600, 1250, 817, 574), p1 = pose(0.56, 600, 1250, 817, 560);
+        gsap.set("#q1-dev", { transformOrigin: "0 0", ...p0 });
+        gsap.set("#q1-num", { transformOrigin: "0% 60%" });
+        gsap.set("#q1-ring, #q1-pulse", { transformOrigin: "50% 50%" });
+        tl.to("#q1-dev", { ...p1, duration: 2.5, ease: "power1.out" }, 0);
+        // Beat accents (music kicks on the half seconds)
+        [0.5, 1.5].forEach((t) => {
+          tl.to("#q1-ring", { scale: 1.06, duration: 0.08, ease: "power2.out" }, t);
+          tl.to("#q1-ring", { scale: 1, duration: 0.3, ease: "power2.out" }, t + 0.08);
+        });
+        [0.0, 1.0, 2.0].forEach((t) => {
+          tl.fromTo("#q1-pulse", { scale: 1, opacity: 1 }, { scale: 2.6, opacity: 0, duration: 0.6, ease: "power2.out", immediateRender: false }, t);
+        });
+        tl.to("#q1-num", { scale: 1.07, duration: 0.08, ease: "power2.out" }, 1.0);
+        tl.to("#q1-num", { scale: 1, duration: 0.35, ease: "expo.out" }, 1.08);
+        window.__timelines["q1-hook"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

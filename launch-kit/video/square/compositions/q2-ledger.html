@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "SpaceGrotesk"; src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Regular.ttf") format("truetype"); font-weight: 400; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype"); font-weight: 600; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; }
+        #root { position: absolute; inset: 0; overflow: hidden; font-family: "PlusJakartaSans", sans-serif; color: #ffffff; }
+        .q-abs { position: absolute; }
+        .q-h { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 0.94; white-space: nowrap; }
+        .q-k { font-family: "JetBrainsMono", monospace; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }
+        .q-m { font-family: "JetBrainsMono", monospace; font-weight: 500; white-space: nowrap; }
+        .q-acid { color: #d4ff00; }
+        .q-red { color: #ff453a; }
+        .q-gray { color: #8e929b; }
+        .q-w { display: inline-block; }
+        .q-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
+        .q-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .q-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
+        .q-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
+
+        /* Solana Seeker: real frame from the press render, store screenshot under the glass */
+        .q-dev { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .q-glow { position: absolute; left: -420px; top: 200px; width: 1948px; height: 1900px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.16), rgba(212, 255, 0, 0)); }
+        .q-screen { position: absolute; left: 72px; top: 64px; width: 964px; height: 2145px; border-radius: 104px; overflow: hidden; background: #000000; }
+        .q-scr { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; transform: scale(0.803333); transform-origin: 0 0; }
+        .q-shot { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; display: block; }
+        .q-frame { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .q-cam { position: absolute; left: 543px; top: 99px; width: 26px; height: 26px; border-radius: 50%; background: #000000; box-shadow: inset 0 0 0 4px #12181b; }
+        .q-tap { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; background: rgba(255, 255, 255, 0.3); border: 4px solid rgba(255, 255, 255, 0.9); }
+        .q-rip { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.7); }
+
+        #q2-head { left: 56px; top: 60px; font-size: 72px; }
+        .q2-row { position: absolute; left: 60px; width: 960px; height: 150px; border-top: 2px solid #242429; }
+        .q2-row > div { position: absolute; white-space: nowrap; }
+        .q2-rank { font-family: "JetBrainsMono", monospace; font-weight: 500; color: #8e929b; }
+        .q2-sym { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: -0.03em; }
+        .q2-price, .q2-bps { font-family: "JetBrainsMono", monospace; letter-spacing: -0.02em; }
+        .q2-rank { left: 0; top: 34px; font-size: 28px; }
+        .q2-sym { left: 64px; top: 14px; font-size: 64px; }
+        .q2-iss { left: 64px; top: 92px; font-size: 32px; color: #8e929b; }
+        .q2-price { right: 0; top: 16px; font-size: 56px; font-weight: 700; }
+        .q2-bps { right: 0; top: 94px; font-size: 32px; font-weight: 700; color: #8e929b; }
+        #q2-row-1 .q2-bps { color: #d4ff00; }
+        #q2-row-4 { border-bottom: 2px solid #242429; }
+        #q2-fill { position: absolute; left: -60px; top: 0; width: 1080px; height: 100%; background: #ff453a; }
+        #q2-loss { left: 60px; top: 888px; font-size: 56px; letter-spacing: -0.03em; }
+      </style>
+
+      <div id="root" data-composition-id="q2-ledger" data-width="1080" data-height="1080">
+        <div id="q2-ledger" class="q-abs" style="inset: 0" data-beat="four-mints">
+          <div id="q2-head" class="q-abs q-h"><div><span class="q-w q2-hw">Same</span> <span class="q-w q2-hw">ticker.</span></div><div><span class="q-w q2-hw">Four</span> <span class="q-w q2-hw">Solana</span> <span class="q-w q2-hw">mints.</span></div></div>
+          <div id="q2-row-1" class="q2-row" style="top: 248px">
+            <div class="q2-rank">#1</div><div class="q2-sym">NVDAX</div><div class="q2-iss">xStocks</div>
+            <div class="q2-price">$134.06</div><div class="q2-bps">+5.6 bps</div>
+          </div>
+          <div id="q2-row-2" class="q2-row" style="top: 398px">
+            <div class="q2-rank">#2</div><div class="q2-sym">NVDA</div><div class="q2-iss">Backpack</div>
+            <div class="q2-price">$134.47</div><div class="q2-bps">+36.9 bps</div>
+          </div>
+          <div id="q2-row-3" class="q2-row" style="top: 548px">
+            <div class="q2-rank">#3</div><div class="q2-sym">NVDA</div><div class="q2-iss">Securitize</div>
+            <div class="q2-price">$138.64</div><div class="q2-bps">+348.0 bps</div>
+          </div>
+          <div id="q2-row-4" class="q2-row" style="top: 698px"><div id="q2-fill"></div>
+            <div class="q2-rank q2-r4">#4</div><div class="q2-sym q2-r4">NVDAON</div><div class="q2-iss q2-r4">Ondo Finance</div>
+            <div class="q2-price q2-r4">$170.90</div><div class="q2-bps q2-r4">+2755.5 bps</div>
+          </div>
+          <div id="q2-loss" class="q-abs q-h"><span class="q-w q-red q2-lw">$27.50</span> <span class="q-w q2-lw">extra</span> <span class="q-w q2-lw">cost</span> <span class="q-w q2-lw">per</span> <span class="q-w q2-lw">$100</span></div>
+        </div>
+      </div>
+
+      <script>
+        const SS = 964 / 1200;
+        // Device pose: put screenshot point (sx, sy) at frame point (fx, fy) at device scale k
+        const pose = (k, sx, sy, fx, fy) => ({ scale: k, x: fx - k * (72 + sx * SS), y: fy - k * (64 + sy * SS) });
+        const words = (sel) => gsap.utils.toArray(sel);
+        const tl = gsap.timeline({ paused: true });
+
+        gsap.set(".q2-hw", { opacity: 0, y: 30 });
+        gsap.set(".q2-row", { opacity: 0, x: 160 });
+        gsap.set("#q2-fill", { scaleX: 0, transformOrigin: "0% 50%" });
+        gsap.set(".q2-lw", { opacity: 0, filter: "blur(10px)" });
+        tl.to(".q2-hw", { opacity: 1, y: 0, duration: 0.18, ease: "power3.out", stagger: 0.05 }, 0);
+        [0.25, 0.5, 0.75, 1.0].forEach((t, i) => tl.to("#q2-row-" + (i + 1), { opacity: 1, x: 0, duration: 0.28, ease: "expo.out" }, t));
+        // The trap: NVDAON floods crimson on the beat (4.0 s)
+        tl.to("#q2-fill", { scaleX: 1, duration: 0.2, ease: "power3.out" }, 1.5);
+        tl.to(".q2-r4", { color: "#000000", duration: 0.1, ease: "none" }, 1.52);
+        tl.to("#q2-row-1, #q2-row-2, #q2-row-3, #q2-head", { opacity: 0.28, duration: 0.2, ease: "power2.out" }, 1.5);
+        tl.to(".q2-lw", { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.06 }, 1.75);
+        // Out: the list leaves up, the phone comes up from below in the next shot
+        tl.to("#q2-ledger", { y: -432, opacity: 0, duration: 0.2, ease: "power3.in" }, 3.3);
+        window.__timelines["q2-ledger"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

@@ -6,351 +6,94 @@
   <body>
     <template>
       <style>
-        @font-face {
-          font-family: "SpaceGrotesk";
-          src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype");
-          font-weight: 700;
-        }
-        @font-face {
-          font-family: "PlusJakartaSans";
-          src: url("assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype");
-          font-weight: 500;
-        }
-        @font-face {
-          font-family: "JetBrainsMono";
-          src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype");
-          font-weight: 500;
-        }
-        @font-face {
-          font-family: "JetBrainsMono";
-          src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype");
-          font-weight: 700;
-        }
+        @font-face { font-family: "SpaceGrotesk"; src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Regular.ttf") format("truetype"); font-weight: 400; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype"); font-weight: 600; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; }
+        #root { position: absolute; inset: 0; overflow: hidden; font-family: "PlusJakartaSans", sans-serif; color: #ffffff; }
+        .v-abs { position: absolute; }
+        .v-h { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 0.94; white-space: nowrap; }
+        .v-k { font-family: "JetBrainsMono", monospace; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }
+        .v-m { font-family: "JetBrainsMono", monospace; font-weight: 500; white-space: nowrap; }
+        .v-acid { color: #d4ff00; }
+        .v-red { color: #ff453a; }
+        .v-gray { color: #8e929b; }
+        .v-w { display: inline-block; }
+        .v-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
+        .v-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .v-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
+        .v-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
 
-        #root {
-          position: absolute;
-          inset: 0;
-          background: #ffffff;
-          overflow: hidden;
-          font-family: "PlusJakartaSans", sans-serif;
-        }
+        /* Solana Seeker: real frame from the press render, store screenshot under the glass */
+        .v-dev { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .v-glow { position: absolute; left: -420px; top: 200px; width: 1948px; height: 1900px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.16), rgba(212, 255, 0, 0)); }
+        .v-screen { position: absolute; left: 72px; top: 64px; width: 964px; height: 2145px; border-radius: 104px; overflow: hidden; background: #000000; }
+        .v-scr { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; transform: scale(0.803333); transform-origin: 0 0; }
+        .v-shot { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; display: block; }
+        .v-frame { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .v-cam { position: absolute; left: 543px; top: 99px; width: 26px; height: 26px; border-radius: 50%; background: #000000; box-shadow: inset 0 0 0 4px #12181b; }
+        .v-tap { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; background: rgba(255, 255, 255, 0.3); border: 4px solid rgba(255, 255, 255, 0.9); }
+        .v-rip { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.7); }
 
-        /* World 1: white editorial shock */
-        #v1-white {
-          position: absolute;
-          inset: 0;
-          background: #ffffff;
-          color: #000000;
-        }
-        #v1-kicker {
-          position: absolute;
-          left: 72px;
-          top: 296px;
-          display: flex;
-          align-items: center;
-          gap: 18px;
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 700;
-          font-size: 38px;
-          letter-spacing: 0.1em;
-        }
-        #v1-dot {
-          width: 26px;
-          height: 26px;
-          border-radius: 50%;
-          background: #ff9f0a;
-        }
-        #v1-title {
-          position: absolute;
-          left: 72px;
-          top: 372px;
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 236px;
-          line-height: 0.84;
-          letter-spacing: -0.035em;
-          white-space: nowrap;
-        }
-        #v1-sub {
-          position: absolute;
-          left: 72px;
-          top: 1046px;
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 94px;
-          letter-spacing: -0.03em;
-          white-space: nowrap;
-        }
-        .v1-w {
-          display: inline-block;
-          margin-right: 0.22em;
-        }
-
-        /* World 2: black ledger + loss */
-        #v1-black {
-          position: absolute;
-          inset: 0;
-          background: #000000;
-          color: #ffffff;
-        }
-        #v1-ledger {
-          position: absolute;
-          inset: 0;
-        }
-        #v1-head {
-          position: absolute;
-          left: 72px;
-          top: 296px;
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 104px;
-          line-height: 1;
-          letter-spacing: -0.035em;
-          white-space: nowrap;
-        }
-        .v1-hw {
-          display: inline-block;
-          margin-right: 0.2em;
-        }
-        .v1-row {
-          position: absolute;
-          left: 72px;
-          width: 816px;
-          height: 190px;
-          border-top: 2px solid #242429;
-        }
-        #v1-row-1 {
-          top: 540px;
-        }
-        #v1-row-2 {
-          top: 730px;
-        }
-        #v1-row-3 {
-          top: 920px;
-        }
-        #v1-row-4 {
-          top: 1110px;
-          border-bottom: 2px solid #242429;
-        }
-        .v1-fill {
-          position: absolute;
-          left: -72px;
-          top: 0;
-          width: 1080px;
-          height: 100%;
-          background: #ff453a;
-        }
-        .v1-rank {
-          position: absolute;
-          left: 0;
-          top: 48px;
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 500;
-          font-size: 34px;
-          color: #8e929b;
-        }
-        .v1-sym {
-          position: absolute;
-          left: 84px;
-          top: 18px;
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 76px;
-          letter-spacing: -0.03em;
-        }
-        .v1-iss {
-          position: absolute;
-          left: 84px;
-          top: 116px;
-          font-weight: 500;
-          font-size: 38px;
-          color: #8e929b;
-        }
-        .v1-price {
-          position: absolute;
-          right: 0;
-          top: 24px;
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 700;
-          font-size: 66px;
-          letter-spacing: -0.02em;
-        }
-        .v1-bps {
-          position: absolute;
-          right: 0;
-          top: 116px;
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 700;
-          font-size: 38px;
-          color: #8e929b;
-        }
-        #v1-row-1 .v1-bps {
-          color: #d4ff00;
-        }
-
-        #v1-loss {
-          position: absolute;
-          inset: 0;
-          background: #000000;
-        }
-        #v1-loss-kicker {
-          position: absolute;
-          left: 72px;
-          top: 480px;
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 84px;
-          letter-spacing: -0.03em;
-          white-space: nowrap;
-        }
-        #v1-num {
-          position: absolute;
-          left: 72px;
-          top: 566px;
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 274px;
-          line-height: 1;
-          letter-spacing: -0.045em;
-          color: #ff453a;
-          white-space: nowrap;
-        }
-        #v1-loss-sub {
-          position: absolute;
-          left: 72px;
-          top: 858px;
-          font-family: "SpaceGrotesk", sans-serif;
-          font-weight: 700;
-          font-size: 90px;
-          letter-spacing: -0.03em;
-          white-space: nowrap;
-        }
-        #v1-loss-src {
-          position: absolute;
-          left: 72px;
-          top: 1000px;
-          font-family: "JetBrainsMono", monospace;
-          font-weight: 500;
-          font-size: 34px;
-          color: #8e929b;
-          white-space: nowrap;
-        }
-        .v1-lw {
-          display: inline-block;
-          margin-right: 0.2em;
-        }
+        #v1-brand { left: 120px; top: 300px; display: flex; align-items: center; gap: 22px; font-size: 32px; }
+        #v1-brand .v-mk { width: 1.5em; height: 1.5em; }
+        #v1-word { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: 0.14em; }
+        #v1-seeker { font-size: 28px; color: #c9ccd2; }
+        #v1-h1 { left: 120px; top: 372px; font-size: 88px; }
+        #v1-num { left: 120px; top: 576px; font-size: 104px; color: #ff453a; letter-spacing: -0.05em; }
+        #v1-sub { left: 126px; top: 694px; font-size: 40px; letter-spacing: -0.03em; }
+        #v1-src { left: 126px; top: 748px; font-size: 28px; line-height: 1.35; color: #8e929b; }
+        #v1-ring { position: absolute; left: 78px; top: 1210px; width: 560px; height: 92px; border: 7px solid #ff453a; border-radius: 46px; }
+        #v1-pulse { position: absolute; left: 990px; top: 1066px; width: 64px; height: 64px; border-radius: 50%; border: 6px solid #ff453a; }
       </style>
 
       <div id="root" data-composition-id="v1-hook" data-width="1080" data-height="1920">
-        <div id="v1-white" data-beat="wall-st-closed">
-          <div id="v1-kicker"><span id="v1-dot"></span>WEEKEND GAP</div>
-          <div id="v1-title">
-            <div>WALL</div>
-            <div>ST</div>
-            <div>CLOSED</div>
+        <div id="v1-dev" class="v-dev" data-layout-allow-overflow data-layout-allow-overlap data-beat="thumbnail">
+          <div class="v-glow" data-layout-ignore></div>
+          <div class="v-screen">
+            <div class="v-scr">
+              <img class="v-shot" src="assets/images/shot-consensus.png" alt="FairMark NVDA consensus screen on Solana Seeker" />
+              <div id="v1-ring"></div>
+              <div id="v1-pulse"></div>
+            </div>
           </div>
-          <div id="v1-sub">
-            <span class="v1-w">Solana</span><span class="v1-w">trades</span><span class="v1-w">24/7</span>
-          </div>
+          <img class="v-frame" src="assets/images/seeker-frame.png" alt="" />
+          <div class="v-cam"></div>
         </div>
-
-        <div id="v1-black">
-          <div id="v1-ledger" data-beat="four-mints">
-            <div id="v1-head">
-              <div><span class="v1-hw">4</span><span class="v1-hw">SOLANA</span><span class="v1-hw">MINTS.</span></div>
-              <div><span class="v1-hw">1</span><span class="v1-hw">STOCK.</span></div>
-            </div>
-            <div id="v1-row-1" class="v1-row">
-              <div class="v1-rank">#1</div>
-              <div class="v1-sym">NVDAX</div>
-              <div class="v1-iss">xStocks</div>
-              <div class="v1-price">$134.06</div>
-              <div class="v1-bps">+5.6 bps</div>
-            </div>
-            <div id="v1-row-2" class="v1-row">
-              <div class="v1-rank">#2</div>
-              <div class="v1-sym">NVDA</div>
-              <div class="v1-iss">Backpack</div>
-              <div class="v1-price">$134.47</div>
-              <div class="v1-bps">+36.9 bps</div>
-            </div>
-            <div id="v1-row-3" class="v1-row">
-              <div class="v1-rank">#3</div>
-              <div class="v1-sym">NVDA</div>
-              <div class="v1-iss">Securitize</div>
-              <div class="v1-price">$138.64</div>
-              <div class="v1-bps">+348.0 bps</div>
-            </div>
-            <div id="v1-row-4" class="v1-row">
-              <div id="v1-fill" class="v1-fill"></div>
-              <div class="v1-rank v1-r4">#4</div>
-              <div class="v1-sym v1-r4">NVDAON</div>
-              <div class="v1-iss v1-r4">Ondo Finance</div>
-              <div class="v1-price v1-r4">$170.90</div>
-              <div class="v1-bps v1-r4">+2755.5 bps</div>
-            </div>
-          </div>
-
-          <div id="v1-loss" data-beat="loss-27-50">
-            <div id="v1-loss-kicker">
-              <span class="v1-lw">PICK</span><span class="v1-lw">THE</span><span class="v1-lw">WRONG</span
-              ><span class="v1-lw">ONE</span>
-            </div>
-            <div id="v1-num">$27.50</div>
-            <div id="v1-loss-sub">
-              <span class="v1-lw">extra</span><span class="v1-lw">cost</span><span class="v1-lw">per</span
-              ><span class="v1-lw">$100</span>
-            </div>
-            <div id="v1-loss-src" class="v1-lw">NVDAON +2755.5 bps vs global consensus</div>
-          </div>
-        </div>
+        <div id="v1-brand" class="v-abs"><svg class="v-mk" viewBox="0 0 256 256" aria-hidden="true"><path fill="#FFFFFF" d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z"/><circle cx="178" cy="196" r="26" fill="#D4FF00"/></svg><span id="v1-word">FAIRMARK</span>
+<span id="v1-seeker" class="v-k v-chip"><span class="v-dot"></span>Solana Seeker</span></div>
+        <div id="v1-h1" class="v-abs v-h"><div><span class="v-w v1-hw">Stop</span> <span class="v-w v1-hw">overpaying</span></div><div><span class="v-w v1-hw">for</span> <span class="v-w v1-hw">Solana</span> <span class="v-w v-acid v1-hw">stocks.</span></div></div>
+        <div id="v1-num" class="v-abs v-h">+$27.50</div>
+        <div id="v1-sub" class="v-abs v-h">extra cost per $100</div>
+        <div id="v1-src" class="v-abs v-m"><div>NVDAON +2755.5 bps vs global consensus</div></div>
       </div>
 
       <script>
-        gsap.set(".v1-w", { opacity: 0, filter: "blur(10px)" });
-        gsap.set("#v1-black", { y: 1920 });
-        gsap.set(".v1-hw", { opacity: 0, filter: "blur(10px)" });
-        gsap.set(".v1-row", { opacity: 0, x: 140 });
-        gsap.set("#v1-fill", { scaleX: 0, transformOrigin: "0% 50%" });
-        gsap.set("#v1-loss", { opacity: 0 });
-        gsap.set("#v1-num", { scale: 1.3, filter: "blur(28px)", transformOrigin: "0% 50%" });
-        gsap.set(".v1-lw", { opacity: 0, filter: "blur(10px)" });
-
+        const SS = 964 / 1200;
+        // Device pose: put screenshot point (sx, sy) at frame point (fx, fy) at device scale k
+        const pose = (k, sx, sy, fx, fy) => ({ scale: k, x: fx - k * (72 + sx * SS), y: fy - k * (64 + sy * SS) });
+        const words = (sel) => gsap.utils.toArray(sel);
         const tl = gsap.timeline({ paused: true });
 
-        // World 1: the sub line lands word by word, "24/7" on the 1.0 tick
-        tl.to(".v1-w", { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.25 }, 0.5);
-
-        // Curtain: black rises over white
-        tl.to("#v1-black", { y: 0, duration: 0.42, ease: "power4.inOut" }, 1.5);
-        tl.to("#v1-white", { opacity: 0, duration: 0.02, ease: "none" }, 1.94);
-
-        // Headline, word by word
-        tl.to(".v1-hw", { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger: 0.07 }, 1.95);
-
-        // Ledger rows on the half-beats
-        tl.to("#v1-row-1", { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 2.5);
-        tl.to("#v1-row-2", { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 2.75);
-        tl.to("#v1-row-3", { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 3.0);
-        tl.to("#v1-row-4", { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 3.25);
-
-        // The trap: row 4 floods crimson, the rest dims
-        tl.to("#v1-fill", { scaleX: 1, duration: 0.22, ease: "power3.out" }, 3.5);
-        tl.to(".v1-r4", { color: "#000000", duration: 0.12, ease: "none" }, 3.52);
-        tl.to("#v1-row-1, #v1-row-2, #v1-row-3, #v1-head", { opacity: 0.25, duration: 0.2, ease: "power2.out" }, 3.5);
-
-        // Ledger leaves up, the number lands
-        tl.to("#v1-ledger", { y: -1940, duration: 0.24, ease: "power3.in" }, 3.76);
-        tl.to("#v1-loss", { opacity: 1, duration: 0.03, ease: "none" }, 3.98);
-        tl.to("#v1-ledger", { opacity: 0, duration: 0.02, ease: "none" }, 4.02);
-        tl.to("#v1-num", { scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 4.0);
-        tl.to("#v1-loss-src", { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 4.02);
-        tl.to("#v1-loss-kicker .v1-lw", { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger: 0.06 }, 4.1);
-        tl.to("#v1-loss-sub .v1-lw", { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger: 0.06 }, 4.3);
-
-        // Whip left into the trap list
-        tl.to("#v1-loss", { x: -1200, duration: 0.24, ease: "power3.in" }, 5.76);
-
+        // Frame 0 is the thumbnail: everything is already on screen. The camera moves from the first frame.
+        const p0 = pose(0.58, 600, 1250, 540, 1450), p1 = pose(0.62, 600, 1250, 540, 1477);
+        gsap.set("#v1-dev", { transformOrigin: "0 0", ...p0 });
+        gsap.set("#v1-num", { transformOrigin: "0% 60%" });
+        gsap.set("#v1-ring, #v1-pulse", { transformOrigin: "50% 50%" });
+        tl.to("#v1-dev", { ...p1, duration: 2.5, ease: "power1.out" }, 0);
+        // Beat accents (music kicks on the half seconds)
+        [0.5, 1.5].forEach((t) => {
+          tl.to("#v1-ring", { scale: 1.06, duration: 0.08, ease: "power2.out" }, t);
+          tl.to("#v1-ring", { scale: 1, duration: 0.3, ease: "power2.out" }, t + 0.08);
+        });
+        [0.0, 1.0, 2.0].forEach((t) => {
+          tl.fromTo("#v1-pulse", { scale: 1, opacity: 1 }, { scale: 2.6, opacity: 0, duration: 0.6, ease: "power2.out", immediateRender: false }, t);
+        });
+        tl.to("#v1-num", { scale: 1.07, duration: 0.08, ease: "power2.out" }, 1.0);
+        tl.to("#v1-num", { scale: 1, duration: 0.35, ease: "expo.out" }, 1.08);
         window.__timelines["v1-hook"] = tl;
       </script>
     </template>

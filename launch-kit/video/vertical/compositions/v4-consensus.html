@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "SpaceGrotesk"; src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Regular.ttf") format("truetype"); font-weight: 400; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype"); font-weight: 600; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; }
+        #root { position: absolute; inset: 0; overflow: hidden; font-family: "PlusJakartaSans", sans-serif; color: #ffffff; }
+        .v-abs { position: absolute; }
+        .v-h { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: -0.04em; line-height: 0.94; white-space: nowrap; }
+        .v-k { font-family: "JetBrainsMono", monospace; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }
+        .v-m { font-family: "JetBrainsMono", monospace; font-weight: 500; white-space: nowrap; }
+        .v-acid { color: #d4ff00; }
+        .v-red { color: #ff453a; }
+        .v-gray { color: #8e929b; }
+        .v-w { display: inline-block; }
+        .v-chip { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.55em 1em; border: 2px solid #2a2a30; border-radius: 999px; background: #0e0e10; }
+        .v-dot { width: 0.55em; height: 0.55em; border-radius: 50%; background: #d4ff00; flex: none; }
+        .v-card { background: #141417; border: 2px solid #26262c; border-radius: 30px; padding: 30px 36px; }
+        .v-mast { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, #000000 0%, #000000 86%, rgba(0, 0, 0, 0) 100%); }
+
+        /* Solana Seeker: real frame from the press render, store screenshot under the glass */
+        .v-dev { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .v-glow { position: absolute; left: -420px; top: 200px; width: 1948px; height: 1900px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.16), rgba(212, 255, 0, 0)); }
+        .v-screen { position: absolute; left: 72px; top: 64px; width: 964px; height: 2145px; border-radius: 104px; overflow: hidden; background: #000000; }
+        .v-scr { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; transform: scale(0.803333); transform-origin: 0 0; }
+        .v-shot { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; display: block; }
+        .v-frame { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .v-cam { position: absolute; left: 543px; top: 99px; width: 26px; height: 26px; border-radius: 50%; background: #000000; box-shadow: inset 0 0 0 4px #12181b; }
+        .v-tap { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; background: rgba(255, 255, 255, 0.3); border: 4px solid rgba(255, 255, 255, 0.9); }
+        .v-rip { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.7); }
+
+        #v4-k { left: 120px; top: 300px; font-size: 28px; }
+        #v4-h { left: 120px; top: 372px; font-size: 112px; }
+        .v4-mask { position: absolute; background: #141417; }
+        #v4-ring { position: absolute; left: 46px; top: 1631px; width: 1108px; height: 556px; border: 9px solid #d4ff00; border-radius: 62px; }
+        #v4-card { left: 120px; top: 312px; width: 620px; }
+        .v4-card-k { font-size: 28px; }
+        .v4-card-big { font-size: 82px; margin: 14px 0 10px; letter-spacing: -0.04em; }
+        .v4-card-small { font-size: 0.42em; letter-spacing: -0.02em; margin-left: 0.25em; color: #ffffff; }
+        .v4-card-sub { font-size: 28px; line-height: 1.3; white-space: normal; }
+        #v4-mast { height: 664px; }
+      </style>
+
+      <div id="root" data-composition-id="v4-consensus" data-width="1080" data-height="1920">
+        <div id="v4-dev" class="v-dev" data-layout-allow-overflow data-layout-allow-overlap data-beat="consensus-mark">
+          <div class="v-glow" data-layout-ignore></div>
+          <div class="v-screen">
+            <div class="v-scr">
+              <img class="v-shot" src="assets/images/shot-consensus.png" alt="FairMark NVDA global consensus mark on Solana Seeker" />
+              <div id="v4-mask-chart" class="v4-mask" style="left: 676px; top: 546px; width: 436px; height: 146px"></div>
+              <div id="v4-mask-ruler" class="v4-mask" style="left: 95px; top: 1062px; width: 1012px; height: 72px"></div>
+              <div id="v4-mask-leg1" class="v4-mask" style="left: 95px; top: 1148px; width: 700px; height: 62px"></div>
+              <div id="v4-mask-leg2" class="v4-mask" style="left: 95px; top: 1222px; width: 560px; height: 64px"></div>
+              <div id="v4-mask-pool" class="v4-mask" style="left: 95px; top: 2120px; width: 1012px; height: 24px"></div>
+              <div id="v4-ring"></div>
+            </div>
+          </div>
+          <img class="v-frame" src="assets/images/seeker-frame.png" alt="" />
+          <div class="v-cam"></div>
+        </div>
+        <div id="v4-mast" class="v-mast" data-layout-ignore></div>
+        <div id="v4-k" class="v-abs v-k v-chip v-acid"><span class="v-dot"></span>Global consensus mark</div>
+        <div id="v4-h" class="v-abs v-h"><div><span class="v-w v4-hw">See</span> <span class="v-w v4-hw">the</span></div><div><span class="v-w v-acid v4-hw">real</span> <span class="v-w v-acid v4-hw">price.</span></div></div>
+        <div id="v4-card" class="v-abs v-card">
+          <div class="v-k v-acid v4-card-k">Live spread saved</div>
+          <div class="v-h v4-card-big"><span class="v-acid">$27.50</span><span class="v4-card-small"></span></div>
+          <div class="v-m v-gray v4-card-sub">per $100 vs worst mint</div>
+        </div>
+      </div>
+
+      <script>
+        const SS = 964 / 1200;
+        // Device pose: put screenshot point (sx, sy) at frame point (fx, fy) at device scale k
+        const pose = (k, sx, sy, fx, fy) => ({ scale: k, x: fx - k * (72 + sx * SS), y: fy - k * (64 + sy * SS) });
+        const words = (sel) => gsap.utils.toArray(sel);
+        const tl = gsap.timeline({ paused: true });
+
+        const pA = pose(0.85, 600, 820, 540, 1170), pB = pose(0.85, 600, 1180, 540, 1170), pC = pose(0.85, 600, 1910, 540, 890);
+        gsap.set("#v4-dev", { transformOrigin: "0 0", ...pA, scale: pA.scale * 1.14, x: pA.x - 54, y: pA.y - 153 });
+        gsap.set(".v4-mask", { transformOrigin: "100% 50%", scaleX: 1 });
+        gsap.set("#v4-ring", { clipPath: "inset(0% 100% 0% 0%)" });
+        gsap.set("#v4-k", { opacity: 0, y: 16 });
+        gsap.set(".v4-hw", { opacity: 0, y: 30 });
+        gsap.set("#v4-card", { opacity: 0, y: 24 });
+        // Arrive slightly large on the hero card, settle
+        tl.to("#v4-dev", { ...pA, duration: 0.45, ease: "expo.out" }, 0);
+        tl.to("#v4-k", { opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }, 0.1);
+        tl.to(".v4-hw", { opacity: 1, y: 0, duration: 0.18, ease: "power3.out", stagger: 0.1 }, 0.2);
+        tl.to("#v4-mask-chart", { scaleX: 0, duration: 0.7, ease: "power2.inOut" }, 0.2);
+        // Price spectrum: mark, best mint, then the outlier at the far end
+        tl.to("#v4-dev", { ...pB, duration: 0.45, ease: "power2.inOut" }, 1.0);
+        tl.to("#v4-mask-ruler", { scaleX: 0, duration: 0.6, ease: "power2.inOut" }, 1.25);
+        tl.to("#v4-mask-leg1", { scaleX: 0, duration: 0.26, ease: "power3.out" }, 1.75);
+        tl.to("#v4-mask-leg2", { scaleX: 0, duration: 0.14, ease: "power3.out" }, 2.0);
+        // The #1 mint lands on the downbeat (12.5 s)
+        tl.to("#v4-dev", { ...pC, duration: 0.45, ease: "power3.inOut" }, 2.05);
+        tl.to("#v4-ring", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.3, ease: "power3.out" }, 2.5);
+        tl.to("#v4-mask-pool", { scaleX: 0, duration: 0.6, ease: "power2.out" }, 2.6);
+        tl.to("#v4-k, .v4-hw", { opacity: 0, y: -24, duration: 0.2, ease: "power2.in" }, 2.5);
+        tl.to("#v4-card", { opacity: 1, y: 0, duration: 0.26, ease: "expo.out" }, 2.75);
+        tl.to("#v4-dev", { scale: pC.scale * 1.03, x: pC.x - 8, duration: 2.0, ease: "none" }, 3.0);
+        window.__timelines["v4-consensus"] = tl;
+      </script>
+    </template>
+  </body>
+</html>
