@@ -1,5 +1,5 @@
 ---
-date: 2026-12-06
+date: 2026-12-07
 status: implemented
 type: positioning
 ---
@@ -76,15 +76,16 @@ Live Superteam Earn audit captured 2026-12-06 (`https://superteam.fun/earn/hacka
 - **EV advantage:** `5.58x` higher cash EV/entry and `9.16x` higher tangible Cash+Hardware EV/entry than Trading & Financial Markets, while matching the exact prompt (*"Tokenized stocks in your pocket"*) and all 3 bonus points (`SKR`, `SGT`, dApp Store readiness).
 - **Studio / revenue eligibility:** Verified verbatim — no cap on existing companies, revenue, or prior funding (*"Open to individuals and teams worldwide... Anyone, as an individual or a team. AI tools can help you build, but a real person must own the entry and receive the prize."*). Requires new code from Dec 1 onward and Solana Mobile KYC for Seeker prize payout.
 
-## Solana dApp Store Readiness Checklist
+## Solana dApp Store Submission Status
 
-Audited against [publishing/config.yaml](../../publishing/config.yaml), `aapt2 dump badging`, `sips`, and live HTTP checks on 2026-12-06:
+Audited against [publishing/config.yaml](../../publishing/config.yaml), `aapt2 dump badging`, `sips`, Solana Mainnet RPC, and live HTTP checks on 2026-12-07:
 
-- **Ready & Verified:**
-  - Production RSA-2048 release-signed `42.7 MB` `arm64-v8a` APK (`com.fairmark.seeker`, `versionCode=1`, `versionName=1.0.0`, `minSdk=24`, `targetSdk=36`).
-  - Exact opaque `512×512` icon ([icon-512.png](../../publishing/assets/icon-512.png)), `1200×600` store banner ([banner-1200x600.png](../../publishing/assets/banner-1200x600.png)), `1200×1200` feature graphic ([feature-1200x1200.png](../../publishing/assets/feature-1200x1200.png)), and 5 clean `1200×2670` store screenshots ([publishing/README.md](../../publishing/README.md)).
-  - Live `HTTP 200` `/`, `/privacy`, `/terms` (including `copyright_url` in [publishing/config.yaml](../../publishing/config.yaml)), zero API keys in APK, 0% store cut, KYB/KYC supported for Soona.
-- **Human-only steps:** Publisher Portal KYC/KYB at `https://publish.solanamobile.com/`, dedicated Soona mainnet publisher wallet (`~0.2 SOL` for Publisher/App/Release NFT minting), confirm `code@chainsona.dev` inbox, and fresh uninstall+reinstall smoke test of the production-signed APK on physical Seeker.
+- **Submitted & Verified on Mainnet:**
+  - **Release NFT (`FairMark v1.0.0`):** [`3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7`](https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7) submitted to the Solana Mobile Publisher Portal (`https://publish.solanamobile.com/`) under Publisher **Soona**.
+  - Production RSA-2048 release-signed `42.7 MB` `arm64-v8a` APK (`com.fairmark.seeker`, `versionCode=1`, `versionName=1.0.0`, `minSdk=24`, `targetSdk=36`, `O=Soona`, fresh-installed on physical Seeker `SM02E4060322950`).
+  - Exact opaque `512×512` icon ([icon-512.png](../../publishing/assets/icon-512.png)), `1200×600` store banner ([banner-1200x600.png](../../publishing/assets/banner-1200x600.png)), `1200×1200` Editor's Choice graphic ([feature-1200x1200.png](../../publishing/assets/feature-1200x1200.png)), and 5 clean `1200×2670` store screenshots ([publishing/README.md](../../publishing/README.md)).
+  - Live `HTTP/2 200` with Cloudflare TLS on `https://fairmark.chainsona.dev/`, `/health`, `/privacy`, and `/terms` (All Rights Reserved license, zero API keys in APK, 0% store cut).
+- **Pending:** Solana Mobile dApp Store review queue approval + recording `<= 3 min` demo video + flipping `chainsona/fairmark` `PUBLIC` for Superteam Earn submission.
 
 ## References
 
