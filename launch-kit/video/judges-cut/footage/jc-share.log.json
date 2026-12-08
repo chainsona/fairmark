@@ -1,0 +1,34 @@
+{
+ "name": "share",
+ "end": 14.64,
+ "actions": [
+  {
+   "t": 2.11,
+   "shell": "am start -a android.intent.action.SEND -t text/plain --es android.intent.extra.TEXT Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh"
+  },
+  {
+   "t": 4.68,
+   "tap": [
+    238,
+    1893
+   ]
+  },
+  {
+   "t": 5.78,
+   "tap": [
+    808,
+    2494
+   ]
+  },
+  {
+   "t": 10.86,
+   "swipe": [
+    600,
+    2000,
+    600,
+    1000,
+    700
+   ]
+  }
+ ]
+}

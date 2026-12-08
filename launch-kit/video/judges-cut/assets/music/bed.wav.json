@@ -1,0 +1,15 @@
+{
+  "provider": "elevenlabs",
+  "model": "music_v2_5",
+  "prompt": "dark precise minimal fintech electronic bed under narration, 110 BPM, no vocals",
+  "lyrics": null,
+  "instrumental": true,
+  "duration_requested": null,
+  "duration_s": 150.0,
+  "returned_format": "mp3",
+  "returned_text": null,
+  "song_id": "0XHC2lwVx5z3Q3yskoJU",
+  "seed": 7,
+  "cost_usd": 0.375,
+  "created": "2026-12-08T06:53:14.496242+00:00"
+}

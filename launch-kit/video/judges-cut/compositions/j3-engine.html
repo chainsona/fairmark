@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "SpaceGrotesk"; src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Regular.ttf") format("truetype"); font-weight: 400; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype"); font-weight: 600; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; }
+        #root { position: absolute; inset: 0; overflow: hidden; font-family: "PlusJakartaSans", sans-serif; color: #ffffff; }
+        .j-abs { position: absolute; }
+        .j-h { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: -0.035em; line-height: 0.98; white-space: nowrap; }
+        .j-m { font-family: "JetBrainsMono", monospace; font-weight: 500; white-space: nowrap; }
+        .j-acid { color: #d4ff00; }
+        .j-red { color: #ff453a; }
+        .j-gray { color: #a9adb5; }
+        .j-sub { font-size: 38px; font-weight: 500; color: #c9ccd2; white-space: nowrap; }
+        .j-mono { font-family: "JetBrainsMono", monospace; font-weight: 500; font-size: 30px; color: #a9adb5; white-space: nowrap; }
+        .j-big { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; font-size: 168px; letter-spacing: -0.05em; line-height: 1; white-space: nowrap; }
+        .j-note { display: flex; align-items: center; gap: 0.5em; font-weight: 500; color: #a9adb5; white-space: nowrap; }
+        .j-note .j-gk { width: 1.25em; height: 1.25em; flex: none; }
+
+        /* Solana Seeker: real frame from the press render, recorded screen under the glass */
+        .j-dev { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .j-glow { position: absolute; left: -420px; top: 200px; width: 1948px; height: 1900px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.13), rgba(212, 255, 0, 0)); }
+        .j-screen { position: absolute; left: 72px; top: 64px; width: 964px; height: 2145px; border-radius: 104px; overflow: hidden; background: #000000; }
+        .j-scr { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; transform: scale(0.803333); transform-origin: 0 0; }
+        .j-shot { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; display: block; }
+        .j-frame { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .j-cam { position: absolute; left: 543px; top: 99px; width: 26px; height: 26px; border-radius: 50%; background: #000000; box-shadow: inset 0 0 0 4px #12181b; }
+        .j-tap { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; background: rgba(255, 255, 255, 0.3); border: 4px solid rgba(255, 255, 255, 0.9); }
+        .j-rip { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.7); }
+        .j-ring { position: absolute; border-radius: 44px; border: 8px solid #ff453a; }
+
+        .j3-card { position: absolute; top: 300px; height: 560px; background: #0e0e11; border: 2px solid #26262c; border-radius: 34px; padding: 40px 40px; }
+        #j3-B { left: 520px; width: 680px; }
+        #j3-C { left: 1330px; width: 470px; padding: 36px 30px; }
+        #j3-Bt { font-size: 58px; margin-bottom: 30px; }
+        .j3-line { font-size: 32px; font-weight: 500; color: #c9ccd2; margin-bottom: 18px; white-space: nowrap; }
+        #j3-steps { position: absolute; left: 40px; top: 140px; }
+        .j3-step { display: flex; gap: 22px; align-items: baseline; font-size: 32px; font-weight: 600; margin-bottom: 26px; white-space: nowrap; }
+        .j3-step .j-m { color: #d4ff00; font-size: 30px; }
+        #j3-Ct { display: flex; align-items: center; gap: 14px; font-family: "SpaceGrotesk", sans-serif; font-weight: 700; font-size: 44px; letter-spacing: -0.03em; margin-bottom: 26px; }
+        #j3-Ct .j-gk { width: 1.1em; height: 1.1em; }
+        .j3-ep { margin-bottom: 14px; }
+        .j3-ep .j-m { font-size: 28px; color: #d4ff00; }
+        .j3-ep .j3-lab { font-size: 28px; color: #a9adb5; white-space: nowrap; }
+        #j3-Alab { left: 120px; top: 872px; width: 330px; text-align: center; font-size: 36px; font-weight: 600; }
+        #j3-Akey { left: 120px; top: 924px; width: 330px; text-align: center; font-size: 30px; }
+        .j3-wire { position: absolute; top: 578px; height: 4px; background: #33343a; }
+        #j3-w1 { left: 452px; width: 64px; }
+        #j3-w2 { left: 1204px; width: 122px; }
+        .j3-pk { position: absolute; top: 572px; width: 16px; height: 16px; border-radius: 50%; background: #d4ff00; }
+        #j3-h { left: 120px; top: 120px; font-size: 72px; }
+      </style>
+
+      <div id="root" data-composition-id="j3-engine" data-width="1920" data-height="1080">
+        <div id="j3-dev" class="j-dev" data-layout-allow-overflow data-layout-allow-overlap>
+          <div class="j-glow" data-layout-ignore></div>
+          <div class="j-screen">
+            <div class="j-scr">
+              <img class="j-shot" src="assets/images/still-home.png" alt="FairMark Home on Solana Seeker" />
+            </div>
+          </div>
+          <img class="j-frame" src="assets/images/seeker-frame.png" alt="" />
+          <div class="j-cam"></div>
+        </div>
+        <div id="j3-Alab" class="j-abs">FairMark app</div>
+        <div id="j3-Akey" class="j-abs j-m j-acid">0 API keys inside</div>
+        <div id="j3-w1" class="j3-wire"></div><div id="j3-w2" class="j3-wire"></div>
+        <div id="j3-p1" class="j3-pk"></div><div id="j3-p2" class="j3-pk"></div>
+        <div id="j3-B" class="j3-card">
+          <div id="j3-Bt" class="j-h">fairmark.trade</div>
+          <div id="j3-lines">
+            <div class="j3-line">Hono proxy behind Cloudflare TLS</div>
+            <div class="j3-line">Cached, stale-while-revalidate</div>
+            <div class="j3-line j-acid">CoinGecko key stays here</div>
+          </div>
+          <div id="j3-steps"><div id="j3-st1" class="j3-step"><span class="j-m">1</span><span>Weight venues by open interest</span></div><div id="j3-st2" class="j3-step"><span class="j-m">2</span><span>Trim outliers to one fair price</span></div><div id="j3-st3" class="j3-step"><span class="j-m">3</span><span>Drop wash-volume traps</span></div><div id="j3-st4" class="j3-step"><span class="j-m">4</span><span>Rank mints by cost after slippage</span></div></div>
+        </div>
+        <div id="j3-C" class="j3-card">
+          <div id="j3-Ct"><svg class="j-gk" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#FFE866"/><path d="M16 54c1-13 5-25 13-32 7-6 18-5 22 1 3 5 1 11-5 14-5 2-10 2-13 5-2 3-3 8-4 13z" fill="#4BCC00"/><path d="M29 22c-6 4-10 13-11 26l4 2c2-11 6-18 11-22 3-2 7-3 10-3-4-4-10-5-14-3z" fill="#35AF00"/><circle cx="37" cy="27" r="4.2" fill="#FFFFFF"/><circle cx="38.2" cy="26.6" r="2.1" fill="#0D1217"/></svg>CoinGecko API</div>
+          <div id="j3-ep1" class="j3-ep"><div class="j-m">/rwas/markets</div><div class="j3-lab">Tokenized stocks</div></div><div id="j3-ep2" class="j3-ep"><div class="j-m">/derivatives</div><div class="j3-lab">Perp venues, open interest</div></div><div id="j3-ep3" class="j3-ep"><div class="j-m">/onchain/…/token_price</div><div class="j3-lab">On-chain prices</div></div><div id="j3-ep4" class="j3-ep"><div class="j-m">/onchain/…/pools</div><div class="j3-lab">Pool depth</div></div><div id="j3-ep5" class="j3-ep"><div class="j-m">/onchain/…/info</div><div class="j3-lab">GT score, authorities, top 10</div></div>
+        </div>
+        <div id="j3-h" class="j-abs j-h">
+          <div id="j3-h0" class="j-abs" style="left: 0; top: 0">Every call goes through our server.</div><div id="j3-h1" class="j-abs" style="left: 0; top: 0">Five kinds of CoinGecko data.</div><div id="j3-h2" class="j-abs" style="left: 0; top: 0">One fair price per stock.</div>
+        </div>
+      </div>
+
+      <script>
+        const SS = 964 / 1200;
+        // Device pose: put screen point (sx, sy) at frame point (fx, fy) at device scale k
+        const pose = (k, sy, fy, sx = 600, fx = 1390) => ({ scale: k, x: fx - k * (72 + sx * SS), y: fy - k * (64 + sy * SS) });
+        const tap = (id, t) => {
+          tl.fromTo(id, { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.14, ease: "power2.out", immediateRender: false }, t - 0.14);
+          tl.to(id, { scale: 0.82, duration: 0.07, ease: "power2.in" }, t);
+          tl.fromTo(id + "-r", { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 2.3, duration: 0.45, ease: "power2.out", immediateRender: false }, t);
+          tl.to(id, { opacity: 0, duration: 0.22, ease: "power1.out" }, t + 0.1);
+        };
+        const swipe = (id, t, dy, d) => {
+          tl.fromTo(id, { opacity: 0, scale: 1.4, y: 0 }, { opacity: 1, scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, t - 0.12);
+          tl.to(id, { y: dy, duration: d, ease: "power1.inOut" }, t);
+          tl.to(id, { opacity: 0, duration: 0.2, ease: "power1.out" }, t + d);
+        };
+        // Callout block: rises in at t, leaves at t2
+        const show = (sel, t, t2) => {
+          gsap.set(sel, { opacity: 0 });
+          tl.fromTo(sel, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.32, ease: "power3.out", immediateRender: false }, t);
+          if (t2 !== undefined) tl.to(sel, { opacity: 0, y: -14, duration: 0.24, ease: "power2.in" }, t2 - 0.24);
+        };
+        const tl = gsap.timeline({ paused: true });
+
+        gsap.set("#j3-dev", { transformOrigin: "0 0", ...pose(0.25, 1335, 580, 600, 285) });
+        gsap.set("#j3-p1, #j3-p2", { opacity: 0, left: 0 });
+        gsap.set("#j3-B, #j3-C, #j3-Akey, .j3-step, #j3-w1, #j3-w2", { opacity: 0 });
+        gsap.set(".j3-ep", { opacity: 0.25 });
+        tl.fromTo("#j3-dev, #j3-Alab", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, 0);
+        show("#j3-h0", 0.12, 9.0);
+        show("#j3-h1", 9.12, 21.08);
+        show("#j3-h2", 21.2, 32.16);
+        tl.fromTo("#j3-C", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out", immediateRender: false }, 1.69);
+        tl.fromTo("#j3-w1, #j3-w2", { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, transformOrigin: "0 50%", duration: 0.3, ease: "power2.out", immediateRender: false }, 3.44);
+        tl.fromTo("#j3-B", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out", immediateRender: false }, 3.44);
+        tl.fromTo("#j3-Akey", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 5.27);
+        tl.fromTo("#j3-ep1", { opacity: 0.25, x: 16 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 11.03);
+        tl.fromTo("#j3-ep2", { opacity: 0.25, x: 16 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 11.77);
+        tl.fromTo("#j3-ep3", { opacity: 0.25, x: 16 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 12.79);
+        tl.fromTo("#j3-ep4", { opacity: 0.25, x: 16 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 14.19);
+        tl.fromTo("#j3-ep5", { opacity: 0.25, x: 16 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 15.77);
+        // The engine: server card swaps its lines for the four steps, each on its spoken word
+        tl.to("#j3-lines", { opacity: 0, y: -12, duration: 0.24, ease: "power2.in" }, 20.98);
+        tl.fromTo("#j3-st1", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 21.8);
+        tl.fromTo("#j3-st2", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 24.22);
+        tl.fromTo("#j3-st3", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 25.58);
+        tl.fromTo("#j3-st4", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 26.94);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 3.84);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 4.14);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 4.54);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 4.94);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 5.44);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 5.74);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 6.14);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 6.54);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 7.04);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 7.34);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 7.74);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 8.14);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 8.64);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 8.94);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 9.34);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 9.74);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 10.24);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 10.54);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 10.94);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 11.34);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 11.84);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 12.14);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 12.54);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 12.94);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 13.44);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 13.74);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 14.14);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 14.54);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 15.04);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 15.34);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 15.74);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 16.14);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 16.64);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 16.94);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 17.34);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 17.74);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 18.24);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 18.54);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 18.94);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 19.34);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 19.84);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 20.14);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 20.54);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 20.94);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 21.44);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 21.74);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 22.14);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 22.54);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 23.04);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 23.34);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 23.74);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 24.14);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 24.64);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 24.94);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 25.34);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 25.74);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 26.24);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 26.54);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 26.94);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 27.34);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 27.84);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 28.14);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 28.54);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 28.94);
+        tl.fromTo("#j3-p1", { x: 452, opacity: 1 }, { x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 29.44);
+        tl.fromTo("#j3-p2", { x: 1204, opacity: 1 }, { x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 29.74);
+        tl.fromTo("#j3-p2", { x: 1310, opacity: 1 }, { x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }, 30.14);
+        tl.fromTo("#j3-p1", { x: 500, opacity: 1 }, { x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, 30.54);
+        window.__timelines["j3-engine"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

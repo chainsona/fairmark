@@ -1,0 +1,129 @@
+{
+  "title": "FairMark judge's cut",
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "voice": {
+    "preset": "elevenlabs",
+    "voice": "Brian",
+    "pronounce": {
+      "FairMark": "Fair Mark"
+    }
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 9.4,
+      "action": "Thumbnail frame: lockup, hook line, $45.25 vs $57.99, Seeker on the guardrail sheet",
+      "narration": "On Monday night, after Wall Street closed, Circle stock on Solana sold for forty-five dollars on one token, and fifty-eight on another."
+    },
+    {
+      "id": "same",
+      "start": 9.4,
+      "end": 15.48,
+      "action": "Four CRCL mints as a ledger, CRCLON floods crimson, +28%",
+      "narration": "Same company. Same ticker. Pick the wrong one, and you pay twenty-eight percent more."
+    },
+    {
+      "id": "intro",
+      "start": 15.48,
+      "end": 21.88,
+      "action": "Seeker rises with the live Home screen, CRCL spotlight",
+      "narration": "FairMark runs on the Solana Seeker, and shows you the real price before you swap."
+    },
+    {
+      "id": "consensus",
+      "start": 21.88,
+      "end": 30.92,
+      "action": "Tap Reconcile & Swap, CRCL consensus: 59 venues, mark $45.29",
+      "narration": "Tap a stock. FairMark pulls fifty-nine trading venues from the CoinGecko API, and boils them down to one fair price."
+    },
+    {
+      "id": "collision",
+      "start": 30.92,
+      "end": 39.52,
+      "action": "Tap Details: 4 issuers use crcl",
+      "narration": "Four issuers sell a token called C R C L. FairMark flags the clash, so you know which one you are buying."
+    },
+    {
+      "id": "ranked",
+      "start": 39.52,
+      "end": 50.92,
+      "action": "Scroll to ranked mints: #1 CRCLX -8.8 bps, #2 CRCLON +2803.3 bps",
+      "narration": "Then it ranks every Solana token against that fair price. Number one sits within a tenth of a percent. Number two, from Ondo, is twenty-eight percent above it."
+    },
+    {
+      "id": "guardrail",
+      "start": 50.92,
+      "end": 61.52,
+      "action": "Tap CRCLON, Review Risk, guardrail sheet: ~$28.12 per $100, 67.58% impact",
+      "narration": "Tap the expensive one, and FairMark steps in. The overpay guardrail shows twenty-eight dollars of extra cost per hundred, and a sixty-eight percent price impact."
+    },
+    {
+      "id": "switch",
+      "start": 61.52,
+      "end": 72.52,
+      "action": "Tap Switch to #1: $50 -> 1.1050 CRCLX, +$14.06 saved",
+      "narration": "One tap switches to number one. Same fifty dollars, twenty-eight percent more shares, about fourteen dollars saved. Confirm hands the trade to Seed Vault to sign."
+    },
+    {
+      "id": "traps",
+      "start": 72.52,
+      "end": 84.52,
+      "action": "Scroll to Traps Excluded (9): Helix $5101 OI vs $0.27M vol",
+      "narration": "Some venues fake their volume, like a quarter million dollars traded on five thousand dollars of open interest. FairMark drops them from the price: nine for Circle that night."
+    },
+    {
+      "id": "proxy",
+      "start": 84.52,
+      "end": 93.52,
+      "action": "Diagram: Seeker app -> fairmark.trade proxy -> CoinGecko API; key stays on the server",
+      "narration": "Under the hood, every CoinGecko call runs through our own server at fairmark dot trade. No API key ships inside the app."
+    },
+    {
+      "id": "sources",
+      "start": 93.52,
+      "end": 105.6,
+      "action": "Endpoints light up one by one",
+      "narration": "It reads tokenized stock markets, derivatives, on-chain prices, pool depth, and token safety: G T score, mint and freeze authority, and top holders."
+    },
+    {
+      "id": "engine",
+      "start": 105.6,
+      "end": 115.68,
+      "action": "Engine steps: OI weight, trimmed median, trap filter, mint ranking",
+      "narration": "The engine weights each venue by open interest, trims the outliers, drops the traps, and ranks every Solana token by real cost after slippage."
+    },
+    {
+      "id": "share",
+      "start": 115.68,
+      "end": 126.68,
+      "action": "Share a raw mint -> Share sheet -> FairMark -> NVDA ranked mints",
+      "narration": "And it lives on the phone. See a token address on X or Telegram? Share it to FairMark, and the ranked list opens."
+    },
+    {
+      "id": "markets",
+      "start": 126.68,
+      "end": 133.08,
+      "action": "Markets tab, Stocks filter, scroll",
+      "narration": "Markets lists tokenized stocks, E T Fs and commodities, sorted by volume."
+    },
+    {
+      "id": "pass",
+      "start": 133.08,
+      "end": 143.48,
+      "action": "Seeker Pass: soona.skr, SGT verified, Hide masks balances",
+      "narration": "Connect with Seed Vault, and FairMark reads your dot S K R name, checks your Seeker Genesis Token, and hides your balances with one tap."
+    },
+    {
+      "id": "close",
+      "start": 143.48,
+      "end": 149.98,
+      "action": "End card: F. lockup, See the real price., fairmark.trade, repo, Data by Coingecko API",
+      "narration": "FairMark. See the real price, before you swap."
+    }
+  ]
+}

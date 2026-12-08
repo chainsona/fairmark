@@ -11,3 +11,9 @@ node_modules/
 shared/music/*.wav
 shared/music/*.beats.json
 shared/music/*.wav.json
+# Judge's cut: raw Seeker footage (personal wallet on screen) and media rebuilt by judges-cut/build.py
+judges-cut/footage/*.mp4
+judges-cut/assets/clips/
+judges-cut/assets/phone-*.mp4
+judges-cut/assets/voiceover.takes/
+judges-cut/assets/voiceover.wav

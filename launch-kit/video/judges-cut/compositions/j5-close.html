@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "SpaceGrotesk"; src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Regular.ttf") format("truetype"); font-weight: 400; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype"); font-weight: 600; }
+        @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype"); font-weight: 700; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Medium.ttf") format("truetype"); font-weight: 500; }
+        @font-face { font-family: "JetBrainsMono"; src: url("assets/fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; }
+        #root { position: absolute; inset: 0; overflow: hidden; font-family: "PlusJakartaSans", sans-serif; color: #ffffff; }
+        .j-abs { position: absolute; }
+        .j-h { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; letter-spacing: -0.035em; line-height: 0.98; white-space: nowrap; }
+        .j-m { font-family: "JetBrainsMono", monospace; font-weight: 500; white-space: nowrap; }
+        .j-acid { color: #d4ff00; }
+        .j-red { color: #ff453a; }
+        .j-gray { color: #a9adb5; }
+        .j-sub { font-size: 38px; font-weight: 500; color: #c9ccd2; white-space: nowrap; }
+        .j-mono { font-family: "JetBrainsMono", monospace; font-weight: 500; font-size: 30px; color: #a9adb5; white-space: nowrap; }
+        .j-big { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; font-size: 168px; letter-spacing: -0.05em; line-height: 1; white-space: nowrap; }
+        .j-note { display: flex; align-items: center; gap: 0.5em; font-weight: 500; color: #a9adb5; white-space: nowrap; }
+        .j-note .j-gk { width: 1.25em; height: 1.25em; flex: none; }
+
+        /* Solana Seeker: real frame from the press render, recorded screen under the glass */
+        .j-dev { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .j-glow { position: absolute; left: -420px; top: 200px; width: 1948px; height: 1900px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.13), rgba(212, 255, 0, 0)); }
+        .j-screen { position: absolute; left: 72px; top: 64px; width: 964px; height: 2145px; border-radius: 104px; overflow: hidden; background: #000000; }
+        .j-scr { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; transform: scale(0.803333); transform-origin: 0 0; }
+        .j-shot { position: absolute; left: 0; top: 0; width: 1200px; height: 2670px; display: block; }
+        .j-frame { position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }
+        .j-cam { position: absolute; left: 543px; top: 99px; width: 26px; height: 26px; border-radius: 50%; background: #000000; box-shadow: inset 0 0 0 4px #12181b; }
+        .j-tap { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; background: rgba(255, 255, 255, 0.3); border: 4px solid rgba(255, 255, 255, 0.9); }
+        .j-rip { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.7); }
+        .j-ring { position: absolute; border-radius: 44px; border: 8px solid #ff453a; }
+
+        #j5-lock { left: 0; top: 268px; width: 1920px; display: flex; justify-content: center; align-items: center; gap: 24px; }
+        #j5-mark { width: 124px; height: 124px; flex: none; overflow: visible; }
+        #j5-word { font-family: "SpaceGrotesk", sans-serif; font-weight: 700; font-size: 100px; letter-spacing: 0.12em; line-height: 1; }
+        #j5-tag { left: 0; top: 452px; width: 1920px; text-align: center; font-size: 112px; }
+        #j5-pillrow { left: 0; top: 640px; width: 1920px; display: flex; justify-content: center; }
+        #j5-pill { background: #ffffff; color: #000000; border-radius: 999px; padding: 0.42em 1.15em; font-weight: 600; font-size: 46px; white-space: nowrap; }
+        #j5-repo { left: 0; top: 774px; width: 1920px; text-align: center; font-size: 32px; color: #c9ccd2; }
+        #j5-row { left: 0; top: 842px; width: 1920px; display: flex; justify-content: center; font-size: 30px; }
+      </style>
+
+      <div id="root" data-composition-id="j5-close" data-width="1920" data-height="1080">
+        <div id="j5-lock" class="j-abs"><svg id="j5-mark" viewBox="0 0 256 256" aria-hidden="true"><path id="j5-f" fill="#FFFFFF" d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z"/><circle id="j5-dot" cx="178" cy="196" r="26" fill="#D4FF00"/></svg>
+          <div id="j5-wclip"><div id="j5-word" data-var-text="brandName">FAIRMARK</div></div>
+        </div>
+        <div id="j5-tag" class="j-abs j-h"><div class="j5-tw">See the <span class="j-acid">real</span> <span class="j-acid">price.</span></div></div>
+        <div id="j5-pillrow" class="j-abs"><div id="j5-pill" data-var-text="ctaUrl">fairmark.trade</div></div>
+        <div id="j5-repo" class="j-abs j-m">github.com/chainsona/fairmark</div>
+        <div id="j5-row" class="j-abs"><div id="j5-attr" class="j-note"><svg class="j-gk" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#FFE866"/><path d="M16 54c1-13 5-25 13-32 7-6 18-5 22 1 3 5 1 11-5 14-5 2-10 2-13 5-2 3-3 8-4 13z" fill="#4BCC00"/><path d="M29 22c-6 4-10 13-11 26l4 2c2-11 6-18 11-22 3-2 7-3 10-3-4-4-10-5-14-3z" fill="#35AF00"/><circle cx="37" cy="27" r="4.2" fill="#FFFFFF"/><circle cx="38.2" cy="26.6" r="2.1" fill="#0D1217"/></svg>Data by Coingecko API</div></div>
+      </div>
+
+      <script>
+        const SS = 964 / 1200;
+        // Device pose: put screen point (sx, sy) at frame point (fx, fy) at device scale k
+        const pose = (k, sy, fy, sx = 600, fx = 1390) => ({ scale: k, x: fx - k * (72 + sx * SS), y: fy - k * (64 + sy * SS) });
+        const tap = (id, t) => {
+          tl.fromTo(id, { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.14, ease: "power2.out", immediateRender: false }, t - 0.14);
+          tl.to(id, { scale: 0.82, duration: 0.07, ease: "power2.in" }, t);
+          tl.fromTo(id + "-r", { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 2.3, duration: 0.45, ease: "power2.out", immediateRender: false }, t);
+          tl.to(id, { opacity: 0, duration: 0.22, ease: "power1.out" }, t + 0.1);
+        };
+        const swipe = (id, t, dy, d) => {
+          tl.fromTo(id, { opacity: 0, scale: 1.4, y: 0 }, { opacity: 1, scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, t - 0.12);
+          tl.to(id, { y: dy, duration: d, ease: "power1.inOut" }, t);
+          tl.to(id, { opacity: 0, duration: 0.2, ease: "power1.out" }, t + d);
+        };
+        // Callout block: rises in at t, leaves at t2
+        const show = (sel, t, t2) => {
+          gsap.set(sel, { opacity: 0 });
+          tl.fromTo(sel, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.32, ease: "power3.out", immediateRender: false }, t);
+          if (t2 !== undefined) tl.to(sel, { opacity: 0, y: -14, duration: 0.24, ease: "power2.in" }, t2 - 0.24);
+        };
+        const tl = gsap.timeline({ paused: true });
+
+        gsap.set("#j5-f", { y: -70, opacity: 0 });
+        gsap.set("#j5-dot", { scale: 0, svgOrigin: "178 196" });
+        gsap.set("#j5-wclip", { clipPath: "inset(0% 100% 0% 0%)" });
+        gsap.set(".j5-tw, #j5-repo, #j5-attr", { opacity: 0, y: 24 });
+        gsap.set("#j5-pill", { opacity: 0, scale: 0.9, transformOrigin: "50% 50%" });
+        tl.to("#j5-f", { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 0);
+        tl.to("#j5-dot", { scale: 1, duration: 0.22, ease: "back.out(2.4)" }, 0.06);
+        tl.to("#j5-wclip", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.38, ease: "power3.out" }, 0.22);
+        tl.to(".j5-tw", { opacity: 1, y: 0, duration: 0.24, ease: "power3.out" }, 1.37);
+        tl.to("#j5-pill", { opacity: 1, scale: 1, duration: 0.24, ease: "expo.out" }, 1.97);
+        tl.to("#j5-repo", { opacity: 1, y: 0, duration: 0.24, ease: "power3.out" }, 2.27);
+        tl.to("#j5-attr", { opacity: 1, y: 0, duration: 0.24, ease: "power3.out" }, 2.47);
+        window.__timelines["j5-close"] = tl;
+      </script>
+    </template>
+  </body>
+</html>
