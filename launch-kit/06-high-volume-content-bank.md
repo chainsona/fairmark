@@ -81,7 +81,7 @@ Here is how FairMark calls 10+ @coingecko_api Analyst Pro endpoints on Solana Se
 • TTL caching + zero idle polling (465K/500K credits intact)
 • Server-side fake-OI filtering, 1g/1oz scale guard & .skr/SGT/SKR PDA resolution
 
-Public code: https://github.com/chainsona/fairmark
+Public code: https://github.com/fairmarktrade/fairmark
 ```
 
 ### Hook #5 — Friday 4pm ET Pre-Weekend Warning
@@ -147,7 +147,7 @@ Full demo thread drops tomorrow.
 
 FairMark is a native Solana Seeker terminal that benchmarks every competing SPL mint against 69+ live CoinGecko venues, strips fake-OI wash exchanges, and executes 1-tap swaps via Seed Vault.
 
-Public repo & free Seeker APK: github.com/chainsona/fairmark
+Public repo & free Seeker APK: github.com/fairmarktrade/fairmark
 Data by CoinGecko API.
 #solana #solanaseeker #rwa #tokenizedstocks #defi #coingecko
 ```
@@ -166,7 +166,7 @@ So we built FairMark — a native Android pre-trade execution terminal for Solan
 → Ranks every competing Solana SPL mint by net edge, pool depth, and on-chain safety flags
 → Executes verified swaps in one tap through Jupiter V0 and Seeker Seed Vault
 
-v1.0.0 is public on GitHub and submitted to the Solana dApp Store: https://github.com/chainsona/fairmark
+v1.0.0 is public on GitHub and submitted to the Solana dApp Store: https://github.com/fairmarktrade/fairmark
 Data by CoinGecko API.
 ```
 
@@ -183,7 +183,7 @@ Pulling 69+ live derivative venues and Solana on-chain pools via CoinGecko API:
 - On $CRCL over the weekend, CRCLX (-8.2 bps) vs CRCLON (+3,618 bps) was a $36.26 difference per $100.
 - We also caught 6 perp venues reporting $34M+ in 24h volume on <$3K open interest (which poisons naive averages) and a 1-gram gold token ($VNXAU) looking like a "-96% discount" vs 1-oz gold ($XAU).
 
-I turned the whole engine into a native Solana Seeker app (FairMark) that ranks every SPL mint before you route via Jupiter + Seed Vault. Source + standalone APK are public if anyone wants to inspect the math or test on Seeker: https://github.com/chainsona/fairmark (live spread API: https://fairmark.trade).
+I turned the whole engine into a native Solana Seeker app (FairMark) that ranks every SPL mint before you route via Jupiter + Seed Vault. Source + standalone APK are public if anyone wants to inspect the math or test on Seeker: https://github.com/fairmarktrade/fairmark (live spread API: https://fairmark.trade).
 
 Data by CoinGecko API; consensus marks & rankings computed by FairMark.
 ```
@@ -195,5 +195,5 @@ Built FairMark — native pre-trade terminal for tokenized stocks on Solana Seek
 
 69+ CoinGecko venues -> fake-OI wash filter -> ranks every competing SPL mint ($NVDA, $TSLA, $CRCL, $XAU) -> 1-tap Jupiter V0 swap via Seed Vault.
 
-Caught a +2,755 bps ($27.50/$100) Sunday NVDA gap across 4 issuers. Public APK + v1.0.0 submitted to Solana dApp Store: https://github.com/chainsona/fairmark
+Caught a +2,755 bps ($27.50/$100) Sunday NVDA gap across 4 issuers. Public APK + v1.0.0 submitted to Solana dApp Store: https://github.com/fairmarktrade/fairmark
 ```

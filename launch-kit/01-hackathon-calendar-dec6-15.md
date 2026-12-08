@@ -3,8 +3,8 @@
 Account: **`@chainsona`** · Track: **Long Tail — Seeker Mobile Apps with Coingecko Data** (deadline **Tue Dec 15, 23:59 UTC**).
 
 Live verified links (ready to paste):
-- **Public Repo:** `https://github.com/chainsona/fairmark`
-- **Installable Seeker APK (`v1.0.0`, `42.7 MB`):** `https://github.com/chainsona/fairmark/releases/tag/v1.0.0`
+- **Public Repo:** `https://github.com/fairmarktrade/fairmark`
+- **Installable Seeker APK (`v1.0.0`, `42.7 MB`):** `https://github.com/fairmarktrade/fairmark/releases/tag/v1.0.0`
 - **Solana dApp Store Release NFT:** `https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7`
 - **Live Hosted Proxy & Spread Terminal:** `https://fairmark.trade`
 
@@ -57,8 +57,8 @@ Consensus & rankings computed by FairMark · Data by @coingecko_api
 ```text
 Public repo + production-signed Seeker APK v1.0.0 are live today (and submitted to the Solana dApp Store):
 
-• Repo: https://github.com/chainsona/fairmark
-• APK: https://github.com/chainsona/fairmark/releases/tag/v1.0.0
+• Repo: https://github.com/fairmarktrade/fairmark
+• APK: https://github.com/fairmarktrade/fairmark/releases/tag/v1.0.0
 • Live proxy: https://fairmark.trade
 ```
 
@@ -68,7 +68,7 @@ Shipped FairMark v1.0.0 for the Long Tail Seeker Mobile Apps track!
 
 Pre-trade execution terminal comparing competing Solana tokenized-stock SPL mints against a fake-OI-filtered 69+ venue CoinGecko consensus mark, with 1-tap Seed Vault Jupiter swaps, .skr/SGT/staked SKR identity, Home Widget, Share Sheet, and Mainnet dApp Store submission (Release NFT 3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7).
 
-APK + source: https://github.com/chainsona/fairmark
+APK + source: https://github.com/fairmarktrade/fairmark
 Live proxy: https://fairmark.trade
 Data by CoinGecko API
 ```
@@ -227,7 +227,7 @@ FairMark v1.0.0 is public and ready to sideload on your @solanamobile Seeker ahe
 Zero setup needed — defaults to our live Analyst Pro proxy (fairmark.trade), or flip to Devnet in Seeker -> Network & Advanced for free Memo proof tests.
 
 Try it and tell us which tokenized stock mint surprised you most:
-https://github.com/chainsona/fairmark/releases/tag/v1.0.0
+https://github.com/fairmarktrade/fairmark/releases/tag/v1.0.0
 
 Data by @coingecko_api
 ```
@@ -293,8 +293,8 @@ Jupiter optimizes one mint. FairMark sits above @JupiterExchange so you pick the
 ```text
 Try FairMark on Solana Seeker today:
 
-• Installable APK (v1.0.0): https://github.com/chainsona/fairmark/releases/tag/v1.0.0
-• Source Code: https://github.com/chainsona/fairmark
+• Installable APK (v1.0.0): https://github.com/fairmarktrade/fairmark/releases/tag/v1.0.0
+• Source Code: https://github.com/fairmarktrade/fairmark
 • Live Proxy: https://fairmark.trade
 • dApp Store Release NFT: https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7
 • Superteam Submission: [HUMAN: SUPERTEAM_SUBMISSION_URL]

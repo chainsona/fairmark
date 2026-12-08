@@ -448,7 +448,7 @@ def s_close():
         </div>
         <div id="j5-tag" class="j-abs j-h">{lines(["See the [acid]real [acid]price."], "j5-tw")}</div>
         <div id="j5-pillrow" class="j-abs"><div id="j5-pill" data-var-text="ctaUrl">fairmark.trade</div></div>
-        <div id="j5-repo" class="j-abs j-m">github.com/chainsona/fairmark</div>
+        <div id="j5-repo" class="j-abs j-m">github.com/fairmarktrade/fairmark</div>
         <div id="j5-row" class="j-abs"><div id="j5-attr" class="j-note">{GECKO.format(c="j-gk")}Data by Coingecko API</div></div>"""
     script = f"""
         gsap.set("#j5-f", {{ y: -70, opacity: 0 }});

@@ -6,8 +6,8 @@ Status as of **Mon Dec 7, 2026**: infrastructure, public repository, production-
 
 ## 1. Completed Milestones (Already Live)
 
-- [x] **Public GitHub Repository:** `https://github.com/chainsona/fairmark` (`All Rights Reserved`, GPG-signed history, zero secrets)
-- [x] **GitHub Release `v1.0.0` APK (`42.7 MB`, `arm64-v8a`, `O=Soona` signed):** `https://github.com/chainsona/fairmark/releases/tag/v1.0.0`
+- [x] **Public GitHub Repository:** `https://github.com/fairmarktrade/fairmark` (`All Rights Reserved`, GPG-signed history, zero secrets)
+- [x] **GitHub Release `v1.0.0` APK (`42.7 MB`, `arm64-v8a`, `O=Soona` signed):** `https://github.com/fairmarktrade/fairmark/releases/tag/v1.0.0`
 - [x] **Live Hosted Proxy & Pages:** `https://fairmark.trade` (`/health`, `/privacy`, `/terms`, CoinGecko Analyst Pro active)
 - [x] **Solana dApp Store `v1.0.0` Submitted:** Mainnet Release NFT [`3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7`](https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7)
 - [x] **Promo v3 Motion Films Ready:** `launch-kit/video/fairmark-promo-v3-1080p.mp4` (`16:9`), `fairmark-promo-v3-vertical-9x16.mp4` (`9:16`), `fairmark-promo-v3-square-1x1.mp4` (`1:1`) + `launch-kit/video/thumbnails-v3/`
