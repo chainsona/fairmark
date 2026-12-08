@@ -93,14 +93,14 @@
     {
       "id": "pass",
       "start": 101.92,
-      "end": 112.32,
-      "action": "Seeker Pass: soona.skr, SGT verified, Hide masks balances",
-      "narration": "Connect with Seed Vault, and FairMark reads your dot S K R name, checks your Seeker Genesis Token, and hides your balances with one tap."
+      "end": 115.76,
+      "action": "Seeker Pass: soona.skr, SGT verified, Hide masks balances; push in on soona.skr, the builder's own Seeker",
+      "narration": "Connect with Seed Vault, and FairMark reads your dot S K R name, checks your Seeker Genesis Token, and hides your balances with one tap. That's soona dot S K R. Soona built FairMark on this phone."
     },
     {
       "id": "close",
-      "start": 112.32,
-      "end": 118.82,
+      "start": 115.76,
+      "end": 122.26,
       "action": "End card: F. lockup, See the real price., fairmark.trade, repo, Data by Coingecko API",
       "narration": "FairMark. See the real price, before you swap."
     }

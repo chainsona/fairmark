@@ -398,6 +398,8 @@ def s_app():
         (T["share"][0] + 0.3, 0.5, 1400, 540, 1.0),
         (T["markets"][0] + 0.3, 0.52, 1100, 540, 1.0),
         (T["pass"][0] + 1.6, 0.54, 1000, 540, 1.0),
+        # "That's soona dot S K R": push in on the builder's own Seeker Pass card
+        (word("pass", "That") - 0.15, 0.78, 700, 540, 1.1),
     ]
     W_ = word
     callouts = [
@@ -441,7 +443,8 @@ def s_close():
         #j5-pillrow { left: 0; top: 640px; width: 1920px; display: flex; justify-content: center; }
         #j5-pill { background: #ffffff; color: #000000; border-radius: 999px; padding: 0.42em 1.15em; font-weight: 600; font-size: 46px; white-space: nowrap; }
         #j5-repo { left: 0; top: 774px; width: 1920px; text-align: center; font-size: 32px; color: #c9ccd2; }
-        #j5-row { left: 0; top: 842px; width: 1920px; display: flex; justify-content: center; font-size: 30px; }"""
+        #j5-by { left: 0; top: 830px; width: 1920px; text-align: center; font-size: 32px; color: #c9ccd2; }
+        #j5-row { left: 0; top: 898px; width: 1920px; display: flex; justify-content: center; font-size: 30px; }"""
     body = f"""
         <div id="j5-lock" class="j-abs">{F_MARK.format(c="", pid='id="j5-f" ', did='id="j5-dot" ').replace('<svg class=""', '<svg id="j5-mark"')}
           <div id="j5-wclip"><div id="j5-word" data-var-text="brandName">FAIRMARK</div></div>
@@ -449,12 +452,13 @@ def s_close():
         <div id="j5-tag" class="j-abs j-h">{lines(["See the [acid]real [acid]price."], "j5-tw")}</div>
         <div id="j5-pillrow" class="j-abs"><div id="j5-pill" data-var-text="ctaUrl">fairmark.trade</div></div>
         <div id="j5-repo" class="j-abs j-m">github.com/fairmarktrade/fairmark</div>
+        <div id="j5-by" class="j-abs" data-var-text="builtBy">Built by Soona · @chainsona</div>
         <div id="j5-row" class="j-abs"><div id="j5-attr" class="j-note">{GECKO.format(c="j-gk")}Data by Coingecko API</div></div>"""
     script = f"""
         gsap.set("#j5-f", {{ y: -70, opacity: 0 }});
         gsap.set("#j5-dot", {{ scale: 0, svgOrigin: "178 196" }});
         gsap.set("#j5-wclip", {{ clipPath: "inset(0% 100% 0% 0%)" }});
-        gsap.set(".j5-tw, #j5-repo, #j5-attr", {{ opacity: 0, y: 24 }});
+        gsap.set(".j5-tw, #j5-repo, #j5-by, #j5-attr", {{ opacity: 0, y: 24 }});
         gsap.set("#j5-pill", {{ opacity: 0, scale: 0.9, transformOrigin: "50% 50%" }});
         tl.to("#j5-f", {{ y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }}, 0);
         tl.to("#j5-dot", {{ scale: 1, duration: 0.22, ease: "back.out(2.4)" }}, 0.06);
@@ -462,7 +466,8 @@ def s_close():
         tl.to(".j5-tw", {{ opacity: 1, y: 0, duration: 0.24, ease: "power3.out" }}, {t_tag});
         tl.to("#j5-pill", {{ opacity: 1, scale: 1, duration: 0.24, ease: "expo.out" }}, {r(t_tag + 0.6)});
         tl.to("#j5-repo", {{ opacity: 1, y: 0, duration: 0.24, ease: "power3.out" }}, {r(t_tag + 0.9)});
-        tl.to("#j5-attr", {{ opacity: 1, y: 0, duration: 0.24, ease: "power3.out" }}, {r(t_tag + 1.1)});"""
+        tl.to("#j5-by", {{ opacity: 1, y: 0, duration: 0.24, ease: "power3.out" }}, {r(t_tag + 1.1)});
+        tl.to("#j5-attr", {{ opacity: 1, y: 0, duration: 0.24, ease: "power3.out" }}, {r(t_tag + 1.3)});"""
     return "j5-close", c0, c1, css, body, script, []
 
 
@@ -484,7 +489,8 @@ def index_html(scenes, taps):
   data-resolution="landscape"
   data-composition-variables='[
     {{"id":"brandName","type":"string","label":"Brand Name","default":"FAIRMARK"}},
-    {{"id":"ctaUrl","type":"string","label":"CTA URL","default":"fairmark.trade"}}
+    {{"id":"ctaUrl","type":"string","label":"CTA URL","default":"fairmark.trade"}},
+    {{"id":"builtBy","type":"string","label":"Built by","default":"Built by Soona · @chainsona"}}
   ]'
 >
   <head>

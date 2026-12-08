@@ -1713,232 +1713,316 @@
     {
       "beat": "pass",
       "word": "Connect",
-      "start": 102.12,
-      "end": 102.54,
+      "start": 102.16,
+      "end": 102.56,
       "heard": "Connect"
     },
     {
       "beat": "pass",
       "word": "with",
-      "start": 102.54,
-      "end": 102.81,
+      "start": 102.6,
+      "end": 102.85,
       "heard": "with"
     },
     {
       "beat": "pass",
       "word": "Seed",
-      "start": 102.81,
-      "end": 103.06,
+      "start": 102.85,
+      "end": 103.12,
       "heard": "Seed"
     },
     {
       "beat": "pass",
       "word": "Vault",
-      "start": 103.09,
-      "end": 103.47,
+      "start": 103.12,
+      "end": 103.53,
       "heard": "Vault"
     },
     {
       "beat": "pass",
       "word": "and",
-      "start": 103.49,
-      "end": 103.61,
+      "start": 103.58,
+      "end": 103.71,
       "heard": "and"
     },
     {
       "beat": "pass",
       "word": "FairMark",
-      "start": 103.61,
-      "end": 104.08,
+      "start": 103.71,
+      "end": 104.14,
       "heard": "Fairmark"
     },
     {
       "beat": "pass",
       "word": "reads",
-      "start": 104.19,
-      "end": 104.64,
+      "start": 104.25,
+      "end": 104.67,
       "heard": "reads"
     },
     {
       "beat": "pass",
       "word": "your",
-      "start": 104.64,
-      "end": 105.14,
+      "start": 104.73,
+      "end": 105.195,
       "heard": "your.SKR"
     },
     {
       "beat": "pass",
       "word": "dot",
-      "start": 105.14,
-      "end": 105.14,
+      "start": 105.195,
+      "end": 105.195,
       "heard": ""
     },
     {
       "beat": "pass",
       "word": "S",
-      "start": 105.14,
-      "end": 105.14,
+      "start": 105.195,
+      "end": 105.195,
       "heard": ""
     },
     {
       "beat": "pass",
       "word": "K",
-      "start": 105.14,
-      "end": 105.14,
+      "start": 105.195,
+      "end": 105.195,
       "heard": ""
     },
     {
       "beat": "pass",
       "word": "R",
-      "start": 105.14,
-      "end": 105.64,
+      "start": 105.195,
+      "end": 105.66,
       "heard": "your.SKR"
     },
     {
       "beat": "pass",
       "word": "name",
-      "start": 105.65,
-      "end": 106.07,
+      "start": 105.66,
+      "end": 106.15,
       "heard": "name"
     },
     {
       "beat": "pass",
       "word": "checks",
-      "start": 106.12,
-      "end": 106.48,
+      "start": 106.19,
+      "end": 106.36,
       "heard": "checks"
     },
     {
       "beat": "pass",
       "word": "your",
-      "start": 106.48,
-      "end": 106.73,
+      "start": 106.41,
+      "end": 106.58,
       "heard": "your"
     },
     {
       "beat": "pass",
       "word": "Seeker",
-      "start": 106.75,
-      "end": 107.13,
+      "start": 106.58,
+      "end": 106.85,
       "heard": "Seeker"
     },
     {
       "beat": "pass",
       "word": "Genesis",
-      "start": 107.18,
-      "end": 107.62,
+      "start": 106.89,
+      "end": 107.39,
       "heard": "Genesis"
     },
     {
       "beat": "pass",
       "word": "Token",
-      "start": 107.62,
-      "end": 107.99,
+      "start": 107.45,
+      "end": 108.0,
       "heard": "token"
     },
     {
       "beat": "pass",
       "word": "and",
-      "start": 108.04,
-      "end": 108.2,
+      "start": 108.0,
+      "end": 108.25,
       "heard": "and"
     },
     {
       "beat": "pass",
       "word": "hides",
-      "start": 108.2,
-      "end": 108.55,
+      "start": 108.25,
+      "end": 108.58,
       "heard": "hides"
     },
     {
       "beat": "pass",
       "word": "your",
-      "start": 108.55,
-      "end": 108.83,
+      "start": 108.77,
+      "end": 109.03,
       "heard": "your"
     },
     {
       "beat": "pass",
       "word": "balances",
-      "start": 108.83,
-      "end": 109.11,
+      "start": 109.14,
+      "end": 109.74,
       "heard": "balances"
     },
     {
       "beat": "pass",
       "word": "with",
-      "start": 109.53,
-      "end": 109.67,
+      "start": 109.75,
+      "end": 110.1,
       "heard": "with"
     },
     {
       "beat": "pass",
       "word": "one",
-      "start": 109.67,
-      "end": 109.88,
+      "start": 110.1,
+      "end": 110.36,
       "heard": "one"
     },
     {
       "beat": "pass",
       "word": "tap",
-      "start": 109.88,
-      "end": 110.29,
+      "start": 110.36,
+      "end": 110.91,
       "heard": "tap"
+    },
+    {
+      "beat": "pass",
+      "word": "That's",
+      "start": 110.97,
+      "end": 111.6,
+      "heard": "That's"
+    },
+    {
+      "beat": "pass",
+      "word": "soona",
+      "start": 111.6,
+      "end": 111.6,
+      "heard": ""
+    },
+    {
+      "beat": "pass",
+      "word": "dot",
+      "start": 111.6,
+      "end": 111.6,
+      "heard": ""
+    },
+    {
+      "beat": "pass",
+      "word": "S",
+      "start": 111.6,
+      "end": 111.6,
+      "heard": ""
+    },
+    {
+      "beat": "pass",
+      "word": "K",
+      "start": 111.6,
+      "end": 112.355,
+      "heard": "suna.skr"
+    },
+    {
+      "beat": "pass",
+      "word": "R",
+      "start": 112.355,
+      "end": 113.11,
+      "heard": "suna.skr"
+    },
+    {
+      "beat": "pass",
+      "word": "Soona",
+      "start": 113.22,
+      "end": 113.4,
+      "heard": "Suna"
+    },
+    {
+      "beat": "pass",
+      "word": "built",
+      "start": 113.46,
+      "end": 113.79,
+      "heard": "built"
+    },
+    {
+      "beat": "pass",
+      "word": "FairMark",
+      "start": 113.79,
+      "end": 114.31,
+      "heard": "Fairmark"
+    },
+    {
+      "beat": "pass",
+      "word": "on",
+      "start": 114.31,
+      "end": 114.62,
+      "heard": "on"
+    },
+    {
+      "beat": "pass",
+      "word": "this",
+      "start": 114.62,
+      "end": 114.74,
+      "heard": "this"
+    },
+    {
+      "beat": "pass",
+      "word": "phone",
+      "start": 114.72,
+      "end": 115.31,
+      "heard": "phone"
     },
     {
       "beat": "close",
       "word": "FairMark",
-      "start": 112.62,
-      "end": 113.76,
+      "start": 116.06,
+      "end": 117.2,
       "heard": "Fairmark"
     },
     {
       "beat": "close",
       "word": "See",
-      "start": 113.76,
-      "end": 114.01,
+      "start": 117.2,
+      "end": 117.45,
       "heard": "see"
     },
     {
       "beat": "close",
       "word": "the",
-      "start": 114.01,
-      "end": 114.26,
+      "start": 117.45,
+      "end": 117.7,
       "heard": "the"
     },
     {
       "beat": "close",
       "word": "real",
-      "start": 114.26,
-      "end": 114.54,
+      "start": 117.7,
+      "end": 117.98,
       "heard": "real"
     },
     {
       "beat": "close",
       "word": "price",
-      "start": 114.6,
-      "end": 114.81,
+      "start": 118.04,
+      "end": 118.25,
       "heard": "price"
     },
     {
       "beat": "close",
       "word": "before",
-      "start": 115.11,
-      "end": 115.53,
+      "start": 118.55,
+      "end": 118.97,
       "heard": "before"
     },
     {
       "beat": "close",
       "word": "you",
-      "start": 115.53,
-      "end": 115.78,
+      "start": 118.97,
+      "end": 119.22,
       "heard": "you"
     },
     {
       "beat": "close",
       "word": "swap",
-      "start": 115.78,
-      "end": 116.22,
+      "start": 119.22,
+      "end": 119.66,
       "heard": "swap"
     }
   ],
