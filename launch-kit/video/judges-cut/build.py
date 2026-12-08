@@ -1,4 +1,4 @@
-"""Generate the FairMark judge's cut (1920 x 1080, ~2:30) from the recorded Seeker footage.
+"""Generate the FairMark judge's cut (1920 x 1080, ~2:00) from the recorded Seeker footage.
 
     python3 launch-kit/video/judges-cut/beats.py       # storyboard.json (narration per beat)
     motiongen voice storyboard.json -o assets/voiceover.wav --retime
@@ -12,8 +12,8 @@ Edit this file and run it again; hand edits to the generated files are overwritt
 """
 from __future__ import annotations
 
-import hashlib
 import json
+import math
 import shutil
 import subprocess
 import sys
@@ -35,8 +35,8 @@ _sb = HERE / "storyboard.retimed.json"
 if not _sb.exists():
     _sb = HERE / "storyboard.json"
 TIMES = {b["id"]: (b["start"], b["end"]) for b in json.loads(_sb.read_text())["beats"]}
-DURATION = 150.0
 _last = BEATS[-1]["id"]
+DURATION = float(math.ceil(TIMES[_last][1]))  # the end card holds to the next whole second
 TIMES[_last] = (TIMES[_last][0], DURATION)
 WORDS = json.loads((HERE / "assets" / "voiceover.words.json").read_text())["words"]
 
@@ -201,6 +201,12 @@ def run(cmd):
     subprocess.run(cmd, check=True)
 
 
+def media_seconds(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                         capture_output=True, text=True)
+    return round(float(out.stdout.strip()), 3)
+
+
 def clip_frames(name):
     out = subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0",
                           "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0",
@@ -273,7 +279,7 @@ def touch_markup(prefix, touches):
     return "".join(html), "\n".join(js)
 
 
-def callout(cid, head=None, big=None, big_cls="", sub=None, mono=None, rows=None, extra=None):
+def callout(cid, head=None, big=None, big_cls="", sub=None, mono=None, rows=None, extra=None, label_rows=False):
     """Left-column block. Positions: head 250, big 470, sub 668, mono 728 (rows replace big)."""
     parts = []
     up = 0 if (big or rows) else 218  # no number: the lines sit right under the headline
@@ -283,7 +289,10 @@ def callout(cid, head=None, big=None, big_cls="", sub=None, mono=None, rows=None
         parts.append(f'<div id="{cid}-big" class="j-abs j-big {big_cls}" style="left: 112px; top: 452px">{big}</div>')
     if rows:
         for i, (txt, cls) in enumerate(rows):
-            parts.append(f'<div id="{cid}-r{i + 1}" class="j-abs j-m {cls}" style="left: 120px; top: {470 + i * 76}px; font-size: 44px">{txt}</div>')
+            if label_rows:  # words, not figures: Plus Jakarta 40 px
+                parts.append(f'<div id="{cid}-r{i + 1}" class="j-abs {cls}" style="left: 120px; top: {470 + i * 76}px; font-size: 40px; font-weight: 600">{txt}</div>')
+            else:
+                parts.append(f'<div id="{cid}-r{i + 1}" class="j-abs j-m {cls}" style="left: 120px; top: {470 + i * 76}px; font-size: 44px">{txt}</div>')
     if sub:
         parts.append(f'<div id="{cid}-sub" class="j-abs j-sub" style="left: 120px; top: {668 - up}px">{sub}</div>')
     if mono:
@@ -386,6 +395,9 @@ def s_app():
         (T["switch"][0] + 0.7, 0.58, 1560, 540, 1.0),
         (T["traps"][0] + 0.4, 0.55, 1350, 540, 1.0),
         (T["traps"][0] + 6.4, 0.55, 1250, 540, 1.0),
+        (T["share"][0] + 0.3, 0.5, 1400, 540, 1.0),
+        (T["markets"][0] + 0.3, 0.52, 1100, 540, 1.0),
+        (T["pass"][0] + 1.6, 0.54, 1000, 540, 1.0),
     ]
     W_ = word
     callouts = [
@@ -406,139 +418,16 @@ def s_app():
                       ("#j2g-big", W_("traps", "nine")), ("#j2g-sub", W_("traps", "nine"))],
             callout("j2g", head=["Fake volume,", "dropped"], big="9", sub="venues left out of the price",
                     rows=[("Helix (Futures)", ""), ("$5,101 OI vs $0.27M vol", "j-red")])),
-    ]
-    return phone_scene(2, "app", "app", poses, callouts)
-
-
-def s_engine():
-    _, c0, c1 = chapter("engine")
-    T = TIMES
-    w = lambda p, n=1, b="sources": r(word(b, p, n) - c0 - 0.07)  # noqa: E731
-    endpoints = [
-        ("/rwas/markets", "Tokenized stocks", w("markets")),
-        ("/derivatives", "Perp venues, open interest", w("derivatives")),
-        ("/onchain/…/token_price", "On-chain prices", w("on")),
-        ("/onchain/…/pools", "Pool depth", w("pool")),
-        ("/onchain/…/info", "GT score, authorities, top 10", w("safety")),
-    ]
-    steps = [
-        ("1", "Weight venues by open interest", r(word("engine", "weights") - c0 - 0.07)),
-        ("2", "Trim outliers to one fair price", r(word("engine", "trims") - c0 - 0.07)),
-        ("3", "Drop wash-volume traps", r(word("engine", "drops") - c0 - 0.07)),
-        ("4", "Rank mints by cost after slippage", r(word("engine", "ranks") - c0 - 0.07)),
-    ]
-    css = """
-        .j3-card { position: absolute; top: 300px; height: 560px; background: #0e0e11; border: 2px solid #26262c; border-radius: 34px; padding: 40px 40px; }
-        #j3-B { left: 520px; width: 680px; }
-        #j3-C { left: 1330px; width: 470px; padding: 36px 30px; }
-        #j3-Bt { font-size: 58px; margin-bottom: 30px; }
-        .j3-line { font-size: 32px; font-weight: 500; color: #c9ccd2; margin-bottom: 18px; white-space: nowrap; }
-        #j3-steps { position: absolute; left: 40px; top: 140px; }
-        .j3-step { display: flex; gap: 22px; align-items: baseline; font-size: 32px; font-weight: 600; margin-bottom: 26px; white-space: nowrap; }
-        .j3-step .j-m { color: #d4ff00; font-size: 30px; }
-        #j3-Ct { display: flex; align-items: center; gap: 14px; font-family: "SpaceGrotesk", sans-serif; font-weight: 700; font-size: 44px; letter-spacing: -0.03em; margin-bottom: 26px; }
-        #j3-Ct .j-gk { width: 1.1em; height: 1.1em; }
-        .j3-ep { margin-bottom: 14px; }
-        .j3-ep .j-m { font-size: 28px; color: #d4ff00; }
-        .j3-ep .j3-lab { font-size: 28px; color: #a9adb5; white-space: nowrap; }
-        #j3-Alab { left: 120px; top: 872px; width: 330px; text-align: center; font-size: 36px; font-weight: 600; }
-        #j3-Akey { left: 120px; top: 924px; width: 330px; text-align: center; font-size: 30px; }
-        .j3-wire { position: absolute; top: 578px; height: 4px; background: #33343a; }
-        #j3-w1 { left: 452px; width: 64px; }
-        #j3-w2 { left: 1204px; width: 122px; }
-        .j3-pk { position: absolute; top: 572px; width: 16px; height: 16px; border-radius: 50%; background: #d4ff00; }
-        #j3-h { left: 120px; top: 120px; font-size: 72px; }"""
-    ep_html = "".join(
-        f'<div id="j3-ep{i}" class="j3-ep"><div class="j-m">{p}</div><div class="j3-lab">{lab}</div></div>'
-        for i, (p, lab, _) in enumerate(endpoints, 1))
-    st_html = "".join(
-        f'<div id="j3-st{n}" class="j3-step"><span class="j-m">{n}</span><span>{txt}</span></div>' for n, txt, _ in steps)
-    dev_inner = '\n              <img class="j-shot" src="assets/images/still-home.png" alt="FairMark Home on Solana Seeker" />'
-    body = f"""{device("j3-dev", dev_inner)}
-        <div id="j3-Alab" class="j-abs">FairMark app</div>
-        <div id="j3-Akey" class="j-abs j-m j-acid">0 API keys inside</div>
-        <div id="j3-w1" class="j3-wire"></div><div id="j3-w2" class="j3-wire"></div>
-        <div id="j3-p1" class="j3-pk"></div><div id="j3-p2" class="j3-pk"></div>
-        <div id="j3-B" class="j3-card">
-          <div id="j3-Bt" class="j-h">fairmark.trade</div>
-          <div id="j3-lines">
-            <div class="j3-line">Hono proxy behind Cloudflare TLS</div>
-            <div class="j3-line">Cached, stale-while-revalidate</div>
-            <div class="j3-line j-acid">CoinGecko key stays here</div>
-          </div>
-          <div id="j3-steps">{st_html}</div>
-        </div>
-        <div id="j3-C" class="j3-card">
-          <div id="j3-Ct">{GECKO.format(c="j-gk")}CoinGecko API</div>
-          {ep_html}
-        </div>
-        <div id="j3-h" class="j-abs j-h">
-          <div id="j3-hA">Every call goes through our server.</div>
-        </div>"""
-    t_srv, t_key = r(word("proxy", "server") - c0 - 0.07), r(word("proxy", "No") - c0 - 0.07)
-    t_cg = r(word("proxy", "CoinGecko") - c0 - 0.07)
-    t_eng = r(TIMES["engine"][0] - c0)
-    pk = []
-    # data packets: app -> server -> CoinGecko and back, one round trip every 1.2 s
-    t = t_srv + 0.4
-    while t < c1 - c0 - 1.5:
-        pk.append(f'        tl.fromTo("#j3-p1", {{ x: 452, opacity: 1 }}, {{ x: 500, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }}, {r(t)});')
-        pk.append(f'        tl.fromTo("#j3-p2", {{ x: 1204, opacity: 1 }}, {{ x: 1310, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }}, {r(t + 0.3)});')
-        pk.append(f'        tl.fromTo("#j3-p2", {{ x: 1310, opacity: 1 }}, {{ x: 1204, opacity: 1, duration: 0.4, ease: "none", immediateRender: false }}, {r(t + 0.7)});')
-        pk.append(f'        tl.fromTo("#j3-p1", {{ x: 500, opacity: 1 }}, {{ x: 452, opacity: 1, duration: 0.3, ease: "none", immediateRender: false }}, {r(t + 1.1)});')
-        t += 1.6
-    script = f"""
-        gsap.set("#j3-dev", {{ transformOrigin: "0 0", ...pose(0.25, 1335, 580, 600, 285) }});
-        gsap.set("#j3-p1, #j3-p2", {{ opacity: 0, left: 0 }});
-        gsap.set("#j3-B, #j3-C, #j3-Akey, .j3-step, #j3-w1, #j3-w2", {{ opacity: 0 }});
-        gsap.set(".j3-ep", {{ opacity: 0.25 }});
-        tl.fromTo("#j3-dev, #j3-Alab", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }}, 0);
-        tl.fromTo("#j3-h", {{ opacity: 0, y: 24 }}, {{ opacity: 1, y: 0, duration: 0.3, ease: "power3.out", immediateRender: false }}, 0.1);
-        tl.fromTo("#j3-C", {{ opacity: 0, y: 30 }}, {{ opacity: 1, y: 0, duration: 0.35, ease: "power3.out", immediateRender: false }}, {t_cg});
-        tl.fromTo("#j3-w1, #j3-w2", {{ opacity: 0, scaleX: 0 }}, {{ opacity: 1, scaleX: 1, transformOrigin: "0 50%", duration: 0.3, ease: "power2.out", immediateRender: false }}, {t_srv});
-        tl.fromTo("#j3-B", {{ opacity: 0, y: 30 }}, {{ opacity: 1, y: 0, duration: 0.35, ease: "power3.out", immediateRender: false }}, {t_srv});
-        tl.fromTo("#j3-Akey", {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.3, ease: "power3.out", immediateRender: false }}, {t_key});
-{chr(10).join(f'        tl.fromTo("#j3-ep{i}", {{ opacity: 0.25, x: 16 }}, {{ opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }}, {tt});' for i, (_, _, tt) in enumerate(endpoints, 1))}
-        // The engine: server card swaps its lines for the four steps, each on its spoken word
-        tl.to("#j3-lines", {{ opacity: 0, y: -12, duration: 0.24, ease: "power2.in" }}, {r(t_eng - 0.1)});
-{chr(10).join(f'        tl.fromTo("#j3-st{n}", {{ opacity: 0, x: 20 }}, {{ opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }}, {tt});' for n, _, tt in steps)}
-{chr(10).join(pk)}"""
-    # headline per beat (one element, text swapped by beat)
-    heads = [("proxy", "Every call goes through our server."), ("sources", "Five kinds of CoinGecko data."),
-             ("engine", "One fair price per stock.")]
-    body = body.replace('<div id="j3-hA">Every call goes through our server.</div>',
-                        "".join(f'<div id="j3-h{i}" class="j-abs" style="left: 0; top: 0">{txt}</div>' for i, (_, txt) in enumerate(heads)))
-    hjs = []
-    for i, (bid, _) in enumerate(heads):
-        b0, b1 = TIMES[bid]
-        hjs.append(f'        show("#j3-h{i}", {r(b0 - c0 + 0.12)}, {r(b1 - c0) if bid != "engine" else r(c1 - c0 + 1)});')
-    script = script.replace('        tl.fromTo("#j3-h", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 0.1);\n',
-                            "\n".join(hjs) + "\n")
-    return "j3-engine", c0, c1, css, body, script, []
-
-
-def s_seeker():
-    T = TIMES
-    poses = [
-        (None, 0.5, 1400, 540, 0),
-        (T["markets"][0] + 0.3, 0.52, 1100, 540, 1.0),
-        (T["pass"][0] + 1.6, 0.54, 1000, 540, 1.0),
-    ]
-    callouts = [
-        blk("share", [("#j4a-h", None), ("#j4a-sub", word("share", "Telegram")), ("#j4a-mono", word("share", "Share"))],
+        blk("share", [("#j4a-h", None), ("#j4a-sub", W_("share", "Telegram")), ("#j4a-mono", W_("share", "Share"))],
             callout("j4a", head=["Share any", "Solana mint"], sub="from X, Telegram or any app", mono="Xsc9qv…9qEh  →  NVDA, 4 Solana mints")),
         blk("markets", [("#j4b-h", None), ("#j4b-sub", None)],
             callout("j4b", head=["Markets", "by volume"], sub="Stocks, ETFs and commodities")),
-        blk("pass", [("#j4c-h", None), ("#j4c-r1", word("pass", "Seed")), ("#j4c-r2", word("pass", "dot")),
-                     ("#j4c-r3", word("pass", "Seeker")), ("#j4c-r4", word("pass", "hides"))],
-            callout("j4c", head=["Built for", "[acid]Seeker"], rows=[("Seed Vault connect", ""), (".skr name", ""),
-                                                                    ("SGT verified", "j-acid"), ("Hide balances, one tap", "")])),
+        blk("pass", [("#j4c-h", None), ("#j4c-r1", W_("pass", "Seed")), ("#j4c-r2", W_("pass", "dot")),
+                     ("#j4c-r3", W_("pass", "Seeker")), ("#j4c-r4", W_("pass", "hides"))],
+            callout("j4c", head=["Built for", "[acid]Seeker"], label_rows=True,
+                    rows=[("Seed Vault connect", ""), (".skr name", ""), ("SGT verified", "j-acid"), ("Hide balances, one tap", "")])),
     ]
-    out = phone_scene(4, "seeker", "seeker", poses, callouts)
-    # rows in this scene are labels, not numbers: Plus Jakarta, 40 px
-    body = out[4].replace('class="j-abs j-m " style', 'class="j-abs" style').replace(
-        'class="j-abs j-m j-acid" style', 'class="j-abs j-acid" style').replace("font-size: 44px", "font-size: 40px; font-weight: 600")
-    return out[0], out[1], out[2], out[3], body, out[5], out[6]
+    return phone_scene(2, "app", "app", poses, callouts)
 
 
 def s_close():
@@ -616,10 +505,10 @@ def index_html(scenes, taps):
   <body>
     <div id="root" data-composition-id="{COMP_ID}" data-width="{W}" data-height="{H}" data-duration="{DURATION:g}">
       <div id="ground" data-layout-ignore></div>
-      <!-- Scenes (track 0): hook, app walkthrough, engine, Seeker-native, close -->{"".join(slots)}
+      <!-- Scenes (track 0): hook, product demo on the Seeker, close -->{"".join(slots)}
 
       <!-- Voice (track 1): ElevenLabs Brian, one take per beat (storyboard.retimed.json) -->
-      <audio id="voiceover" class="clip" src="assets/voiceover.wav" data-start="0" data-duration="{DURATION:g}" data-track-index="1" data-volume="1"></audio>
+      <audio id="voiceover" class="clip" src="assets/voiceover.wav" data-start="0" data-duration="{media_seconds(HERE / "assets" / "voiceover.wav")}" data-track-index="1" data-volume="1"></audio>
       <!-- Music bed (track 2): ElevenLabs Music, assets/music/plan.json, under the voice -->
       <audio id="music" class="clip" src="assets/music/bed.mp3" data-start="0" data-duration="{DURATION:g}" data-track-index="2" data-volume="0.2"></audio>
 
@@ -642,7 +531,7 @@ def main():
     for old in (HERE / "compositions").glob("*.html"):
         old.unlink()
     scenes, taps = [], []
-    for fn in (s_hook, s_app, s_engine, s_seeker, s_close):
+    for fn in (s_hook, s_app, s_close):
         cid, c0, c1, css, body, script, t = fn()
         (HERE / "compositions" / f"{cid}.html").write_text(scene_file(cid, css, body, script))
         scenes.append((cid, c0, c1))

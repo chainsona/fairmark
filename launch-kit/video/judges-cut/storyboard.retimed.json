@@ -77,51 +77,30 @@
       "narration": "Some venues fake their volume, like a quarter million dollars traded on five thousand dollars of open interest. FairMark drops them from the price: nine for Circle that night."
     },
     {
-      "id": "proxy",
-      "start": 84.52,
-      "end": 93.52,
-      "action": "Diagram: Seeker app -> fairmark.trade proxy -> CoinGecko API; key stays on the server",
-      "narration": "Under the hood, every CoinGecko call runs through our own server at fairmark dot trade. No API key ships inside the app."
-    },
-    {
-      "id": "sources",
-      "start": 93.52,
-      "end": 105.6,
-      "action": "Endpoints light up one by one",
-      "narration": "It reads tokenized stock markets, derivatives, on-chain prices, pool depth, and token safety: G T score, mint and freeze authority, and top holders."
-    },
-    {
-      "id": "engine",
-      "start": 105.6,
-      "end": 115.68,
-      "action": "Engine steps: OI weight, trimmed median, trap filter, mint ranking",
-      "narration": "The engine weights each venue by open interest, trims the outliers, drops the traps, and ranks every Solana token by real cost after slippage."
-    },
-    {
       "id": "share",
-      "start": 115.68,
-      "end": 126.68,
+      "start": 84.52,
+      "end": 95.52,
       "action": "Share a raw mint -> Share sheet -> FairMark -> NVDA ranked mints",
       "narration": "And it lives on the phone. See a token address on X or Telegram? Share it to FairMark, and the ranked list opens."
     },
     {
       "id": "markets",
-      "start": 126.68,
-      "end": 133.08,
+      "start": 95.52,
+      "end": 101.92,
       "action": "Markets tab, Stocks filter, scroll",
       "narration": "Markets lists tokenized stocks, E T Fs and commodities, sorted by volume."
     },
     {
       "id": "pass",
-      "start": 133.08,
-      "end": 143.48,
+      "start": 101.92,
+      "end": 112.32,
       "action": "Seeker Pass: soona.skr, SGT verified, Hide masks balances",
       "narration": "Connect with Seed Vault, and FairMark reads your dot S K R name, checks your Seeker Genesis Token, and hides your balances with one tap."
     },
     {
       "id": "close",
-      "start": 143.48,
-      "end": 149.98,
+      "start": 112.32,
+      "end": 118.82,
       "action": "End card: F. lockup, See the real price., fairmark.trade, repo, Data by Coingecko API",
       "narration": "FairMark. See the real price, before you swap."
     }

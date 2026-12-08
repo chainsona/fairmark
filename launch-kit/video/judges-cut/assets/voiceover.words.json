@@ -1466,969 +1466,479 @@
       "heard": "night"
     },
     {
-      "beat": "proxy",
-      "word": "Under",
-      "start": 84.79,
-      "end": 85.02,
-      "heard": "Under"
-    },
-    {
-      "beat": "proxy",
-      "word": "the",
-      "start": 85.04,
-      "end": 85.26,
-      "heard": "the"
-    },
-    {
-      "beat": "proxy",
-      "word": "hood",
-      "start": 85.26,
-      "end": 85.71,
-      "heard": "hood"
-    },
-    {
-      "beat": "proxy",
-      "word": "every",
-      "start": 85.85,
-      "end": 86.09,
-      "heard": "every"
-    },
-    {
-      "beat": "proxy",
-      "word": "CoinGecko",
-      "start": 86.28,
-      "end": 86.78,
-      "heard": "gecko"
-    },
-    {
-      "beat": "proxy",
-      "word": "call",
-      "start": 86.78,
-      "end": 87.11,
-      "heard": "call"
-    },
-    {
-      "beat": "proxy",
-      "word": "runs",
-      "start": 87.11,
-      "end": 87.39,
-      "heard": "runs"
-    },
-    {
-      "beat": "proxy",
-      "word": "through",
-      "start": 87.4,
-      "end": 87.55,
-      "heard": "through"
-    },
-    {
-      "beat": "proxy",
-      "word": "our",
-      "start": 87.55,
-      "end": 87.77,
-      "heard": "our"
-    },
-    {
-      "beat": "proxy",
-      "word": "own",
-      "start": 87.9,
-      "end": 88.03,
-      "heard": "own"
-    },
-    {
-      "beat": "proxy",
-      "word": "server",
-      "start": 88.03,
-      "end": 88.51,
-      "heard": "server"
-    },
-    {
-      "beat": "proxy",
-      "word": "at",
-      "start": 88.51,
-      "end": 88.73,
-      "heard": "at"
-    },
-    {
-      "beat": "proxy",
-      "word": "fairmark",
-      "start": 88.9,
-      "end": 89.38,
-      "heard": "fairmark.trade"
-    },
-    {
-      "beat": "proxy",
-      "word": "dot",
-      "start": 89.38,
-      "end": 89.38,
-      "heard": ""
-    },
-    {
-      "beat": "proxy",
-      "word": "trade",
-      "start": 89.38,
-      "end": 89.86,
-      "heard": "fairmark.trade"
-    },
-    {
-      "beat": "proxy",
-      "word": "No",
-      "start": 89.86,
-      "end": 90.245,
-      "heard": "No"
-    },
-    {
-      "beat": "proxy",
-      "word": "API",
-      "start": 90.245,
-      "end": 90.63,
-      "heard": "API"
-    },
-    {
-      "beat": "proxy",
-      "word": "key",
-      "start": 90.63,
-      "end": 90.77,
-      "heard": "key"
-    },
-    {
-      "beat": "proxy",
-      "word": "ships",
-      "start": 90.77,
-      "end": 91.19,
-      "heard": "ships"
-    },
-    {
-      "beat": "proxy",
-      "word": "inside",
-      "start": 91.55,
-      "end": 91.99,
-      "heard": "inside"
-    },
-    {
-      "beat": "proxy",
-      "word": "the",
-      "start": 92.03,
-      "end": 92.34,
-      "heard": "the"
-    },
-    {
-      "beat": "proxy",
-      "word": "app",
-      "start": 92.36,
-      "end": 93.07,
-      "heard": "app"
-    },
-    {
-      "beat": "sources",
-      "word": "It",
-      "start": 93.75,
-      "end": 93.89,
-      "heard": "It"
-    },
-    {
-      "beat": "sources",
-      "word": "reads",
-      "start": 93.89,
-      "end": 94.67,
-      "heard": "reads"
-    },
-    {
-      "beat": "sources",
-      "word": "tokenized",
-      "start": 94.67,
-      "end": 95.28,
-      "heard": "tokenized"
-    },
-    {
-      "beat": "sources",
-      "word": "stock",
-      "start": 95.28,
-      "end": 95.62,
-      "heard": "stock"
-    },
-    {
-      "beat": "sources",
-      "word": "markets",
-      "start": 95.62,
-      "end": 96.27,
-      "heard": "markets"
-    },
-    {
-      "beat": "sources",
-      "word": "derivatives",
-      "start": 96.36,
-      "end": 97.29,
-      "heard": "derivatives"
-    },
-    {
-      "beat": "sources",
-      "word": "on",
-      "start": 97.38,
-      "end": 97.615,
-      "heard": "on-chain"
-    },
-    {
-      "beat": "sources",
-      "word": "chain",
-      "start": 97.615,
-      "end": 97.85,
-      "heard": "on-chain"
-    },
-    {
-      "beat": "sources",
-      "word": "prices",
-      "start": 97.85,
-      "end": 98.42,
-      "heard": "prices"
-    },
-    {
-      "beat": "sources",
-      "word": "pool",
-      "start": 98.78,
-      "end": 98.99,
-      "heard": "pool"
-    },
-    {
-      "beat": "sources",
-      "word": "depth",
-      "start": 98.99,
-      "end": 99.7,
-      "heard": "depth"
-    },
-    {
-      "beat": "sources",
-      "word": "and",
-      "start": 99.7,
-      "end": 99.87,
-      "heard": "and"
-    },
-    {
-      "beat": "sources",
-      "word": "token",
-      "start": 100.01,
-      "end": 100.36,
-      "heard": "token"
-    },
-    {
-      "beat": "sources",
-      "word": "safety",
-      "start": 100.36,
-      "end": 100.91,
-      "heard": "safety"
-    },
-    {
-      "beat": "sources",
-      "word": "G",
-      "start": 100.91,
-      "end": 101.33,
-      "heard": ""
-    },
-    {
-      "beat": "sources",
-      "word": "T",
-      "start": 101.33,
-      "end": 101.42,
-      "heard": "GT"
-    },
-    {
-      "beat": "sources",
-      "word": "score",
-      "start": 101.42,
-      "end": 101.88,
-      "heard": "score"
-    },
-    {
-      "beat": "sources",
-      "word": "mint",
-      "start": 102.17,
-      "end": 102.36,
-      "heard": "mint"
-    },
-    {
-      "beat": "sources",
-      "word": "and",
-      "start": 102.38,
-      "end": 102.61,
-      "heard": "and"
-    },
-    {
-      "beat": "sources",
-      "word": "freeze",
-      "start": 102.61,
-      "end": 103.08,
-      "heard": "freeze"
-    },
-    {
-      "beat": "sources",
-      "word": "authority",
-      "start": 103.12,
-      "end": 104.06,
-      "heard": "authority"
-    },
-    {
-      "beat": "sources",
-      "word": "and",
-      "start": 104.06,
-      "end": 104.3,
-      "heard": "and"
-    },
-    {
-      "beat": "sources",
-      "word": "top",
-      "start": 104.3,
-      "end": 104.56,
-      "heard": "top"
-    },
-    {
-      "beat": "sources",
-      "word": "holders",
-      "start": 105.1,
-      "end": 105.23,
-      "heard": "holders"
-    },
-    {
-      "beat": "engine",
-      "word": "The",
-      "start": 105.84,
-      "end": 105.95,
-      "heard": "The"
-    },
-    {
-      "beat": "engine",
-      "word": "engine",
-      "start": 106.01,
-      "end": 106.39,
-      "heard": "engine"
-    },
-    {
-      "beat": "engine",
-      "word": "weights",
-      "start": 106.39,
-      "end": 106.69,
-      "heard": "waits"
-    },
-    {
-      "beat": "engine",
-      "word": "each",
-      "start": 106.8,
-      "end": 107.01,
-      "heard": "each"
-    },
-    {
-      "beat": "engine",
-      "word": "venue",
-      "start": 107.06,
-      "end": 107.42,
-      "heard": "venue"
-    },
-    {
-      "beat": "engine",
-      "word": "by",
-      "start": 107.42,
-      "end": 107.6,
-      "heard": "by"
-    },
-    {
-      "beat": "engine",
-      "word": "open",
-      "start": 107.69,
-      "end": 107.98,
-      "heard": "open"
-    },
-    {
-      "beat": "engine",
-      "word": "interest",
-      "start": 107.98,
-      "end": 108.75,
-      "heard": "interest"
-    },
-    {
-      "beat": "engine",
-      "word": "trims",
-      "start": 108.81,
-      "end": 109.13,
-      "heard": "trims"
-    },
-    {
-      "beat": "engine",
-      "word": "the",
-      "start": 109.13,
-      "end": 109.36,
-      "heard": "the"
-    },
-    {
-      "beat": "engine",
-      "word": "outliers",
-      "start": 109.36,
-      "end": 110.17,
-      "heard": "outliers"
-    },
-    {
-      "beat": "engine",
-      "word": "drops",
-      "start": 110.17,
-      "end": 110.59,
-      "heard": "drops"
-    },
-    {
-      "beat": "engine",
-      "word": "the",
-      "start": 110.59,
-      "end": 110.79,
-      "heard": "the"
-    },
-    {
-      "beat": "engine",
-      "word": "traps",
-      "start": 110.84,
-      "end": 111.27,
-      "heard": "traps"
-    },
-    {
-      "beat": "engine",
-      "word": "and",
-      "start": 111.34,
-      "end": 111.47,
-      "heard": "and"
-    },
-    {
-      "beat": "engine",
-      "word": "ranks",
-      "start": 111.53,
-      "end": 111.91,
-      "heard": "ranks"
-    },
-    {
-      "beat": "engine",
-      "word": "every",
-      "start": 111.91,
-      "end": 112.21,
-      "heard": "every"
-    },
-    {
-      "beat": "engine",
-      "word": "Solana",
-      "start": 112.46,
-      "end": 112.79,
-      "heard": "Solana"
-    },
-    {
-      "beat": "engine",
-      "word": "token",
-      "start": 112.79,
-      "end": 113.22,
-      "heard": "token"
-    },
-    {
-      "beat": "engine",
-      "word": "by",
-      "start": 113.23,
-      "end": 113.45,
-      "heard": "by"
-    },
-    {
-      "beat": "engine",
-      "word": "real",
-      "start": 113.45,
-      "end": 113.89,
-      "heard": "real"
-    },
-    {
-      "beat": "engine",
-      "word": "cost",
-      "start": 113.89,
-      "end": 114.35,
-      "heard": "cost"
-    },
-    {
-      "beat": "engine",
-      "word": "after",
-      "start": 114.35,
-      "end": 114.65,
-      "heard": "after"
-    },
-    {
-      "beat": "engine",
-      "word": "slippage",
-      "start": 114.71,
-      "end": 115.42,
-      "heard": "slippage"
-    },
-    {
       "beat": "share",
       "word": "And",
-      "start": 115.89,
-      "end": 116.14,
+      "start": 84.73,
+      "end": 84.98,
       "heard": "and"
     },
     {
       "beat": "share",
       "word": "it",
-      "start": 116.14,
-      "end": 116.35,
+      "start": 84.98,
+      "end": 85.19,
       "heard": "it"
     },
     {
       "beat": "share",
       "word": "lives",
-      "start": 116.41,
-      "end": 116.87,
+      "start": 85.25,
+      "end": 85.71,
       "heard": "lives"
     },
     {
       "beat": "share",
       "word": "on",
-      "start": 116.87,
-      "end": 116.96,
+      "start": 85.71,
+      "end": 85.8,
       "heard": "on"
     },
     {
       "beat": "share",
       "word": "the",
-      "start": 117.09,
-      "end": 117.36,
+      "start": 85.93,
+      "end": 86.2,
       "heard": "the"
     },
     {
       "beat": "share",
       "word": "phone",
-      "start": 117.37,
-      "end": 117.95,
+      "start": 86.21,
+      "end": 86.79,
       "heard": "phone"
     },
     {
       "beat": "share",
       "word": "See",
-      "start": 118.01,
-      "end": 118.19,
+      "start": 86.85,
+      "end": 87.03,
       "heard": "See"
     },
     {
       "beat": "share",
       "word": "a",
-      "start": 118.19,
-      "end": 118.27,
+      "start": 87.03,
+      "end": 87.11,
       "heard": "a"
     },
     {
       "beat": "share",
       "word": "token",
-      "start": 118.27,
-      "end": 118.66,
+      "start": 87.11,
+      "end": 87.5,
       "heard": "token"
     },
     {
       "beat": "share",
       "word": "address",
-      "start": 118.66,
-      "end": 119.07,
+      "start": 87.5,
+      "end": 87.91,
       "heard": "address"
     },
     {
       "beat": "share",
       "word": "on",
-      "start": 119.23,
-      "end": 119.37,
+      "start": 88.07,
+      "end": 88.21,
       "heard": "on"
     },
     {
       "beat": "share",
       "word": "X",
-      "start": 119.37,
-      "end": 119.37,
+      "start": 88.21,
+      "end": 88.21,
       "heard": ""
     },
     {
       "beat": "share",
       "word": "or",
-      "start": 119.37,
-      "end": 119.54,
+      "start": 88.21,
+      "end": 88.38,
       "heard": "Xor"
     },
     {
       "beat": "share",
       "word": "Telegram",
-      "start": 120.11,
-      "end": 120.51,
+      "start": 88.95,
+      "end": 89.35,
       "heard": "Telegram"
     },
     {
       "beat": "share",
       "word": "Share",
-      "start": 120.57,
-      "end": 120.84,
+      "start": 89.41,
+      "end": 89.68,
       "heard": "Share"
     },
     {
       "beat": "share",
       "word": "it",
-      "start": 120.98,
-      "end": 121.04,
+      "start": 89.82,
+      "end": 89.88,
       "heard": "it"
     },
     {
       "beat": "share",
       "word": "to",
-      "start": 121.09,
-      "end": 121.19,
+      "start": 89.93,
+      "end": 90.03,
       "heard": "to"
     },
     {
       "beat": "share",
       "word": "FairMark",
-      "start": 121.19,
-      "end": 121.81,
+      "start": 90.03,
+      "end": 90.65,
       "heard": "Fairmark"
     },
     {
       "beat": "share",
       "word": "and",
-      "start": 121.81,
-      "end": 121.96,
+      "start": 90.65,
+      "end": 90.8,
       "heard": "and"
     },
     {
       "beat": "share",
       "word": "the",
-      "start": 122.01,
-      "end": 122.11,
+      "start": 90.85,
+      "end": 90.95,
       "heard": "the"
     },
     {
       "beat": "share",
       "word": "ranked",
-      "start": 122.11,
-      "end": 122.68,
+      "start": 90.95,
+      "end": 91.52,
       "heard": "ranked"
     },
     {
       "beat": "share",
       "word": "list",
-      "start": 122.68,
-      "end": 122.89,
+      "start": 91.52,
+      "end": 91.73,
       "heard": "list"
     },
     {
       "beat": "share",
       "word": "opens",
-      "start": 122.89,
-      "end": 123.47,
+      "start": 91.73,
+      "end": 92.31,
       "heard": "opens"
     },
     {
       "beat": "markets",
       "word": "Markets",
-      "start": 126.92,
-      "end": 127.46,
+      "start": 95.76,
+      "end": 96.3,
       "heard": "Markets"
     },
     {
       "beat": "markets",
       "word": "lists",
-      "start": 127.46,
-      "end": 127.9,
+      "start": 96.3,
+      "end": 96.74,
       "heard": "lists"
     },
     {
       "beat": "markets",
       "word": "tokenized",
-      "start": 127.92,
-      "end": 128.72,
+      "start": 96.76,
+      "end": 97.56,
       "heard": "tokenized"
     },
     {
       "beat": "markets",
       "word": "stocks",
-      "start": 128.72,
-      "end": 129.44,
+      "start": 97.56,
+      "end": 98.28,
       "heard": "stocks"
     },
     {
       "beat": "markets",
       "word": "E",
-      "start": 129.44,
-      "end": 129.44,
+      "start": 98.28,
+      "end": 98.28,
       "heard": ""
     },
     {
       "beat": "markets",
       "word": "T",
-      "start": 129.44,
-      "end": 129.44,
+      "start": 98.28,
+      "end": 98.28,
       "heard": ""
     },
     {
       "beat": "markets",
       "word": "Fs",
-      "start": 129.44,
-      "end": 129.95,
+      "start": 98.28,
+      "end": 98.79,
       "heard": "ETFs"
     },
     {
       "beat": "markets",
       "word": "and",
-      "start": 130.05,
-      "end": 130.22,
+      "start": 98.89,
+      "end": 99.06,
       "heard": "and"
     },
     {
       "beat": "markets",
       "word": "commodities",
-      "start": 130.26,
-      "end": 130.85,
+      "start": 99.1,
+      "end": 99.69,
       "heard": "commodities"
     },
     {
       "beat": "markets",
       "word": "sorted",
-      "start": 131.2,
-      "end": 131.59,
+      "start": 100.04,
+      "end": 100.43,
       "heard": "sorted"
     },
     {
       "beat": "markets",
       "word": "by",
-      "start": 131.62,
-      "end": 131.77,
+      "start": 100.46,
+      "end": 100.61,
       "heard": "by"
     },
     {
       "beat": "markets",
       "word": "volume",
-      "start": 131.77,
-      "end": 132.27,
+      "start": 100.61,
+      "end": 101.11,
       "heard": "volume"
     },
     {
       "beat": "pass",
       "word": "Connect",
-      "start": 133.28,
-      "end": 133.7,
+      "start": 102.12,
+      "end": 102.54,
       "heard": "Connect"
     },
     {
       "beat": "pass",
       "word": "with",
-      "start": 133.7,
-      "end": 133.97,
+      "start": 102.54,
+      "end": 102.81,
       "heard": "with"
     },
     {
       "beat": "pass",
       "word": "Seed",
-      "start": 133.97,
-      "end": 134.22,
+      "start": 102.81,
+      "end": 103.06,
       "heard": "Seed"
     },
     {
       "beat": "pass",
       "word": "Vault",
-      "start": 134.25,
-      "end": 134.63,
+      "start": 103.09,
+      "end": 103.47,
       "heard": "Vault"
     },
     {
       "beat": "pass",
       "word": "and",
-      "start": 134.65,
-      "end": 134.77,
+      "start": 103.49,
+      "end": 103.61,
       "heard": "and"
     },
     {
       "beat": "pass",
       "word": "FairMark",
-      "start": 134.77,
-      "end": 135.24,
+      "start": 103.61,
+      "end": 104.08,
       "heard": "Fairmark"
     },
     {
       "beat": "pass",
       "word": "reads",
-      "start": 135.35,
-      "end": 135.8,
+      "start": 104.19,
+      "end": 104.64,
       "heard": "reads"
     },
     {
       "beat": "pass",
       "word": "your",
-      "start": 135.8,
-      "end": 136.3,
+      "start": 104.64,
+      "end": 105.14,
       "heard": "your.SKR"
     },
     {
       "beat": "pass",
       "word": "dot",
-      "start": 136.3,
-      "end": 136.3,
+      "start": 105.14,
+      "end": 105.14,
       "heard": ""
     },
     {
       "beat": "pass",
       "word": "S",
-      "start": 136.3,
-      "end": 136.3,
+      "start": 105.14,
+      "end": 105.14,
       "heard": ""
     },
     {
       "beat": "pass",
       "word": "K",
-      "start": 136.3,
-      "end": 136.3,
+      "start": 105.14,
+      "end": 105.14,
       "heard": ""
     },
     {
       "beat": "pass",
       "word": "R",
-      "start": 136.3,
-      "end": 136.8,
+      "start": 105.14,
+      "end": 105.64,
       "heard": "your.SKR"
     },
     {
       "beat": "pass",
       "word": "name",
-      "start": 136.81,
-      "end": 137.23,
+      "start": 105.65,
+      "end": 106.07,
       "heard": "name"
     },
     {
       "beat": "pass",
       "word": "checks",
-      "start": 137.28,
-      "end": 137.64,
+      "start": 106.12,
+      "end": 106.48,
       "heard": "checks"
     },
     {
       "beat": "pass",
       "word": "your",
-      "start": 137.64,
-      "end": 137.89,
+      "start": 106.48,
+      "end": 106.73,
       "heard": "your"
     },
     {
       "beat": "pass",
       "word": "Seeker",
-      "start": 137.91,
-      "end": 138.29,
+      "start": 106.75,
+      "end": 107.13,
       "heard": "Seeker"
     },
     {
       "beat": "pass",
       "word": "Genesis",
-      "start": 138.34,
-      "end": 138.78,
+      "start": 107.18,
+      "end": 107.62,
       "heard": "Genesis"
     },
     {
       "beat": "pass",
       "word": "Token",
-      "start": 138.78,
-      "end": 139.15,
+      "start": 107.62,
+      "end": 107.99,
       "heard": "token"
     },
     {
       "beat": "pass",
       "word": "and",
-      "start": 139.2,
-      "end": 139.36,
+      "start": 108.04,
+      "end": 108.2,
       "heard": "and"
     },
     {
       "beat": "pass",
       "word": "hides",
-      "start": 139.36,
-      "end": 139.71,
+      "start": 108.2,
+      "end": 108.55,
       "heard": "hides"
     },
     {
       "beat": "pass",
       "word": "your",
-      "start": 139.71,
-      "end": 139.99,
+      "start": 108.55,
+      "end": 108.83,
       "heard": "your"
     },
     {
       "beat": "pass",
       "word": "balances",
-      "start": 139.99,
-      "end": 140.27,
+      "start": 108.83,
+      "end": 109.11,
       "heard": "balances"
     },
     {
       "beat": "pass",
       "word": "with",
-      "start": 140.69,
-      "end": 140.83,
+      "start": 109.53,
+      "end": 109.67,
       "heard": "with"
     },
     {
       "beat": "pass",
       "word": "one",
-      "start": 140.83,
-      "end": 141.04,
+      "start": 109.67,
+      "end": 109.88,
       "heard": "one"
     },
     {
       "beat": "pass",
       "word": "tap",
-      "start": 141.04,
-      "end": 141.45,
+      "start": 109.88,
+      "end": 110.29,
       "heard": "tap"
     },
     {
       "beat": "close",
       "word": "FairMark",
-      "start": 143.78,
-      "end": 144.92,
+      "start": 112.62,
+      "end": 113.76,
       "heard": "Fairmark"
     },
     {
       "beat": "close",
       "word": "See",
-      "start": 144.92,
-      "end": 145.17,
+      "start": 113.76,
+      "end": 114.01,
       "heard": "see"
     },
     {
       "beat": "close",
       "word": "the",
-      "start": 145.17,
-      "end": 145.42,
+      "start": 114.01,
+      "end": 114.26,
       "heard": "the"
     },
     {
       "beat": "close",
       "word": "real",
-      "start": 145.42,
-      "end": 145.7,
+      "start": 114.26,
+      "end": 114.54,
       "heard": "real"
     },
     {
       "beat": "close",
       "word": "price",
-      "start": 145.76,
-      "end": 145.97,
+      "start": 114.6,
+      "end": 114.81,
       "heard": "price"
     },
     {
       "beat": "close",
       "word": "before",
-      "start": 146.27,
-      "end": 146.69,
+      "start": 115.11,
+      "end": 115.53,
       "heard": "before"
     },
     {
       "beat": "close",
       "word": "you",
-      "start": 146.69,
-      "end": 146.94,
+      "start": 115.53,
+      "end": 115.78,
       "heard": "you"
     },
     {
       "beat": "close",
       "word": "swap",
-      "start": 146.94,
-      "end": 147.38,
+      "start": 115.78,
+      "end": 116.22,
       "heard": "swap"
     }
   ],
