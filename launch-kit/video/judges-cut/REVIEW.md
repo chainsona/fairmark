@@ -11,7 +11,7 @@ Check: `npx hyperframes check --json` ok, 0 errors, 0 warnings.
 | soona 15.6-27.9 | intro, layout | X profile picture (@chainsona) rises in a 500 px circle with a thin acid ring on "Meet"; 400 px source shown at 1.25x, still sharp. "Soona" lands on the spoken name (0.35 s after "Meet": the transcript stamps it late, measured on the take); @chainsona, then the owner's lines on "founder", "Superteam", "Turbine", "hackathon" (four rows, picture centred on the block). |
 | intro 30.5 | layout | Whole Seeker on Home; headline and line stacked with no gap. |
 | consensus 35.0-41.0 | tap, 59 | Tap dot on Reconcile & Swap; the blend at 35.0 s is the app's own page transition. "59" lands on "fifty-nine". |
-| collision 46.5 | 4 | Phone centred on the collision panel; "4" on "Four". |
+| collision 46.5-47.5 | 4, logos | Phone centred on the collision panel; "4" on "Four". Under "tokens called CRCL", the logos of the four issuers the panel names, in its order: Robinhood, Securitize, Dinari, Backpack (earlier text listed the four Solana mints' issuers, which did not match the panel). |
 | ranked 57.0-60.5 | rows | #1 CRCLX -8.8 bps, then #2 CRCLON +2803.3 bps on "Number two". |
 | guardrail 64.2-70.0 | tap, sheet | Tap dot on the CRCLON card (moved to 0.13 s before the selection frame, 16.67 s in the clip); sheet zoomed; +$28.12 on "twenty-eight dollars". |
 | switch 75.5-83.0 | savings | Real CRCLX sheet, +$14.06 on "fourteen", Seed Vault line on "Confirm". Nothing confirmed. |

@@ -80,6 +80,21 @@ GECKO = (
     '<path d="M29 22c-6 4-10 13-11 26l4 2c2-11 6-18 11-22 3-2 7-3 10-3-4-4-10-5-14-3z" fill="#35AF00"/>'
     '<circle cx="37" cy="27" r="4.2" fill="#FFFFFF"/><circle cx="38.2" cy="26.6" r="2.1" fill="#0D1217"/></svg>'
 )
+# Issuer logos, from each company's own website (header logo), recoloured to currentColor; height per logo evens out the wordmarks.
+# The four issuers the app lists under "SYMBOL COLLISION · 4 ISSUERS USE crcl", in its order.
+ISSUER_LOGOS = [("robinhood", "Robinhood", 34), ("securitize", "Securitize", 34), ("dinari", "Dinari", 28), ("backpack", "Backpack", 30)]
+
+
+def logo_row(cid):
+    """Inline SVG logos in one row (inline so they take the CSS colour)."""
+    out = []
+    for name, label, h in ISSUER_LOGOS:
+        svg = (HERE / "assets" / "logos" / f"{name}.svg").read_text().strip()
+        svg = svg.replace("<svg ", f'<svg class="j-logo" style="height: {h}px" role="img" aria-label="{label}" ', 1)
+        out.append(svg)
+    return f'<span class="j-logos">{"".join(out)}</span>'
+
+
 FONTS = """
         @font-face { font-family: "SpaceGrotesk"; src: url("assets/fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; }
         @font-face { font-family: "PlusJakartaSans"; src: url("assets/fonts/PlusJakartaSans-Regular.ttf") format("truetype"); font-weight: 400; }
@@ -102,6 +117,8 @@ BASE_CSS = FONTS + f"""
         .j-big {{ font-family: "SpaceGrotesk", sans-serif; font-weight: 700; font-size: 168px; letter-spacing: -0.05em; line-height: 1; white-space: nowrap; }}
         .j-note {{ display: flex; align-items: center; gap: 0.5em; font-weight: 500; color: #a9adb5; white-space: nowrap; }}
         .j-note .j-gk {{ width: 1.25em; height: 1.25em; flex: none; }}
+        .j-logos {{ display: flex; align-items: center; gap: 46px; color: #dfe2e6; }}
+        .j-logo {{ display: block; width: auto; flex: none; }}
 
         /* Solana Seeker: real frame from the press render, recorded screen under the glass */
         .j-dev {{ position: absolute; left: 0; top: 0; width: 1108px; height: 2276px; }}
@@ -446,7 +463,7 @@ def s_app():
         blk("consensus", [("#j2b-h", None), ("#j2b-big", W_("consensus", "fifty")), ("#j2b-sub", W_("consensus", "fifty")), ("#j2b-mono", W_("consensus", "boils"))],
             callout("j2b", head=["One fair price"], big="59", sub="venues from the CoinGecko API", mono="Consensus mark $45.29")),
         blk("collision", [("#j2c-h", None), ("#j2c-big", W_("collision", "Four")), ("#j2c-sub", W_("collision", "Four")), ("#j2c-mono", W_("collision", "token"))],
-            callout("j2c", head=["One ticker,", "four issuers"], big="4", sub="Solana tokens called CRCL", mono="xStocks · Ondo · Backpack · Securitize")),
+            callout("j2c", head=["One ticker,", "four issuers"], big="4", sub="tokens called CRCL", mono=logo_row("j2c"))),
         blk("ranked", [("#j2d-h", None), ("#j2d-r1", W_("ranked", "Number", 1)), ("#j2d-r2", W_("ranked", "Number", 2))],
             callout("j2d", head=["Ranked against", "the fair price"], rows=[("#1 CRCLX   -8.8 bps", "j-acid"), ("#2 CRCLON  +2803.3 bps", "j-red")])),
         blk("guardrail", [("#j2e-h", None), ("#j2e-big", W_("guardrail", "twenty")), ("#j2e-sub", W_("guardrail", "twenty")), ("#j2e-mono", W_("guardrail", "sixty"))],

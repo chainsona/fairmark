@@ -46,25 +46,25 @@ Taps and numbers land on the spoken word (`assets/voiceover.words.json`): the "5
 
 ## Copy for the owner to check
 
-New lines on screen (sentence case, no labels or kickers): "Same company. Same ticker.", "One fair price", "One ticker, four issuers", "Ranked against the fair price", "Overpay guardrail", "One tap to #1", "Confirm opens Seed Vault to sign", "Fake volume, dropped", "Share any Solana mint", "Markets by volume", "Built for Seeker", "Built by Soona · @chainsona" (end card; the handle is the `builtBy` variable, swap to @fairmark_trade there). Soona intro: "Soona", "@chainsona", and the owner's own lines "Founder at Maikers", "Mentor @superteam", "Alumni @solanaturbine", "Hackathon winner" (owner, 2026-12-09). Voice says "Maikers" as "Makers" (`pronounce` in `beats.py`). "Scaling agentic economy" from the X bio is left out of this film: it is not about FairMark.
+New lines on screen (sentence case, no labels or kickers): "Same company. Same ticker.", "One fair price", "One ticker, four issuers" with "tokens called CRCL" and the logos of the four issuers the app lists under SYMBOL COLLISION (Robinhood, Securitize, Dinari, Backpack; `assets/logos/`, each from the company's own website header, recoloured to one light grey), "Ranked against the fair price", "Overpay guardrail", "One tap to #1", "Confirm opens Seed Vault to sign", "Fake volume, dropped", "Share any Solana mint", "Markets by volume", "Built for Seeker", "Built by Soona · @chainsona" (end card; the handle is the `builtBy` variable, swap to @fairmark_trade there). Soona intro: "Soona", "@chainsona", and the owner's own lines "Founder at Maikers", "Mentor @superteam", "Alumni @solanaturbine", "Hackathon winner" (owner, 2026-12-09). Voice says "Maikers" as "Makers" (`pronounce` in `beats.py`). "Scaling agentic economy" from the X bio is left out of this film: it is not about FairMark.
 Reused, already shipped: "Stop overpaying for Solana stocks." (promo v3), "See the real price." (tagline), fairmark.trade, "Data by Coingecko API". The whole voice script above is new.
 
-## YouTube chapters (description)
+## YouTube (upload settings)
+
+Title: `FairMark: Stop overpaying for Solana stocks (Seeker demo)`. Thumbnail: `thumb-youtube-1280x720.jpg` (frame 0). Not made for kids; altered content: no (real footage, AI narrator imitates no real person); category Science & Technology.
+
+Chapters (YouTube drops all chapters if one is under 10 s, so short beats are merged and the end card stays in the last chapter):
 
 ```
 0:00 Same stock, two prices
 0:15 Meet Soona, the builder
-0:28 FairMark on Solana Seeker
-0:34 One fair price from 59 venues
-0:43 Four issuers, one ticker
-0:52 Ranked Solana mints
+0:28 One fair price from 59 venues
+0:43 Four issuers, ranked mints
 1:03 Overpay guardrail
 1:14 One-tap switch to #1
 1:25 Fake-volume traps
-1:37 Android Share Sheet
-1:48 Markets
+1:37 Share Sheet and Markets
 1:54 Seeker Pass and Seed Vault
-2:08 fairmark.trade
 ```
 
 ## Owner shots still to record (signing is never automated)
