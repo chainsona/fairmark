@@ -297,7 +297,7 @@ Try FairMark on Solana Seeker today:
 • Source Code: https://github.com/fairmarktrade/fairmark
 • Live Proxy: https://fairmark.trade
 • dApp Store Release NFT: https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7
-• Superteam Submission: [HUMAN: SUPERTEAM_SUBMISSION_URL]
+• Superteam Submission: https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data
 
 Consensus marks, rankings & guardrails computed by FairMark · Data by @coingecko_api.
 
