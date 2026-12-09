@@ -51,6 +51,8 @@ Reused, already shipped: "Stop overpaying for Solana stocks." (promo v3), "See t
 
 ## YouTube (upload settings)
 
+Published 2026-12-09: https://youtu.be/pvWQ-ZTdhus (the 135 s render), submitted the same day to Superteam Earn Long Tail as the demo video. The owner chose to submit without a recorded Seed Vault connect/sign shot (see "Owner shots" below).
+
 Title: `FairMark: Stop overpaying for Solana stocks (Seeker demo)`. Thumbnail: `thumb-youtube-1280x720.jpg` (frame 0). Not made for kids; altered content: no (real footage, AI narrator imitates no real person); category Science & Technology.
 
 Chapters (YouTube drops all chapters if one is under 10 s, so short beats are merged and the end card stays in the last chapter):

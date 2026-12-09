@@ -48,9 +48,9 @@ All CoinGecko API requests run exclusively through our isolated Hono proxy (`htt
 Unlike the static browser `rwa-analytics` recipe, FairMark is a native Seeker execution app featuring an OI-weighted trimmed-median consensus engine, basis recomputation, fake-OI trap filtering, unit-scale mismatch protection, colliding-ticker guardrails, live Jupiter V0 Seed Vault swaps, Solana Memo attestations, Android Home Widget, Share Sheet raw-mint resolution, and `.skr`/SGT hardware verification.
 
 ## Links
-- GitHub Repository: [HUMAN: GITHUB_REPO_URL]
-- Installable Seeker APK: [HUMAN: APK_RELEASE_URL]
-- Physical Seeker Walkthrough Video (<=3 min): [HUMAN: DEMO_VIDEO_URL]
+- GitHub Repository: https://github.com/fairmarktrade/fairmark
+- Installable Seeker APK: https://github.com/fairmarktrade/fairmark/releases/tag/v1.0.0
+- Physical Seeker Walkthrough Video (<=3 min): https://youtu.be/pvWQ-ZTdhus
 - Live Proxy Health Check: https://fairmark.trade/health
 ```
 
