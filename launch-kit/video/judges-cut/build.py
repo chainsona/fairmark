@@ -388,22 +388,23 @@ def s_soona():
     _, c0, c1 = chapter("builder")
     t = lambda w, n=1: r(word("soona", w, n) - c0 - 0.07)
     css = """
-        #js-pfp { left: 1100px; top: 240px; width: 500px; height: 500px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 6px #000000, 0 0 0 8px rgba(212, 255, 0, 0.55); }
+        #js-pfp { left: 1100px; top: 280px; width: 500px; height: 500px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 6px #000000, 0 0 0 8px rgba(212, 255, 0, 0.55); }
         #js-pfp img { width: 100%; height: 100%; display: block; }
         #js-glow { left: 650px; top: -110px; width: 1400px; height: 1200px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.13), rgba(212, 255, 0, 0)); }
         #js-name { left: 112px; top: 236px; font-size: 168px; letter-spacing: -0.05em; }
         #js-handle { left: 120px; top: 432px; font-size: 38px; color: #d4ff00; }
         .js-row { left: 120px; font-size: 44px; font-weight: 600; white-space: nowrap; }
-        #js-r1 { top: 540px; } #js-r2 { top: 616px; } #js-r3 { top: 692px; }
+        #js-r1 { top: 540px; } #js-r2 { top: 616px; } #js-r3 { top: 692px; } #js-r4 { top: 768px; }
         .js-row .j-gray { font-weight: 500; }"""
     body = """
         <div id="js-glow" class="j-abs" data-layout-ignore></div>
         <div id="js-pfp" class="j-abs"><img src="assets/images/soona-pfp.jpg" alt="Soona's X profile picture (@chainsona)" /></div>
         <div id="js-name" class="j-abs j-h">Soona</div>
         <div id="js-handle" class="j-abs j-m">@chainsona</div>
-        <div id="js-r1" class="j-abs js-row">Mentor <span class="j-gray">@superteam</span></div>
-        <div id="js-r2" class="j-abs js-row">Alumni <span class="j-gray">@solanaturbine</span></div>
-        <div id="js-r3" class="j-abs js-row">Hackathon winner</div>"""
+        <div id="js-r1" class="j-abs js-row">Founder at Maikers</div>
+        <div id="js-r2" class="j-abs js-row">Mentor <span class="j-gray">@superteam</span></div>
+        <div id="js-r3" class="j-abs js-row">Alumni <span class="j-gray">@solanaturbine</span></div>
+        <div id="js-r4" class="j-abs js-row">Hackathon winner</div>"""
     script = f"""
         gsap.set("#js-pfp", {{ opacity: 0, y: 70, scale: 0.94, transformOrigin: "50% 50%" }});
         gsap.set("#js-name, #js-handle, .js-row", {{ opacity: 0, y: 26 }});
@@ -413,9 +414,10 @@ def s_soona():
         // "Soona" is spoken ~0.35 s after "Meet" (measured on the take; the transcript stamps it late)
         tl.to("#js-name", {{ opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }}, {r(word("soona", "Meet") - c0 + 0.3)});
         tl.to("#js-handle", {{ opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }}, {r(word("soona", "Meet") - c0 + 0.8)});
-        tl.to("#js-r1", {{ opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }}, {t("Superteam")});
-        tl.to("#js-r2", {{ opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }}, {t("Turbine")});
-        tl.to("#js-r3", {{ opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }}, {t("hackathon")});"""
+        tl.to("#js-r1", {{ opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }}, {t("founder")});
+        tl.to("#js-r2", {{ opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }}, {t("Superteam")});
+        tl.to("#js-r3", {{ opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }}, {t("Turbine")});
+        tl.to("#js-r4", {{ opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }}, {t("hackathon")});"""
     return "j1s-soona", c0, c1, css, body, script, []
 
 
@@ -552,7 +554,7 @@ def index_html(scenes, taps):
       <!-- Voice (track 1): ElevenLabs Brian, one take per beat (storyboard.retimed.json) -->
       <audio id="voiceover" class="clip" src="assets/voiceover.wav" data-start="0" data-duration="{media_seconds(HERE / "assets" / "voiceover.wav")}" data-track-index="1" data-volume="1"></audio>
       <!-- Music bed (track 2): ElevenLabs Music, assets/music/plan.json, under the voice -->
-      <audio id="music" class="clip" src="assets/music/bed.mp3" data-start="0" data-duration="{DURATION:g}" data-track-index="2" data-volume="0.2"></audio>
+      <audio id="music" class="clip" src="assets/music/bed.mp3" data-start="0" data-duration="{min(DURATION, media_seconds(HERE / "assets" / "music" / "bed.mp3")):g}" data-track-index="2" data-volume="0.2"></audio>
 
       <!-- Taps only (tracks 3-4): soft clicks on the on-screen touches -->{"".join(clicks)}
     </div>

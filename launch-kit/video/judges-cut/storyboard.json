@@ -9,7 +9,8 @@
     "preset": "elevenlabs",
     "voice": "Brian",
     "pronounce": {
-      "FairMark": "Fair Mark"
+      "FairMark": "Fair Mark",
+      "Maikers": "Makers"
     }
   },
   "beats": [
@@ -31,8 +32,8 @@
       "id": "soona",
       "start": 15.4,
       "end": 24.4,
-      "action": "Builder card: Soona, @chainsona, the owner's own lines (mentor @superteam, alumni @solanaturbine, hackathon winner) beside the real soona.skr Seeker Pass card",
-      "narration": "Meet Soona: Superteam mentor, Solana Turbine alumni, hackathon winner. He nearly overpaid for a stock on Solana himself, so he built FairMark."
+      "action": "Builder card: Soona, @chainsona, the owner's own lines (founder at Maikers, mentor @superteam, alumni @solanaturbine, hackathon winner) beside the real soona.skr Seeker Pass card",
+      "narration": "Meet Soona: founder of Maikers, Superteam mentor, Solana Turbine alumni, hackathon winner. He nearly overpaid for a stock on Solana himself, so he built FairMark."
     },
     {
       "id": "intro",

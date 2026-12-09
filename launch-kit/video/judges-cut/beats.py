@@ -25,8 +25,8 @@ BEATS = [
      "narration": "Same company. Same ticker. Pick the wrong one, and you pay twenty-eight percent more.",
      "action": "Four CRCL mints as a ledger, CRCLON floods crimson, +28%"},
     {"id": "soona", "dur": 9.0, "chapter": "builder",
-     "narration": "Meet Soona: Superteam mentor, Solana Turbine alumni, hackathon winner. He nearly overpaid for a stock on Solana himself, so he built FairMark.",
-     "action": "Builder card: Soona, @chainsona, the owner's own lines (mentor @superteam, alumni @solanaturbine, hackathon winner) beside the real soona.skr Seeker Pass card"},
+     "narration": "Meet Soona: founder of Maikers, Superteam mentor, Solana Turbine alumni, hackathon winner. He nearly overpaid for a stock on Solana himself, so he built FairMark.",
+     "action": "Builder card: Soona, @chainsona, the owner's own lines (founder at Maikers, mentor @superteam, alumni @solanaturbine, hackathon winner) beside the real soona.skr Seeker Pass card"},
     {"id": "intro", "dur": 6.4, "chapter": "app", "phone": ("flow", 0.0, 4.3),
      "narration": "FairMark runs on the Solana Seeker, and shows you the real price before you swap.",
      "action": "Seeker rises with the live Home screen, CRCL spotlight"},
@@ -73,7 +73,7 @@ def storyboard():
         "title": "FairMark judge's cut",
         "fps": 30,
         "size": [1920, 1080],
-        "voice": {"preset": "elevenlabs", "voice": "Brian", "pronounce": {"FairMark": "Fair Mark"}},
+        "voice": {"preset": "elevenlabs", "voice": "Brian", "pronounce": {"FairMark": "Fair Mark", "Maikers": "Makers"}},
         "beats": beats,
     }
 

@@ -38,13 +38,13 @@
         .j-rip { position: absolute; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.7); }
         .j-ring { position: absolute; border-radius: 44px; border: 8px solid #ff453a; }
 
-        #js-pfp { left: 1100px; top: 240px; width: 500px; height: 500px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 6px #000000, 0 0 0 8px rgba(212, 255, 0, 0.55); }
+        #js-pfp { left: 1100px; top: 280px; width: 500px; height: 500px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 6px #000000, 0 0 0 8px rgba(212, 255, 0, 0.55); }
         #js-pfp img { width: 100%; height: 100%; display: block; }
         #js-glow { left: 650px; top: -110px; width: 1400px; height: 1200px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.13), rgba(212, 255, 0, 0)); }
         #js-name { left: 112px; top: 236px; font-size: 168px; letter-spacing: -0.05em; }
         #js-handle { left: 120px; top: 432px; font-size: 38px; color: #d4ff00; }
         .js-row { left: 120px; font-size: 44px; font-weight: 600; white-space: nowrap; }
-        #js-r1 { top: 540px; } #js-r2 { top: 616px; } #js-r3 { top: 692px; }
+        #js-r1 { top: 540px; } #js-r2 { top: 616px; } #js-r3 { top: 692px; } #js-r4 { top: 768px; }
         .js-row .j-gray { font-weight: 500; }
       </style>
 
@@ -53,9 +53,10 @@
         <div id="js-pfp" class="j-abs"><img src="assets/images/soona-pfp.jpg" alt="Soona's X profile picture (@chainsona)" /></div>
         <div id="js-name" class="j-abs j-h">Soona</div>
         <div id="js-handle" class="j-abs j-m">@chainsona</div>
-        <div id="js-r1" class="j-abs js-row">Mentor <span class="j-gray">@superteam</span></div>
-        <div id="js-r2" class="j-abs js-row">Alumni <span class="j-gray">@solanaturbine</span></div>
-        <div id="js-r3" class="j-abs js-row">Hackathon winner</div>
+        <div id="js-r1" class="j-abs js-row">Founder at Maikers</div>
+        <div id="js-r2" class="j-abs js-row">Mentor <span class="j-gray">@superteam</span></div>
+        <div id="js-r3" class="j-abs js-row">Alumni <span class="j-gray">@solanaturbine</span></div>
+        <div id="js-r4" class="j-abs js-row">Hackathon winner</div>
       </div>
 
       <script>
@@ -85,13 +86,14 @@
         gsap.set("#js-name, #js-handle, .js-row", { opacity: 0, y: 26 });
         // Picture and name land together on "Meet Soona", then a slow push for the rest of the beat
         tl.to("#js-pfp", { opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "expo.out" }, 0);
-        tl.to("#js-pfp", { scale: 1.04, duration: 10.86, ease: "none" }, 0.42);
+        tl.to("#js-pfp", { scale: 1.04, duration: 12.06, ease: "none" }, 0.42);
         // "Soona" is spoken ~0.35 s after "Meet" (measured on the take; the transcript stamps it late)
-        tl.to("#js-name", { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.49);
-        tl.to("#js-handle", { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.99);
-        tl.to("#js-r1", { opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }, 1.53);
-        tl.to("#js-r2", { opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }, 3.16);
-        tl.to("#js-r3", { opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }, 4.58);
+        tl.to("#js-name", { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.5);
+        tl.to("#js-handle", { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 1.0);
+        tl.to("#js-r1", { opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }, 1.4);
+        tl.to("#js-r2", { opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }, 3.0);
+        tl.to("#js-r3", { opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }, 4.4);
+        tl.to("#js-r4", { opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }, 5.94);
         window.__timelines["j1s-soona"] = tl;
       </script>
     </template>
