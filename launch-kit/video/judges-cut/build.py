@@ -252,14 +252,6 @@ def still(name, raw, t):
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", str(HERE / "footage" / raw), "-frames:v", "1", str(dst)])
 
 
-def crop(name, raw, t, box):
-    """A crop of one footage frame (box = ffmpeg crop w:h:x:y in screen px)."""
-    dst = HERE / "assets" / "images" / f"{name}.png"
-    if not dst.exists():
-        run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", str(HERE / "footage" / raw), "-frames:v", "1",
-             "-vf", f"crop={box}", str(dst)])
-
-
 def sync_assets():
     a = HERE / "assets"
     for d in ("images", "fonts", "sfx"):
@@ -270,7 +262,6 @@ def sync_assets():
     shutil.copy2(VIDEO / "landscape" / "assets" / "sfx" / "click.mp3", a / "sfx" / "click.mp3")
     still("still-ranked", "jc-flow.mp4", 15.5)  # four CRCL mints, CRCLON +2803.3 bps
     still("still-home", "jc-flow.mp4", 2.0)
-    crop("soona-card", "jc-seeker.mp4", 8.0, "1092:950:54:296")  # Seeker Pass card edge to edge (corner radius 64), balances hidden
 
 
 # ---------------------------------------------------------------- shared markup
@@ -393,13 +384,13 @@ def blk(bid, sel_parts, html, hero=None):
 
 
 def s_soona():
-    """Meet the builder: the owner's own lines beside his real Seeker Pass card (no face, owner 2026-12-09)."""
+    """Meet the builder: the owner's own lines beside his X profile picture (@chainsona, owner 2026-12-09)."""
     _, c0, c1 = chapter("builder")
     t = lambda w, n=1: r(word("soona", w, n) - c0 - 0.07)
     css = """
-        #js-card { left: 930px; top: 200px; width: 840px; height: 731px; border-radius: 49px; overflow: hidden; }
-        #js-card img { width: 100%; height: 100%; display: block; }
-        #js-glow { left: 560px; top: -60px; width: 1580px; height: 1260px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.12), rgba(212, 255, 0, 0)); }
+        #js-pfp { left: 1100px; top: 240px; width: 500px; height: 500px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 6px #000000, 0 0 0 8px rgba(212, 255, 0, 0.55); }
+        #js-pfp img { width: 100%; height: 100%; display: block; }
+        #js-glow { left: 650px; top: -110px; width: 1400px; height: 1200px; background: radial-gradient(closest-side, rgba(212, 255, 0, 0.13), rgba(212, 255, 0, 0)); }
         #js-name { left: 112px; top: 236px; font-size: 168px; letter-spacing: -0.05em; }
         #js-handle { left: 120px; top: 432px; font-size: 38px; color: #d4ff00; }
         .js-row { left: 120px; font-size: 44px; font-weight: 600; white-space: nowrap; }
@@ -407,18 +398,18 @@ def s_soona():
         .js-row .j-gray { font-weight: 500; }"""
     body = """
         <div id="js-glow" class="j-abs" data-layout-ignore></div>
-        <div id="js-card" class="j-abs"><img src="assets/images/soona-card.png" alt="soona.skr Seeker Pass, SGT verified Seeker, balances hidden" /></div>
+        <div id="js-pfp" class="j-abs"><img src="assets/images/soona-pfp.jpg" alt="Soona's X profile picture (@chainsona)" /></div>
         <div id="js-name" class="j-abs j-h">Soona</div>
         <div id="js-handle" class="j-abs j-m">@chainsona</div>
         <div id="js-r1" class="j-abs js-row">Mentor <span class="j-gray">@superteam</span></div>
         <div id="js-r2" class="j-abs js-row">Alumni <span class="j-gray">@solanaturbine</span></div>
         <div id="js-r3" class="j-abs js-row">Hackathon winner</div>"""
     script = f"""
-        gsap.set("#js-card", {{ opacity: 0, y: 70, scale: 0.96, transformOrigin: "50% 50%" }});
+        gsap.set("#js-pfp", {{ opacity: 0, y: 70, scale: 0.94, transformOrigin: "50% 50%" }});
         gsap.set("#js-name, #js-handle, .js-row", {{ opacity: 0, y: 26 }});
-        // Card and name land together on "Meet Soona", then a slow push for the rest of the beat
-        tl.to("#js-card", {{ opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "expo.out" }}, 0);
-        tl.to("#js-card", {{ scale: 1.04, duration: {r(c1 - c0 - 0.42)}, ease: "none" }}, 0.42);
+        // Picture and name land together on "Meet Soona", then a slow push for the rest of the beat
+        tl.to("#js-pfp", {{ opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "expo.out" }}, 0);
+        tl.to("#js-pfp", {{ scale: 1.04, duration: {r(c1 - c0 - 0.42)}, ease: "none" }}, 0.42);
         // "Soona" is spoken ~0.35 s after "Meet" (measured on the take; the transcript stamps it late)
         tl.to("#js-name", {{ opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }}, {r(word("soona", "Meet") - c0 + 0.3)});
         tl.to("#js-handle", {{ opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }}, {r(word("soona", "Meet") - c0 + 0.8)});

@@ -8,7 +8,7 @@ Check: `npx hyperframes check --json` ok, 0 errors, 0 warnings.
 | --- | --- | --- |
 | hook 0.0 | frame 0 | Thumbnail complete: lockup, "Stop overpaying for Solana stocks.", CRCLX $45.25 vs CRCLON $57.99, +28%, the real ranked list with a crimson ring on CRCLON. Camera moving from frame 0. |
 | same 14.9 | flood | "Same company. Same ticker." replaces the hook line on the words; Ondo row floods crimson on "twenty-eight". |
-| soona 15.6-26.6 | intro, layout | Real soona.skr Seeker Pass card (balances hidden) rises on "Meet"; "Soona" lands on the spoken name (0.35 s after "Meet": the transcript stamps it late, measured on the take); @chainsona, then the owner's lines on "Superteam", "Turbine", "hackathon". Card cropped edge to edge with its own 64 px corner radius, so no dark box shows on the glow. |
+| soona 15.6-26.6 | intro, layout | X profile picture (@chainsona) rises in a 500 px circle with a thin acid ring on "Meet"; 400 px source shown at 1.25x, still sharp. "Soona" lands on the spoken name (0.35 s after "Meet": the transcript stamps it late, measured on the take); @chainsona, then the owner's lines on "Superteam", "Turbine", "hackathon". |
 | intro 29.3 | layout | Whole Seeker on Home; headline and line stacked with no gap. |
 | consensus 33.8-39.8 | tap, 59 | Tap dot on Reconcile & Swap; the blend at 33.8 s is the app's own page transition. "59" lands on "fifty-nine". |
 | collision 45.3 | 4 | Phone centred on the collision panel; "4" on "Four". |
