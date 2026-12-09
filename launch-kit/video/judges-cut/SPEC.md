@@ -9,15 +9,15 @@ python3 build.py                                                   # reads story
 npx hyperframes check --json && npx hyperframes render -o ../fairmark-judges-cut-1080p.mp4
 ```
 
-GOAL:    A Superteam Earn judge sees, in under three minutes and on a real Solana Seeker, one concrete case: Circle stock on Solana sold at $45.25 on one token and $57.99 on another, and FairMark finds the fair price, stops the overpay and switches to the right token in one tap. Then what makes it Seeker-native. Value and product only: no tech-stack chapter, the GitHub link on the end card is enough (owner, 2026-12-08). The Seeker Pass shot names the builder: soona.skr is Soona's own Seeker, and the end card says "Built by Soona · @chainsona" (owner, 2026-12-09: AI voice, third person, plus end card).
-OUTPUT:  HyperFrames, 1920 x 1080, 30 fps, 123.0 s (2:03, cap is 3:00; under X's 2:20 limit for free accounts). `../fairmark-judges-cut-1080p.mp4`.
+GOAL:    A Superteam Earn judge sees, in under three minutes and on a real Solana Seeker, one concrete case: Circle stock on Solana sold at $45.25 on one token and $57.99 on another, and FairMark finds the fair price, stops the overpay and switches to the right token in one tap. Then what makes it Seeker-native. Value and product only: no tech-stack chapter, the GitHub link on the end card is enough (owner, 2026-12-08). Right after the hook the film introduces the builder, Soona, in the owner's own words (Superteam mentor, Solana Turbine alumni, hackathon winner) beside his real soona.skr Seeker Pass card, and tells why FairMark exists: he nearly overpaid for a stock on Solana himself. The Seeker Pass shot calls back to it and the end card says "Built by Soona · @chainsona" (owner, 2026-12-09: AI voice in third person, no face, intro after the hook).
+OUTPUT:  HyperFrames, 1920 x 1080, 30 fps, 134.0 s (2:14, cap is 3:00; under X's 2:20 limit for free accounts). `../fairmark-judges-cut-1080p.mp4`.
 FOOTAGE: Real screen recordings, read-only, `footage/jc-*.mp4` (adb screenrecord on Seeker SM02E4060322950, FairMark v1.0.1, mainnet, live CoinGecko data).
          flow, traps: Mon Dec 7 2026, 8:20 p.m. ET (Tue 02:20 CET), during the 23/5 daily pause. markets, seeker, share: Tue Dec 8, 1:45 a.m. ET.
          Clean status bar (Android demo mode, 9:41, full battery) and Do Not Disturb were on for the recordings only and turned off after (zen_mode 0, sysui_demo_allowed 0).
          No signing: nothing was confirmed, swapped or stamped. `footage/rec.py` is the recorder (taps, swipes, log of action times).
          `assets/clips/*.mp4`: 30 fps constant, 960 x 2136, last frame held 6 s. `build.py` cuts `assets/phone-app.mp4` and `assets/phone-seeker.mp4` so each beat plays its footage from the beat start and holds the last frame to the beat end.
 VOICE:   ElevenLabs `eleven_v4`, voice Brian, one take per beat, placed at beat start + 0.15 s (motiongen). Draft voice: the owner may re-record later with the same beats.
-SOUND:   Voice at 1.0, ElevenLabs Music bed at 0.2 (`assets/music/plan.json`, seed 7, 123 s, steady under the voice; the groove carries under the end-card voice and decays to silence from 118 s. This take has no single hit on the end card; a seed 8 take cut off hard at 119 s and was not kept). Soft clicks (0.35) on the 11 visible taps only. No whooshes, risers or drops.
+SOUND:   Voice at 1.0, ElevenLabs Music bed at 0.2 (`assets/music/plan.json`, seed 7, 134 s, steady under the voice, a warmer [Builder] section under the Soona intro; the groove carries under the end-card voice and decays to silence from 131 s. No single hit on the end card in this take; a seed 8 try at 123 s cut off hard and was not kept). Soft clicks (0.35) on the 11 visible taps only. No whooshes, risers or drops.
 LOOK:    Same identity as promo v3: OLED black, Acid Volt #D4FF00 glow behind the phone, crimson #FF453A for the overpay. Space Grotesk 700 headlines and numbers, Plus Jakarta Sans lines, JetBrains Mono figures. Sentence case only; nothing under 28 px outside the phone.
          Real Seeker frame (`../shared/images/seeker-frame.png`). Touches are white tap dots with a ripple, swipes a dot that travels; never a cursor.
 NUMBERS: Every figure on screen and in the voice is read off the footage: 59 venues, consensus mark $45.29, 4 issuers use "crcl", #1 CRCLX $45.25 -8.8 bps, #2 CRCLON $57.99 +2803.3 bps, #3 CRCL Backpack $45.34, #4 CRCL Securitize $45.57,
@@ -29,40 +29,42 @@ NUMBERS: Every figure on screen and in the voice is read off the footage: 59 ven
 | --- | --- | --- | --- |
 | hook | 0:00.0-0:09.4 | still: four CRCL mints, crimson ring on CRCLON | On Monday night, after Wall Street closed, Circle stock on Solana sold for forty-five dollars on one token, and fifty-eight on another. |
 | same | 0:09.4-0:15.5 | same still, push in | Same company. Same ticker. Pick the wrong one, and you pay twenty-eight percent more. |
-| intro | 0:15.5-0:21.9 | flow 0.0 4.3 | FairMark runs on the Solana Seeker, and shows you the real price before you swap. |
-| consensus | 0:21.9-0:30.9 | flow 4.3 8.6 | Tap a stock. FairMark pulls fifty-nine trading venues from the CoinGecko API, and boils them down to one fair price. |
-| collision | 0:30.9-0:39.5 | flow 8.6 12.3 | Four issuers sell a token called C R C L. FairMark flags the clash, so you know which one you are buying. |
-| ranked | 0:39.5-0:50.9 | flow 12.1 15.7 | Then it ranks every Solana token against that fair price. Number one sits within a tenth of a percent. Number two, from Ondo, is twenty-eight percent above it. |
-| guardrail | 0:50.9-1:01.5 | flow 15.75 23.6 | Tap the expensive one, and FairMark steps in. The overpay guardrail shows twenty-eight dollars of extra cost per hundred, and a sixty-eight percent price impact. |
-| switch | 1:01.5-1:12.5 | flow 23.24 30.0 | One tap switches to number one. Same fifty dollars, twenty-eight percent more shares, about fourteen dollars saved. Confirm hands the trade to Seed Vault to sign. |
-| traps | 1:12.5-1:24.5 | traps 0.0 7.4 | Some venues fake their volume, like a quarter million dollars traded on five thousand dollars of open interest. FairMark drops them from the price: nine for Circle that night. |
-| share | 1:24.5-1:35.5 | share 0.0 11.0 | And it lives on the phone. See a token address on X or Telegram? Share it to FairMark, and the ranked list opens. |
-| markets | 1:35.5-1:41.9 | markets 2.9 8.8 | Markets lists tokenized stocks, E T Fs and commodities, sorted by volume. |
-| pass | 1:41.9-1:55.8 | seeker 0.0 10.4, then hold; push in on soona.skr on "That's" | Connect with Seed Vault, and FairMark reads your dot S K R name, checks your Seeker Genesis Token, and hides your balances with one tap. That's soona dot S K R. Soona built FairMark on this phone. |
-| close | 1:55.8-2:03.0 | end card | FairMark. See the real price, before you swap. |
+| soona | 0:15.5-0:26.8 | still: the real soona.skr Seeker Pass card (balances hidden), name, handle, the owner's three lines | Meet Soona: Superteam mentor, Solana Turbine alumni, hackathon winner. He nearly overpaid for a stock on Solana himself, so he built FairMark. |
+| intro | 0:26.8-0:33.2 | flow 0.0 4.3 | FairMark runs on the Solana Seeker, and shows you the real price before you swap. |
+| consensus | 0:33.2-0:42.2 | flow 4.3 8.6 | Tap a stock. FairMark pulls fifty-nine trading venues from the CoinGecko API, and boils them down to one fair price. |
+| collision | 0:42.2-0:50.8 | flow 8.6 12.3 | Four issuers sell a token called C R C L. FairMark flags the clash, so you know which one you are buying. |
+| ranked | 0:50.8-1:02.2 | flow 12.1 15.7 | Then it ranks every Solana token against that fair price. Number one sits within a tenth of a percent. Number two, from Ondo, is twenty-eight percent above it. |
+| guardrail | 1:02.2-1:12.8 | flow 15.75 23.6 | Tap the expensive one, and FairMark steps in. The overpay guardrail shows twenty-eight dollars of extra cost per hundred, and a sixty-eight percent price impact. |
+| switch | 1:12.8-1:23.8 | flow 23.24 30.0 | One tap switches to number one. Same fifty dollars, twenty-eight percent more shares, about fourteen dollars saved. Confirm hands the trade to Seed Vault to sign. |
+| traps | 1:23.8-1:35.8 | traps 0.0 7.4 | Some venues fake their volume, like a quarter million dollars traded on five thousand dollars of open interest. FairMark drops them from the price: nine for Circle that night. |
+| share | 1:35.8-1:46.8 | share 0.0 11.0 | And it lives on the phone. See a token address on X or Telegram? Share it to FairMark, and the ranked list opens. |
+| markets | 1:46.8-1:53.2 | markets 2.9 8.8 | Markets lists tokenized stocks, E T Fs and commodities, sorted by volume. |
+| pass | 1:53.2-2:07.0 | seeker 0.0 10.4, then hold; push in on soona.skr on "That's" | Connect with Seed Vault, and FairMark reads your dot S K R name, checks your Seeker Genesis Token, and hides your balances with one tap. That's soona dot S K R. Soona built FairMark on this phone. |
+| close | 2:07.0-2:14.0 | end card | FairMark. See the real price, before you swap. |
 
 Taps and numbers land on the spoken word (`assets/voiceover.words.json`): the "59" on "fifty-nine", "+$28.12" on "twenty-eight dollars", "+$14.06" on "fourteen", the Hide tap on "hides".
 
 ## Copy for the owner to check
 
-New lines on screen (sentence case, no labels or kickers): "Same company. Same ticker.", "One fair price", "One ticker, four issuers", "Ranked against the fair price", "Overpay guardrail", "One tap to #1", "Confirm opens Seed Vault to sign", "Fake volume, dropped", "Share any Solana mint", "Markets by volume", "Built for Seeker", "Built by Soona · @chainsona" (end card; the handle is the `builtBy` variable, swap to @fairmark_trade there).
+New lines on screen (sentence case, no labels or kickers): "Same company. Same ticker.", "One fair price", "One ticker, four issuers", "Ranked against the fair price", "Overpay guardrail", "One tap to #1", "Confirm opens Seed Vault to sign", "Fake volume, dropped", "Share any Solana mint", "Markets by volume", "Built for Seeker", "Built by Soona · @chainsona" (end card; the handle is the `builtBy` variable, swap to @fairmark_trade there). Soona intro: "Soona", "@chainsona", and the owner's own lines "Mentor @superteam", "Alumni @solanaturbine", "Hackathon winner" (owner, 2026-12-09).
 Reused, already shipped: "Stop overpaying for Solana stocks." (promo v3), "See the real price." (tagline), fairmark.trade, "Data by Coingecko API". The whole voice script above is new.
 
 ## YouTube chapters (description)
 
 ```
 0:00 Same stock, two prices
-0:15 FairMark on Solana Seeker
-0:21 One fair price from 59 venues
-0:30 Four issuers, one ticker
-0:39 Ranked Solana mints
-0:50 Overpay guardrail
-1:01 One-tap switch to #1
-1:12 Fake-volume traps
-1:24 Android Share Sheet
-1:35 Markets
-1:41 Seeker Pass and Seed Vault
-1:55 fairmark.trade
+0:15 Meet Soona, the builder
+0:26 FairMark on Solana Seeker
+0:33 One fair price from 59 venues
+0:42 Four issuers, one ticker
+0:50 Ranked Solana mints
+1:02 Overpay guardrail
+1:12 One-tap switch to #1
+1:23 Fake-volume traps
+1:35 Android Share Sheet
+1:46 Markets
+1:53 Seeker Pass and Seed Vault
+2:07 fairmark.trade
 ```
 
 ## Owner shots still to record (signing is never automated)
@@ -70,7 +72,7 @@ Reused, already shipped: "Stop overpaying for Solana stocks." (promo v3), "See t
 1. Seed Vault signing: on the CRCLX trade sheet tap Confirm, approve in Seed Vault (small amount or devnet), keep the confirmation.
 2. Optional: Stamp Consensus Proof On-Chain, then the Solscan transaction page.
 
-To add one: put the recording in `footage/`, convert it like the others (`ffmpeg -i footage/X.mp4 -vf "fps=30,tpad=stop_mode=clone:stop_duration=6,scale=960:2136:flags=lanczos,format=yuv420p" -c:v libx264 -crf 17 -g 15 -an assets/clips/X.mp4`), add a beat after `switch` in `beats.py` with its narration and `"phone": ("X", in, out)`, add its touches to `TOUCHES` in `build.py`, then run the voice and build commands above. The cut stays under 3:00 with up to ~55 s added (under X's 2:20 with up to ~15 s).
+To add one: put the recording in `footage/`, convert it like the others (`ffmpeg -i footage/X.mp4 -vf "fps=30,tpad=stop_mode=clone:stop_duration=6,scale=960:2136:flags=lanczos,format=yuv420p" -c:v libx264 -crf 17 -g 15 -an assets/clips/X.mp4`), add a beat after `switch` in `beats.py` with its narration and `"phone": ("X", in, out)`, add its touches to `TOUCHES` in `build.py`, then run the voice and build commands above. The cut stays under 3:00 with up to ~45 s added (under X's 2:20 with up to ~5 s).
 
 BANNED:  A tech-stack or architecture chapter (owner, 2026-12-08: GitHub is enough); the AI voice speaking as Soona in first person (it talks about Soona; a first-person line needs Soona's own recording); pill or chip labels, eyebrow kickers, tracked caps labels, grid backgrounds (owner, 2026-12-07); fades from black on frame 0; whoosh / riser / drop effects; a cursor on a phone; invented UI or numbers; automated signing, swaps or memo stamps.
-QA:      `npx hyperframes check --json`: 0 errors, 0 warnings. Snapshot review of every beat (REVIEW.md). ffprobe 123.0 s. Loudness measured on the render.
+QA:      `npx hyperframes check --json`: 0 errors, 0 warnings. Snapshot review of every beat (REVIEW.md). ffprobe 134.0 s. Loudness measured on the render.
