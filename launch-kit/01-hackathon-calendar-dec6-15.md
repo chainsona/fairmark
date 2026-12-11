@@ -4,9 +4,11 @@ Account: **`@chainsona`** · Track: **Long Tail — Seeker Mobile Apps with Coin
 
 Live verified links (ready to paste):
 - **Public Repo:** `https://github.com/fairmarktrade/fairmark`
-- **Installable Seeker APK (`v1.0.0`, `42.7 MB`):** `https://github.com/fairmarktrade/fairmark/releases/tag/v1.0.0`
-- **Solana dApp Store Release NFT:** `https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7`
+- **Solana dApp Store (LIVE, `v1.0.1`):** install via `https://fairmark.trade/install` (raw deep link `solanadappstore://details?id=com.fairmark.seeker`); Release NFT [`Hgx9rukw3kmAJTYnMTFm9VRwPss2cxUQwdDg6ZjK9MR3`](https://solscan.io/token/Hgx9rukw3kmAJTYnMTFm9VRwPss2cxUQwdDg6ZjK9MR3) — `v1.0.0` NFT `3Fqwb…VRW7` was rejected and is historical only
+- **Sideload APK:** `https://github.com/fairmarktrade/fairmark/releases` (fallback for non-Seeker Android)
 - **Live Hosted Proxy & Spread Terminal:** `https://fairmark.trade`
+
+> **2026-12-08 reshuffle:** the store approved `v1.0.1` early, so the launch post moves from Week 3 to **today (Day 2)** and the Fake-OI teardown folds into Day 4's guardrail thread. Days 3, 6, 7, 8, and the Day 9 submission thread keep their slots, so day 9 still lands on the deadline.
 
 ## Posting & Attention Rules
 - **Windows:** Weekdays **14:30–16:00 UTC** (`15:30–17:00 CET`, US pre-market / EU afternoon) · Weekend **17:00 UTC** (`18:00 CET`, peak Weekend Gap).
@@ -21,9 +23,9 @@ Live verified links (ready to paste):
 | Day | Date | Window (UTC / CET) | Angle | Primary Asset | Hook Mechanism -> Metric |
 | --- | --- | --- | --- | --- | --- |
 | **1** | **Mon Dec 7** | `15:00 UTC` / `16:00 CET` | Launch Film Drop (`+$27.50 / $100`) | `launch-kit/video/fairmark-promo-v3-1080p.mp4` (+ `9x16` Shorts/Reels, `1x1` LinkedIn/TG) | Contrast + Dollar Stakes -> 3s Video Hold & Bookmarks |
-| **2** | **Tue Dec 8** | `15:00 UTC` / `16:00 CET` | Fake-OI Wash-Volume Teardown (3-post thread) | `launch-kit/social-assets/02-fake-oi-trap-card.png` | Surprise + Specific Proof (`$34.8M` vs `$2,821`) -> Bookmarks |
+| **2** | **Tue Dec 8** | `15:00 UTC` / `16:00 CET` | **dApp Store Live — 1-Tap Install on Seeker** | `publishing/assets/feature-1200x1200.png` (+ listing screenshot from the device) | News + Low-Friction CTA -> Profile Clicks & Installs |
 | **3** | **Wed Dec 9** | `15:00 UTC` / `16:00 CET` | FairMark vs Jupiter: Neutral Pre-Trade Referee | `launch-kit/social-assets/03-fairmark-vs-jupiter-card.png` | Ecosystem Self-Relevance + Reframe -> Quote-Tweets & Replies |
-| **4** | **Thu Dec 10** | `15:00 UTC` / `16:00 CET` | 4 Issuers Print `"NVDA"` + Overpay Guardrail | `launch-kit/social-assets/04-overpay-guardrail-card.png` | Loss Aversion + 1-Tap Payoff -> Saves & Profile Clicks |
+| **4** | **Thu Dec 10** | `15:00 UTC` / `16:00 CET` | 4 Issuers Print `"NVDA"` + Overpay Guardrail + Fake-OI Teardown (3-post thread) | `launch-kit/social-assets/04-overpay-guardrail-card.png`, `02-fake-oi-trap-card.png`, `design/brand/03-social-spread-proof.png` | Loss Aversion + Specific Proof (`$34.8M` vs `$2,821`) -> Saves & Profile Clicks |
 | **5** | **Fri Dec 11** | `15:00 UTC` / `16:00 CET` | Builder-in-Public: Gold `1g` vs `1oz` Bug | `launch-kit/social-assets/05-gold-1g-vs-1oz-card.png` | Curiosity Gap + Real Bug -> Dev Bookmarks & Follows |
 | **6** | **Sat Dec 12** | `17:00 UTC` / `18:00 CET` | Weekend Spread Report #1 (Live Data Franchise) | `launch-kit/social-assets/01-showcase-bento.png` + `node scripts/generate-spread-post.mjs` | Live Stakes (Wall St Closed) -> Reposts & Series Recall |
 | **7** | **Sun Dec 13** | `16:30 UTC` / `17:30 CET` | Native Seeker Stack + dApp Store Release NFT | `launch-kit/social-assets/06-seeker-native-stack-card.png` | Hardware Proof + Zero WebViews -> `@solanamobile` Visibility |
@@ -75,40 +77,40 @@ Data by CoinGecko API
 
 ---
 
-## Day 2 — Tue Dec 8 (Fake-OI Wash-Volume Teardown — 3-Post Thread)
-- **Channel:** X Thread (`15:00 UTC` / `16:00 CET`)
+## Day 2 — Tue Dec 8 (dApp Store Live — 1-Tap Install on Seeker)
+- **Channel:** X Single Post (`15:00 UTC` / `16:00 CET`) — keep the link in the self-reply so post 1 keeps its reach
 - **Attach:**
-  - Post 1/3: `launch-kit/social-assets/02-fake-oi-trap-card.png`
-  - Post 2/3: *(no attachment — keep fast text momentum)*
-  - Post 3/3: `design/brand/03-social-spread-proof.png`
+  - Post 1: `publishing/assets/feature-1200x1200.png` *(a real photo of the listing on the Seeker beats any render)*
+  - Self-Reply: `launch-kit/video/fairmark-promo-v3-1080p.mp4`
 
-**Post 1/3:**
+**Post 1:**
 ```text
-$34.8M in 24h volume. $2,821 in open interest.
+FairMark is officially on the Solana dApp Store.
 
-That's why raw average prices for tokenized stocks lie to you 🧵
+1-tap install on Seeker. No sideloading, no APK to trust, no "unknown source" warning.
 
-When we pulled 75+ live $NVDA perp venues from @coingecko_api, wash-volume venues were distorting consensus before a trader even opened a swap sheet.
+• 69+ venue OI-weighted Global Consensus Mark
+• Fake-OI trap filter + colliding-ticker guardrail
+• GT Score, mint/freeze authority, top-10 concentration
+• Seed Vault Jupiter V0 swaps + home-screen widget
+
+See the real price before you sign.
+
+Data by @coingecko_api · Marks computed by FairMark
 ```
 
-**Post 2/3:**
+**Self-Reply (60s later):**
 ```text
-Live $NVDA traps FairMark automatically excludes:
-• Hotcoin Futures: $2,821 OI vs $34.81M vol -> EXCLUDED
-• Bitrue Futures: $2,104 OI vs $33.98M vol -> EXCLUDED
-• Storm Trade / GMX V2 Solana: <$560 OI -> EXCLUDED
+Install in one tap on your Seeker:
+https://fairmark.trade/install
 
-FairMark computes an OI-weighted trimmed median across the remaining 69 healthy venues and recomputes basis directly from (mark - index) / index.
+Not on Seeker? Same signed APK, plus the whole proxy to audit:
+https://github.com/fairmarktrade/fairmark
+
+Release NFT on Mainnet: https://solscan.io/token/Hgx9rukw3kmAJTYnMTFm9VRwPss2cxUQwdDg6ZjK9MR3
 ```
 
-**Post 3/3:**
-```text
-Only after stripping fake-OI traps do we rank every competing Solana SPL mint by slippage-adjusted edge, GT safety score, mint/freeze authority, and top-10 holder concentration.
-
-No AI guesswork. Pure pre-trade math on @solanamobile Seeker.
-
-Computed by FairMark · Data by @coingecko_api
-```
+**Cross-post:** Solana Mobile Discord `#showcase` + Superteam Long Tail Telegram (`https://t.me/+uEoXo_kXpe84NjM9`) with the `1x1` film.
 
 ---
 
@@ -133,11 +135,14 @@ Built for @solanamobile Seeker · Data by @coingecko_api
 
 ---
 
-## Day 4 — Thu Dec 10 (Symbol Collision & Overpay Guardrail)
-- **Channel:** X Single Post (`15:00 UTC` / `16:00 CET`)
-- **Attach:** `launch-kit/social-assets/04-overpay-guardrail-card.png` *(or a 15s raw Seeker screen clip tapping `NVDAON` -> `Switch to #1 NVDAX`)*
+## Day 4 — Thu Dec 10 (Symbol Collision, Overpay Guardrail & Fake-OI Teardown — 3-Post Thread)
+- **Channel:** X Thread (`15:00 UTC` / `16:00 CET`)
+- **Attach:**
+  - Post 1/3: `launch-kit/social-assets/04-overpay-guardrail-card.png` *(or a 15s raw Seeker screen clip tapping `NVDAON` -> `Switch to #1 NVDAX`)*
+  - Post 2/3: `launch-kit/social-assets/02-fake-oi-trap-card.png`
+  - Post 3/3: `design/brand/03-social-spread-proof.png`
 
-**Copy:**
+**Post 1/3:**
 ```text
 4 different issuers on Solana print the ticker "NVDA".
 3 print "SPY".
@@ -151,6 +156,29 @@ So FairMark puts a hard guardrail before Seed Vault signs:
 • Gives a 1-tap "Switch to #1 Mint" button with live Jupiter route preview
 
 Guardrails computed by FairMark · Data by @coingecko_api
+```
+
+**Post 2/3 (Fake-OI teardown — moved here from Day 2):**
+```text
+$34.8M in 24h volume. $2,821 in open interest.
+
+That's why raw average prices for tokenized stocks lie to you 🧵
+
+Live $NVDA traps FairMark automatically excludes:
+• Hotcoin Futures: $2,821 OI vs $34.81M vol -> EXCLUDED
+• Bitrue Futures: $2,104 OI vs $33.98M vol -> EXCLUDED
+• Storm Trade / GMX V2 Solana: <$560 OI -> EXCLUDED
+
+FairMark computes an OI-weighted trimmed median across the remaining 69 healthy venues and recomputes basis directly from (mark - index) / index.
+```
+
+**Post 3/3:**
+```text
+Only after stripping fake-OI traps do we rank every competing Solana SPL mint by slippage-adjusted edge, GT safety score, mint/freeze authority, and top-10 holder concentration.
+
+No AI guesswork. Pure pre-trade math on @solanamobile Seeker — installable in one tap.
+
+Computed by FairMark · Data by @coingecko_api
 ```
 
 ---
@@ -209,25 +237,25 @@ FairMark is 100% native Android for @solanamobile Seeker:
 • Seeker Connect + Seed Vault V0 swaps & Memo proofs (shoutout @beeman_nl)
 • Live .skr domain lookup, Token-2022 SGT check & Anchor PDA staked SKR decoding
 • Native Kotlin Home Widget + Share Sheet ($TICKER or raw SPL mint)
-• v1.0.0 already submitted to Solana dApp Store on Mainnet
+• Live in the Solana dApp Store — 1-tap install, Release NFT on Mainnet
 
-42.7 MB arm64-v8a APK. Zero API keys in the app. Data by @coingecko_api.
+42.6 MB arm64-v8a build. Zero API keys in the app. Data by @coingecko_api.
 ```
 
 ---
 
-## Day 8 — Mon Dec 14 (Pre-Deadline Open APK Test Call)
+## Day 8 — Mon Dec 14 (Pre-Deadline Install & Test Call)
 - **Channel:** X + Solana Mobile Discord + Superteam Telegram (`15:00 UTC` / `16:00 CET`)
 - **Attach:** `publishing/assets/banner-1200x600.png`
 
 **Copy:**
 ```text
-FairMark v1.0.0 is public and ready to sideload on your @solanamobile Seeker ahead of tomorrow's Long Tail deadline.
+FairMark is in the Solana dApp Store ahead of tomorrow's Long Tail deadline — install it in one tap on your @solanamobile Seeker.
 
-Zero setup needed — defaults to our live Analyst Pro proxy (fairmark.trade), or flip to Devnet in Seeker -> Network & Advanced for free Memo proof tests.
+No sideloading, no setup: it defaults to our live Analyst Pro proxy (fairmark.trade), or flip to Devnet in Seeker -> Network & Advanced for free Memo proof tests.
 
 Try it and tell us which tokenized stock mint surprised you most:
-https://github.com/fairmarktrade/fairmark/releases/tag/v1.0.0
+https://fairmark.trade/install
 
 Data by @coingecko_api
 ```
@@ -286,17 +314,17 @@ Jupiter optimizes one mint. FairMark sits above @JupiterExchange so you pick the
 • .skr domain + Token-2022 SGT + Anchor PDA staked SKR balances
 • Native Android Home Widget + Share Sheet ($NVDA or raw SPL mint)
 • 1-tap Share Proof + live spread alerts
-• v1.0.0 submitted to Solana dApp Store (Release NFT live on Mainnet)
+• Live in the Solana dApp Store (Release NFT on Mainnet)
 ```
 
 **Tweet 5/5 (Live Links & CTA):**
 ```text
 Try FairMark on Solana Seeker today:
 
-• Installable APK (v1.0.0): https://github.com/fairmarktrade/fairmark/releases/tag/v1.0.0
+• Install in one tap: https://fairmark.trade/install
 • Source Code: https://github.com/fairmarktrade/fairmark
 • Live Proxy: https://fairmark.trade
-• dApp Store Release NFT: https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7
+• dApp Store Release NFT: https://solscan.io/token/Hgx9rukw3kmAJTYnMTFm9VRwPss2cxUQwdDg6ZjK9MR3
 • Superteam Submission: https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data
 
 Consensus marks, rankings & guardrails computed by FairMark · Data by @coingecko_api.

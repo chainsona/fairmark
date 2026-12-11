@@ -1,6 +1,6 @@
 # FairMark — Post-Hackathon Growth Engine (Dec 16, 2026 – Jan 31, 2027)
 
-Hackathon ends Dec 15, and **FairMark `v1.0.0` is already submitted to the Solana dApp Store** (Mainnet Release NFT [`3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7`](https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7)). This playbook turns FairMark into a low-effort **3×/week data + product media engine** powered by `scripts/generate-spread-post.mjs`.
+Hackathon ends Dec 15, and **FairMark `v1.0.1` is live in the Solana dApp Store** (Mainnet Release NFT [`Hgx9rukw3kmAJTYnMTFm9VRwPss2cxUQwdDg6ZjK9MR3`](https://solscan.io/token/Hgx9rukw3kmAJTYnMTFm9VRwPss2cxUQwdDg6ZjK9MR3)); install at `https://fairmark.trade/install`. This playbook turns FairMark into a low-effort **3×/week data + product media engine** powered by `scripts/generate-spread-post.mjs`.
 
 ---
 
@@ -28,7 +28,7 @@ Hackathon ends Dec 15, and **FairMark `v1.0.0` is already submitted to the Solan
   4. Whale wallets with 100+ Token-2022 NFTs triggered N+1 RPC timeouts on SGT check
   5. Overpriced guardrail shouldn't show green savings vs an even worse mint
 
-  v1.0.0 is already in Solana dApp Store review (NFT 3Fqwb...VRW7).
+  v1.0.1 is live in the Solana dApp Store (NFT Hgx9rukw…MR3) — install in one tap: fairmark.trade/install
   ```
 - **Sat Dec 19 — Weekend Spread Report #2:** Run `node scripts/generate-spread-post.mjs` + attach fresh Seeker capture.
 
@@ -46,22 +46,20 @@ Hackathon ends Dec 15, and **FairMark `v1.0.0` is already submitted to the Solan
   Data by @coingecko_api · Rankings computed by FairMark.
   ```
 
-### Week 3 (Dec 30 – Jan 5): Solana dApp Store Live + Curator Outreach
-- **Launch Post (once `[HUMAN: DAPP_STORE_URL]` is approved)** *(attach `publishing/assets/feature-1200x1200.png` or `launch-kit/video/fairmark-promo-v3-square-1x1.mp4`)*:
+### Week 3 (Dec 30 – Jan 5): Store Retro + Curator Outreach
+- **Launch Post: already shipped on 2026-12-08.** The store approved `v1.0.1` early, so the announcement moved up to Day 2 of [`01-hackathon-calendar-dec6-15.md`](./01-hackathon-calendar-dec6-15.md). Do not re-announce in Week 3; run the **three-week store retro** instead *(attach `publishing/assets/feature-1200x1200.png`)*:
   ```text
-  FairMark is now live on the @solanamobile Seeker dApp Store.
+  Three weeks in the Solana dApp Store. What actually moved the needle for FairMark:
 
-  1-tap install. No sideloading.
-  • 69+ venue OI-weighted Global Consensus Mark
-  • Fake-OI trap filter & colliding-ticker guardrails
-  • GT Score + Mint/Freeze authority badges
-  • 1-tap Seed Vault Jupiter V0 swaps
+  [INSTALLS_AND_SOURCE: top referrer, store vs repo APK]
+  [ONE THING USERS ASKED FOR]
+  [ONE THING WE GOT WRONG]
 
-  Install on Seeker: [HUMAN: DAPP_STORE_URL]
+  1-tap install on Seeker: https://fairmark.trade/install
   Data by @coingecko_api.
   ```
 - **Direct Curator Outreach (polite 2-line reply/DM, zero spam):**
-  - **`@0xC00per`** (*Weekly Top 5 Seeker dApps*): `"Hey Cooper — FairMark just went live on the Seeker dApp Store. Ranks competing Solana tokenized stock mints (NVDA, TSLA, AAPL, XAU) vs 69+ CoinGecko venues with native Home Widget + Share Sheet + Seed Vault swaps. Happy to share a 28s clip if it fits an upcoming Top 5!"`
+  - **`@0xC00per`** (*Weekly Top 5 Seeker dApps*): `"Hey Cooper — FairMark is live in the Seeker dApp Store. Ranks competing Solana tokenized stock mints (NVDA, TSLA, AAPL, XAU) vs 69+ CoinGecko venues with native Home Widget + Share Sheet + Seed Vault swaps. Happy to share a 28s clip if it fits an upcoming Top 5!"`
   - **`@marinonchain`**: Share clean `.skr` + SGT + Anchor PDA staked SKR integration highlight.
 
 ### Week 4 (Jan 6 – Jan 12): Pre-IPO & Issuer Showdown (`$SPCX`, `$ANT`, `$OPENAI`)

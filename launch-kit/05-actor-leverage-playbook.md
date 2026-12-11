@@ -37,7 +37,7 @@ Built for the @solanamobile x @coingecko_api Seeker track — meet FairMark.
 
 Compares every competing Solana tokenized-stock SPL mint against a fake-OI-filtered 69+ venue global consensus mark, then executes in 1 tap via Seed Vault.
 
-Already public on GitHub + v1.0.0 submitted to the Solana dApp Store (Release NFT live on Mainnet). Data by @coingecko_api 👇
+Live in the Solana dApp Store — 1-tap install: https://fairmark.trade/install Data by @coingecko_api 👇
 ```
 
 ### Target B — Quote-Tweet `@SuperteamEarn` Long Tail Launch (`5.5K` views — literally mentions *"tokenised stocks"*)
@@ -55,7 +55,7 @@ Took that literally on Solana Seeker: FairMark pulls 1,909 RWAs + 69+ venues per
 - **Attach:** `launch-kit/social-assets/06-seeker-native-stack-card.png`
 - **Copy:**
 ```text
-We just shipped FairMark v1.0.0 for the Long Tail Seeker track — 100% native Android (Seeker Connect + Seed Vault V0 swaps, .skr/SGT/staked SKR, Kotlin Home Widget, Share Sheet) + already submitted to the Solana dApp Store (Release NFT 3Fqwb...VRW7).
+We just shipped FairMark v1.0.0 for the Long Tail Seeker track — 100% native Android (Seeker Connect + Seed Vault V0 swaps, .skr/SGT/staked SKR, Kotlin Home Widget, Share Sheet) + now live in the Solana dApp Store (Release NFT Hgx9rukw...MR3).
 
 Public repo + installable APK live now: https://github.com/fairmarktrade/fairmark
 ```
@@ -65,7 +65,7 @@ Public repo + installable APK live now: https://github.com/fairmarktrade/fairmar
 - **Attach:** `launch-kit/social-assets/06-seeker-native-stack-card.png`
 - **Copy:**
 ```text
-FairMark v1.0.0 — pre-trade execution terminal for tokenized stocks on Solana Seeker (submitted to Solana dApp Store, Release NFT 3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7).
+FairMark v1.0.0 — pre-trade execution terminal for tokenized stocks on Solana Seeker (live in the Solana dApp Store, install: https://fairmark.trade/install).
 
 Ranks competing SPL mints ($NVDA, $TSLA, $AAPL, $XAU) vs 69+ CoinGecko venues, blocks thin-mint traps, and swaps in 1 tap via Seed Vault + native Home Widget & Share Sheet.
 
@@ -147,11 +147,11 @@ Love seeing more weekend-gap tooling on Solana. We're tracking the exact same Fr
 ## 3. High-Conversion 2-Line DMs (Zero Begging, Pure Value)
 
 1. **`@beeman_nl` (Solana Mobile DevRel — explicitly said *"Jump in my DMs!"*):**
-   > `"Hey Beeman — built FairMark for the Long Tail Seeker track using create-solana-mobile + Seeker Connect + @solana/kit + .skr/SGT/staked SKR + Kotlin Home Widget & Share Sheet. Already submitted v1.0.0 to the dApp Store (NFT 3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7). Would love a quick sanity check on our Seeker Connect flow if you have 60s: https://github.com/fairmarktrade/fairmark"`
+   > `"Hey Beeman — built FairMark for the Long Tail Seeker track using create-solana-mobile + Seeker Connect + @solana/kit + .skr/SGT/staked SKR + Kotlin Home Widget & Share Sheet. Now live in the dApp Store (Release NFT Hgx9rukw3kmAJTYnMTFm9VRwPss2cxUQwdDg6ZjK9MR3). Would love a quick sanity check on our Seeker Connect flow if you have 60s: https://github.com/fairmarktrade/fairmark"`
 2. **`@0xC00per` (Seeker Curator):**
-   > `"Hey Cooper — just shipped FairMark v1.0.0 for Seeker (submitted to Solana dApp Store, public APK ready). Compares competing Solana tokenized-stock mints vs 69+ CoinGecko venues w/ native Home Widget + Share Sheet + 1-tap Seed Vault swaps. Happy to drop a 28s clip if it fits an upcoming Seeker roundup!"`
+   > `"Hey Cooper — just shipped FairMark v1.0.0 for Seeker (live in the Seeker dApp Store now). Compares competing Solana tokenized-stock mints vs 69+ CoinGecko venues w/ native Home Widget + Share Sheet + 1-tap Seed Vault swaps. Happy to drop a 28s clip if it fits an upcoming Seeker roundup!"`
 3. **`@marinonchain` (Top Seeker Creator, `30K` views/post):**
-   > `"Hey Marino — love your Seeker/SKR breakdowns. Built a native Seeker app (FairMark) that reads live .skr, Token-2022 SGT, and Anchor PDA staked SKR balances alongside tokenized stock spreads. Public APK + dApp Store v1.0.0 submitted — happy to share early access if you want to test on your Seeker!"`
+   > `"Hey Marino — love your Seeker/SKR breakdowns. Built a native Seeker app (FairMark) that reads live .skr, Token-2022 SGT, and Anchor PDA staked SKR balances alongside tokenized stock spreads. Live in the dApp Store — happy to share early access if you want to test on your Seeker!"`
 4. **`@steinRWA` (Top RWA Fragmentation Analyst):**
    > `"Hey Stein — loved your liquidity fragmentation breakdown on tokenized stocks. We built an open live CoinGecko Analyst Pro endpoint (https://fairmark.trade/api/rwa/nvidia) that returns all competing Solana mints, OI-weighted 69-venue consensus, and excluded wash-volume traps in JSON. Free to pull data for your next piece!"`
 5. **`@murtuza_merc` (Journalist covering Solana off-hours stock pricing):**

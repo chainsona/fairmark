@@ -166,7 +166,7 @@ So we built FairMark — a native Android pre-trade execution terminal for Solan
 → Ranks every competing Solana SPL mint by net edge, pool depth, and on-chain safety flags
 → Executes verified swaps in one tap through Jupiter V0 and Seeker Seed Vault
 
-v1.0.0 is public on GitHub and submitted to the Solana dApp Store: https://github.com/fairmarktrade/fairmark
+v1.0.1 is live in the Solana dApp Store — 1-tap install: https://fairmark.trade/install
 Data by CoinGecko API.
 ```
 
@@ -195,5 +195,5 @@ Built FairMark — native pre-trade terminal for tokenized stocks on Solana Seek
 
 69+ CoinGecko venues -> fake-OI wash filter -> ranks every competing SPL mint ($NVDA, $TSLA, $CRCL, $XAU) -> 1-tap Jupiter V0 swap via Seed Vault.
 
-Caught a +2,755 bps ($27.50/$100) Sunday NVDA gap across 4 issuers. Public APK + v1.0.0 submitted to Solana dApp Store: https://github.com/fairmarktrade/fairmark
+Caught a +2,755 bps ($27.50/$100) Sunday NVDA gap across 4 issuers. Live in the Solana dApp Store: https://fairmark.trade/install
 ```

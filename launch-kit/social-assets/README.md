@@ -34,7 +34,7 @@ See [`../05-actor-leverage-playbook.md`](../05-actor-leverage-playbook.md) for v
 
 | File | Dimensions | Use |
 | --- | --- | --- |
-| [`publishing/assets/banner-1200x600.png`](../../publishing/assets/banner-1200x600.png) | `1200×600` | **Day 8 (Mon Dec 14)** dApp Store teaser, Launch Tweet 5/5, README hero |
+| [`publishing/assets/banner-1200x600.png`](../../publishing/assets/banner-1200x600.png) | `1200×600` | **Day 2 (Tue Dec 8)** dApp Store launch & **Day 8 (Mon Dec 14)** install call, Launch Tweet 5/5, README hero |
 | [`publishing/assets/feature-1200x1200.png`](../../publishing/assets/feature-1200x1200.png) | `1200×1200` | Solana dApp Store feature graphic, Telegram/Discord square drop |
 | [`publishing/assets/icon-512.png`](../../publishing/assets/icon-512.png) | `512×512` | App icon / X avatar |
 | [`design/brand/01-brandkit-master.png`](../../design/brand/01-brandkit-master.png) | Master board | Brand identity reveal / Discord `#showcase` |

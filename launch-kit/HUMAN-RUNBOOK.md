@@ -1,6 +1,6 @@
 # FairMark — Human Owner Runbook & Launch Checklist
 
-Status as of **Mon Dec 7, 2026**: infrastructure, public repository, production-signed APK, Solana dApp Store submission, promo v3 videos, and bespoke social visual assets are **all shipped**. Only 3 human-only actions remain below.
+Status as of **Tue Dec 8, 2026**: infrastructure, public repository, production-signed APK, **Solana dApp Store listing (`v1.0.1` live and installable on Seeker)**, promo v3 videos, and bespoke social visual assets are **all shipped**. Only 3 human-only actions remain below—the deadline ones are now the binding constraint, not the store.
 
 ---
 
@@ -9,7 +9,7 @@ Status as of **Mon Dec 7, 2026**: infrastructure, public repository, production-
 - [x] **Public GitHub Repository:** `https://github.com/fairmarktrade/fairmark` (`All Rights Reserved`, GPG-signed history, zero secrets)
 - [x] **GitHub Release `v1.0.0` APK (`42.7 MB`, `arm64-v8a`, `O=Soona` signed):** `https://github.com/fairmarktrade/fairmark/releases/tag/v1.0.0`
 - [x] **Live Hosted Proxy & Pages:** `https://fairmark.trade` (`/health`, `/privacy`, `/terms`, CoinGecko Analyst Pro active)
-- [x] **Solana dApp Store `v1.0.0` Submitted:** Mainnet Release NFT [`3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7`](https://solscan.io/token/3FqwbHkyQG7ch73VscgLhAe5HemwKTH2YbjnDdJ1VRW7)
+- [x] **Solana dApp Store `v1.0.1` Live:** approved and installable on Seeker — Mainnet Release NFT [`Hgx9rukw3kmAJTYnMTFm9VRwPss2cxUQwdDg6ZjK9MR3`](https://solscan.io/token/Hgx9rukw3kmAJTYnMTFm9VRwPss2cxUQwdDg6ZjK9MR3), install deep link `solanadappstore://details?id=com.fairmark.seeker`, shareable page [`fairmark.trade/install`](https://fairmark.trade/install)
 - [x] **Promo v3 Motion Films Ready:** `launch-kit/video/fairmark-promo-v3-1080p.mp4` (`16:9`), `fairmark-promo-v3-vertical-9x16.mp4` (`9:16`), `fairmark-promo-v3-square-1x1.mp4` (`1:1`) + `launch-kit/video/thumbnails-v3/`
 - [x] **Bespoke Social Visual Pack Ready:** `launch-kit/social-assets/` (`01`–`06` 16:9 cards + `x-header-1500x500.png`)
 
@@ -47,4 +47,4 @@ Status as of **Mon Dec 7, 2026**: infrastructure, public repository, production-
 | Placeholder | Fill When | Where Used |
 | --- | --- | --- |
 | `[HUMAN: SUPERTEAM_SUBMISSION_URL]` | Immediately after Action 1 Submit | `launch-kit/01-hackathon-calendar-dec6-15.md` (Day 9 Tweet 5/5) |
-| `[HUMAN: DAPP_STORE_URL]` | Once Solana dApp Store approves `v1.0.0` | `launch-kit/02-post-hackathon-growth-engine.md` (Week 3) |
+| ~~`[HUMAN: DAPP_STORE_URL]`~~ | **Resolved 2026-12-08:** `v1.0.1` approved. Use `https://fairmark.trade/install` in posts; the raw deep link `solanadappstore://details?id=com.fairmark.seeker` only resolves on a device with the dApp Store and is not clickable on X | `launch-kit/01-hackathon-calendar-dec6-15.md` (Day 2), `launch-kit/02-post-hackathon-growth-engine.md` (Week 3) |
